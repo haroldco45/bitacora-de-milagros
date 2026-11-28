@@ -1,7 +1,23 @@
 {
-  "actualizado": "2026-11-27T20:43:53-05:00",
+  "actualizado": "2026-11-28T12:52:10-05:00",
   "origen": "robot",
   "noticias": [
+    {
+      "titulo": "Tras el terremoto, el Fondo Milagro anuncia oferta de 1.600 viviendas terminadas en Cali y sus alrededores",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQN1ZMalBsWGZiQXpHUXdPekgyalRSVkxIOEM0cHdnVDJ1MnlDNGhLZFZOVVU4NTVoeF9xaE5ZaDhJX2dzU09iaVBDV3lIcVhzQWJoWURoT3ZKa28zdDVPVGNkY3VXQzNvbUxnVXlFQ2xFWDFqX0prOTR0MWRVaEpzbGk4LVU4R0c2TFJFZ0U3TGhUOFpNUU1TQUtiSWQ4bmpFaHBTTW1jSlFYcVVZVDN1NndrM2ROaURRVG5BVlpveGVvOEV6WExuQkV2V19DWDh3NGJaNzVnaEQ2OE1LaUM2OTRhcGJrb3gt0gHuAUFVX3lxTE50ZkVfX2J0RnEzZ19qS01GTXQ2amdvaXNEMTdjbnQ4X0dRT20xMXViNTlKNnJhZm8ydmFUMG9hWU9VVW43ZkpMbHBJV0t0SXhzWVJPNE9KdVNFQ2lSVDdqSGpvMlZtbldITzlOckdta2tiTEpRcUstVEZINDBzNmtWUVFhcU1oSC1uTHk5ZXRmOG5xcU1LWV9iZGtJa2wxMU9OOUVTTFh6T1pKX0ptY0g1LW9wVE1fZDJ2N1lfTjhuYlpENnR3TGJBcUxVVXpkMkJjMUJRNFdPZ2tuZFRVX3ljc0t3V3lrTTJfRmoxS3c?oc=5",
+      "medio": "Revista Semana",
+      "fecha": "2026-11-28T10:32:58-05:00",
+      "tipo": "anuncio",
+      "region": "Valle del Cauca"
+    },
+    {
+      "titulo": "Discusiones jurídicas de la patria milagro",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ0kydUFpcDJiVjVpa2ozZVNBRkRKQXQ0XzNzang1cS0xcnU4Zld1Qnhaa3BySS05NVYySVgwS1RIcDVkaS1CdjNsd0pXcEtSODJVeTJSbkI0dlpwMVVEbzhNQjJOckI3UU9jYXpkT3luWG11bDA2NFRPOUM4elJNVFl2N0NweHRjQ3c?oc=5",
+      "medio": "El Quindiano",
+      "fecha": "2026-11-27T23:10:10-05:00",
+      "tipo": "anuncio",
+      "region": "Nacional"
+    },
     {
       "titulo": "“18 meses no me sirven, ministra. En la patria milagro los términos se acortan”: Abelardo De La Espriella en congreso de la CCI",
       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNSjR1UFJod1VkTi1GbWN3cnJBTVlRRnRua0Z0NmtfbEtqS2pvUEtrNlJ4blVVOU5XeFBwcjBFWHp6eXZ5b3NBY19pRF9lbTRHT0tSTVE3SFpfOVc3NEF5Slo0ZGFFTU1Rbnp3STFoZU9qdGZ1U2Y1aEJLdFBJMlBfWEpCT1F5di1CNmhDZGVPOHZxX01VRS1sZWNvZENWU0JVUFBQMy12SzZSdHV2MWQ4ZkZZR2lmcS1DM2hjbmpxUUhidzByWWxwY1U5ZXRMR1B3R0Rvbm1ZMWhqdkFzLUxFVE1GZVhBRFlnMks4QWZXcnRWbHdLR29QU1pUZkVOUnc50gGGAkFVX3lxTE5GazdEQ0NJY1FTWUpDZ200NS1wVUo4bnZqZzhtR2dzeE05WWtVcmdINTFnX05uUm5HZVotZGNRQ015R3ZIYzZQTVljZGFMVTRHZkdRSXd2YVp5NEV2UERaeHhWdk9TenQ5cHJxajR6eUhjRHZ0SlYyZ2lVRkJhSklNcFYxN3VDZ0cyUVprMEl0bFgxMDZNUkpsQVJMamR5aDFueFhkWU5XX2VvenppQ0Z5REFpd2xnWmppVmRHT3lCZFpRZlNjQWJpMVhXMlJvaUtrOHhudFdCa2ZYQ1RKd2l2Yk9EQ2RVcFUxVDJYVm9qN3lUVHJRQ1dBbHZ2b1hYa2s0dlNrSnc?oc=5",
@@ -1091,6 +1107,14 @@
       "region": "Nacional"
     },
     {
+      "titulo": "Gran Malecón del Mar recibió más de 14.000 visitantes en su primer fin de semana en Cartagena",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaVBVMTJjc0RURHpIMzRvSnNtTE1MOTFsamRzTVpiaVh2Y3VnWkItVzVvZThUancxRjg5WHVEdEpYV21xNGk1T2VZYVJmNE9PbXJVdDZFQU5Pcmtya2tyMVU1Tm92Zmplc3VYLUhJV2w3WHNhcDFoRGN5OTFKS0ZZUW1ScFZWVWM1bGdfTkpQQTJFOWp6bXVRTGxRODd1SmlFeUpRM0xjMFYwd3Vscnk3U2I2R1dVcXZwU09QLS0xTGh4eG5jd0E?oc=5",
+      "medio": "PrimerTiempo.CO",
+      "fecha": "2026-11-19T03:00:00-05:00",
+      "tipo": "anuncio",
+      "region": "Bolívar"
+    },
+    {
       "titulo": "Campo Milagro: $12.000 millones para reactivar el campo tolimense tras la emergencia por los incendios",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTGhNMUNXeUdzakd0RE1QcklrdmhPV2ZGaE5Eb05vZzRuamFVREc1ZHNoRDg2dnZuMExpeXMwQ1pWN2NkT1hhdFAxVFA5QnhQaWszSko4ZUpXdGpMSWxZZ0RtWVNQa3JMUW8wWmROUFEzNGM5NFg4emtOdVNncWRXbVItbHhwQVhGUGo1MUpDOFA3a21fZDdyaWtpcFFidndZUXdyMlBLVXoxQmRDdlZCbHdPUlRja01RZmw0VnVSTHNzMG9pN2dCaXI2SS05MEJ2UGdj?oc=5",
       "medio": "Gobernación del Tolima",
@@ -1419,6 +1443,14 @@
       "region": "Nacional"
     },
     {
+      "titulo": "Luis Felipe Henao reemplazará a Jaime Uribe en el Fondo Milagro y anunció que no cobrará sueldo",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaGU5QWstUU12N2IyWnBTUTRGMXhmc3c4M1BnTlhDZUhnd0swZldFOTJKa3FPMVdzUVBNZmYwTGJyd0tmMVVFdnhodlFMLUFKRWg3WlFybUpSUkxJSjhQWlJSSmdwcnNudS0zYTNPNm04WkkwT2g1TUg2dTktWXFhX2VBczNEUFo1cGNzODlNMEg0eG80MGhtM2hlQ0U4SnN0Tl9WYXBMNGxiVVBaRWtYOS0zVTJmMnczWXNUM1pn?oc=5",
+      "medio": "Risaraldahoy.com",
+      "fecha": "2026-11-16T19:01:41-05:00",
+      "tipo": "anuncio",
+      "region": "Nacional"
+    },
+    {
       "titulo": "Colombia. Plata del Fondo Milagro se ha gastado en sueldos de treinta millones para sus funcionarios",
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQS2huREQ4Rzh6di0xYUpwdkxOVWQwYlpoM0dxamVzNXBxWVpoNkRSaVprdW9VTnI4ekhOZ29VWndDX1gxaVFZeTNtQUdSTF9MaXNKdDdOUmJFMGVBYmNweE1iSlZwUVBrUWNrbDc4T3duaEpVTi1vcGxmRjI3SERzU2V1OFUwN0R2YV9YVmFmQXA2UW9nMWVUTXdaT3RrRV9NaDFBdWd1ZEl5OExaOTJDM3BsZHRYZ1MwWlJaMG5JMGpNd0EzdGJlQWZxREw3UDdlM09LWGxqZlgwYU5uZE5UbmNXZm4?oc=5",
       "medio": "Resumen Latinoamericano -",
@@ -1467,6 +1499,14 @@
       "region": "Bolívar"
     },
     {
+      "titulo": "Vistazo a los hechos: El Fondo Milagro, ahora sí a dar resultados",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNb3ZmQ05WaERNbWQ3WTVOLWRFVEZWMjlXM1hneWJTci1XUmFaaUNGUkJTT0JSYW9kaDd0MUkwaGxXcUV5TDR0ejllSzFnQVNSSXh3ZFVlbXJ4Tzg2S2swNDU4MWp1SGZ2N0VxUjZ0aE9ZWlQtM2tLalh1bl9YQkdrbDdfVUhxRDEwZ2VvTA?oc=5",
+      "medio": "juanpaz.net",
+      "fecha": "2026-11-15T14:00:52-05:00",
+      "tipo": "anuncio",
+      "region": "Nacional"
+    },
+    {
       "titulo": "\"El Milagro de las Regiones\": así ha sido la agenda territorial del presidente De la Espriella en sus primeros 100 días",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTlh5VG9SMzZBeW5Oa0pJVURWVVk5b2J4ckZGY0lOWGZIcmhCcTVaa19mYngxV2YtSmpoY2xucUNFbVhvV2hUbzE1OG1zV2I0TVNiY21nUGVPRXQzV1Q2Nk5QMEVoZ2xNc0FHSVd5WWZCUnJrbmw4QXNQQ2NnenhlYnU0ZkQ5Tm5WRE13b25sMmUwNjV3U1pWWk9iNjBlNGdXNHF0Mlh2NXZNR1R3ZEFISW84eXA?oc=5",
       "medio": "IFM Noticias",
@@ -1511,6 +1551,14 @@
       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPSV9TTVdkc1dHTjBNNjRvV1ZqWVdhb0FCekVvaUN2QVRLSVE3ZlJReVc3V2xjVVRGYTVJbDNkSGs0cVNCOFpsaEFFcEljS2NGOFFvRWQ4NldQbkhYWGQ5cjZpQTBvYm84S0JuNDR1TEtpSWEtVm9aNWdXUlJFeXRVeDBkV1VRdzdpdElHSkRQRXNYbmR4SDM5UE9sbXc0NGRwSFZQMVdLNUVUY3hYZ2VHd09PUmlyLUNXTFlXMUxOaDNMUUxlYzlYbUhvNG9ybkw2bGRoU1pWNXFCVmpoVllSX0wxTDd2aWx5OXZsMDRmenF6aVHSAYcCQVVfeXFMTzlBLU5QZDdYQUpRLUtrRHJpYlhLTGRwaU1EOFVlS0pNS3d3TWc3eGNtS3FuNlk4aUZMeFRGLUQtRzZ0UmNCUE5YcG1QZlNrdG1iRVRYc05PR0NwazZ5em9ocHVZbmJnZUF4NV9GUkdxNDlfLXM2dlpYQXFwaWNEQm1hS1BPeFZMWTJZWW9CNWliTVE2MV9YTUpqNXdzSnZoUHBlQWVYZXF3Uko1STlLc0llMlBJSlZIS1RBdFdnN0RFam16WDlKX2E2RUdXWU5yZENRa2l0eDJzVmNKdGxjd1BTWGNRbjVYQWJJVFpOVndoNUMtS3RmaVVmV1FUREtTZzdueHBQbGc?oc=5",
       "medio": "EL PAÍS",
       "fecha": "2026-11-15T04:30:00-05:00",
+      "tipo": "anuncio",
+      "region": "Nacional"
+    },
+    {
+      "titulo": "El trasfondo de El Fondo Milagro",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1xU0lxZ0NETE14eTNwd0xOSDViaXhRcWxGampDbUxFMDNHaHZBVXp1eEN3aHQ0ajdzYlRBV2ZmNG9iR2taN3p6WW4wNnhheHoyLVY2b2NfbUVJYmN0ZUJvdkhMSQ?oc=5",
+      "medio": "juanpaz.net",
+      "fecha": "2026-11-15T03:00:00-05:00",
       "tipo": "anuncio",
       "region": "Nacional"
     },
@@ -3152,54 +3200,6 @@
       "medio": "Infobae",
       "fecha": "2026-11-11T20:56:24-05:00",
       "tipo": "avance",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "Ruta Milagro impulsa reactivación económica de mipymes y unidades productivas del Valle del Cauca con más de $9.800 millones",
-      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQV3A4S0ZDYUVxVThIQlctV1pyejN2M1NpeDF1Z2pXeXlvQ042Ulc4b05TeVdUcDk4ZElES3FvVUtrZTZteWR0ajVaV2FxejlVYVhyNW55WC1ZYXZUUDNKY0VNbm1sLUJETkJ0ZFU1QXA5X0lLSUxYRk9RSXZoYTZndTFzRWxTWEFCU0RBbjFYTjFZTzFvMzRrNHc1bFp1djJGdmlsMVZKREZ0VVBZNkh5dGRhMHlZb0JETUtmWWIyZFVBWVVpUkxVMDdlWU1WNnpTbnFsQ0NfckxfT01lR3d2d2dGWl9FM0E5ZUFZam4zbV8tZVFoZzlCbWlMdDdXT0M5LXlabTZjWjViS3p0ZGZtMTlLQTg0cm1YYkJuMm9xYWIzb0xzX2R1T3dlTHlnNkVoZ2d3?oc=5",
-      "medio": "Innpulsa",
-      "fecha": "2026-11-11T20:28:25-05:00",
-      "tipo": "anuncio",
-      "region": "Cauca"
-    },
-    {
-      "titulo": "Fondo Milagro: 7 mil millones en contratos. Gerente no fue al Congreso",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWDVacllIcEpQOXRBc0t4YWVzV3pRTVNOQ1lwRldOTWM4S2x6Q1hILUZHN0NtS0JUdXYwTUpnSjBvT2VTT08zTVJyMWt5Q215TTBkRVEyZ01JN1Q2aWx4czU0aG1NdVIwclY0dk9hUzJ6Zk1aTWJMSGtvWEJ4cnJlNDRZOHl2LWluajBXNFNiZVJrMEN6TFdhek1RMW4taFZYYzROTlc2Y3V2Zw?oc=5",
-      "medio": "La Silla Vacía",
-      "fecha": "2026-11-11T18:51:55-05:00",
-      "tipo": "avance",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "Catherine Juvinao critica Fondo Milagro y gestión del terremoto",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1yeEZ6aE1IVXdQRkJNcklUejNOeWNJbFQyeFVGNFhiMkRtdGx2eGlfem10ZUNjcGVaUV9kTjdfX1BJM285UEcyWHBzZldoU1FiUGJEcGhyWUYxV0MzZXViXzZiYjlELVQwdFp2TUlaRnFxbG1wcjhRRmlBX3Q?oc=5",
-      "medio": "Estrella Digital Colombia",
-      "fecha": "2026-11-11T17:20:19-05:00",
-      "tipo": "critica",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "El gerente del Fondo Milagro no llegó a rendir cuentas ante el Congreso",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZU5MUVJ3YWJJQ256ZjNIMGs2ck53RGZDZ09VMk5Wc1dwTVBjV2Z0WG9nWDNiWmllMWlBODR0VW12NDZIX3piN25Ebzk2UjRmQkhiN3liaURBUktWbzd6X0dtMTNBSTVibDhjWk85WDdsdFFMd3Z2QVFjRldqc1lVbmVWSmxhRjU0ZFZzTklCVkNXS0JJaktUUTdYdVR2ZDkzclZmOEtER0FYdDVLZzlqXw?oc=5",
-      "medio": "El Quindiano",
-      "fecha": "2026-11-11T17:19:54-05:00",
-      "tipo": "anuncio",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "La implosión de Invico en Pereira costará $4.113 millones: esto es lo que dice el contrato del Fondo Milagro",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbFFSWnFCS1lvdU01M2Zycm9VRUFvRWcyR0tsVnJITlNOZGtRYjVLSTUwanRybWx0LWNZQWU5VkFRWXV0UnRMdnJ6ZHpLcTg4SWdWQmVDbkFmTmdxQWhLZmJiSDM3TFlSZE1VeDZ1bjZPUHZnV0RocXhCVlBuZVhhQzJkcTQxQTZOWXFhMXR0WXhWZDBWelZjb21yZV9fWFpsdzZjVFVObmRhTFg0NzZTelR0c0l5T0k?oc=5",
-      "medio": "La Patria",
-      "fecha": "2026-11-11T17:16:47-05:00",
-      "tipo": "avance",
-      "region": "Risaralda"
-    },
-    {
-      "titulo": "Fondo Milagro revela cuánto dinero ha comprometido para atender la emergencia por el terremoto",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMk54cWc0S2hMVEM4bVFndks5T2NyNGNWZXotMjlNdngzOC1seFZReE9OSjFJUVBzN1Rudjc3dEVRem9CR095bnA1VjVIQlFSaEdDaGQ1UDJMRUx6NnNUeHFKcGtBWFZDa29xbjlTRFo2MHNvSHQwRzBadnZPX2xHdXVBMU1UR09WQ3JUNDFZZmJfcTVoSkJiRzVhOUczU2J5OGpKSzF4bFc4ckVMVUFibDdjVkxyakVIdmRxZ0NHb2JnWF9abXpRSjNzLUllQdIB2wFBVV95cUxNSnBhUlk3NkVGYTZ4LU5jMjJ5NHRNOEhfRDFPSU5yTTNzc3ZTSUR3d2Nnck9KZTBfR0dWay1NZEVZWE9mZk80ME52WGI0LTBsMm1reHlaOG1YUHdVVkxCYVBlUHZLQXlrdE91QXJnemp4RWVSVTNEODZoOFZkSm1hN1dkQ2R6MWNjS0lfQTUyMlVXaXBXclJaYm5XVHQxVWM0V1BqdUJIR2NFTzhJU1FkZzRQSlJyQUt6ZGM2LWx1SENsTnZzR05waHY5eVVkYVI3S0FZU0JXVWJrODA?oc=5",
-      "medio": "Blu Radio",
-      "fecha": "2026-11-11T17:02:07-05:00",
-      "tipo": "anuncio",
       "region": "Nacional"
     }
   ]
