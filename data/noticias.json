@@ -1,7 +1,23 @@
 {
-  "actualizado": "2026-11-29T07:46:53-05:00",
+  "actualizado": "2026-11-29T16:02:09-05:00",
   "origen": "robot",
   "noticias": [
+    {
+      "titulo": "Valle busca reactivar apoyo del Fondo Milagro para las demoliciones tras el terremoto",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcjJOZEJjWG50UC12d1RWOWQxNlpFY2dlSFY4NWFjY2djYmU4SVk4d1VIbTZYcjdrWHNQZm8zQXhZQUZaUDdrQkI3RjR1NnIxY3dHZ1VXSjNtRXk4SnFPWnNJTWNLNTBaVExsS2JLd1A2OFBlWjlKVHF3d3M1d2VPSXdRZDI2Y3Z2c1A5eXR6NUpaNE5fS3JVdVlXc2FERDVnakJzcGtwOE4wVW9NeDVGZTR1RWJUUi13a0FFQtIB0AFBVV95cUxPaU9QbnhZSVNvaG4wV3pMbm5MLU5XOGJEVHdQcVMtUzZJcWJZRVAyek1LNXAyY1pJSnlrRkNiTlFtTlpMRnFLRTZCZXZoQU0xTDg3WmR5ZE5NUFJRN1ZoUFF2ak13WVhTV1JJMmctQXluZEpybUJ2dXgwaHltUzVRWlprVEhUYjNZZFpORkI0VkhNeXBRTHNvTFI2S19ES1VHSWUtQzljbVFzWWhRMmoxSTlJQzRDU1BWQWNsWUU2d1lwRUR2eVE3VmxwblNWTlMt?oc=5",
+      "medio": "Caracol Radio",
+      "fecha": "2026-11-29T11:30:00-05:00",
+      "tipo": "anuncio",
+      "region": "Nacional"
+    },
+    {
+      "titulo": "500 mejoramientos de vivienda por convenio con la Federación de Cafeteros: Gerente del Fondo Milagro",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbkZyb2FqRC1FUUdOWUNkS3I4X1VIV0dwcFZmUU5jTEtqYUc5R2Ffb2ZZVldaRHpWS1ZyTWNPd1RHYVNzYWdjX3pZQ0FZLVRubldFYWoyM2RwWExZdV9kWW9ZTUdBeTVVNmVIa19ReW02c1pVUlA1d1MtSnlEYXdKZ0lqRXhOVWVyLUhVc0JaRWlGd0RDSVFRejNObEFVSlAxT1l1N2xiX0VKNmppa1RrY0ZHS2dMTFBvVDhtLTM4Vkx1a0JycFpYVkNSOTlKalnSAeMBQVVfeXFMTTFXVlRpbjlqWWZBNnFmamRIUjd0SlA0ZDExWElER0stLVZNYm56cHFYeHdRc2dONkVjTGQ5LW1pWTZHcEViQjhTR09DREZpTXpKZGdJQkctSWh1LTNibTlJUS00cmJTSXR0dnlnU1pKOTBma0s4RTFaM1Q4S0lIRUdwNm9KZXpQaGNNY2s3S2tBT3pGaGRDYmo4b3d2QTl2V3Z0LU1pV1ZFQk13T1BWZ25fN2U2c3A5SmRkbFZHTVBkLW8tSFdBZl8taVNLSWJXTURuNkw1RlU2RnhwZ1lDME92WTA?oc=5",
+      "medio": "Caracol Radio",
+      "fecha": "2026-11-29T07:11:17-05:00",
+      "tipo": "anuncio",
+      "region": "Nacional"
+    },
     {
       "titulo": "La Milagropedia: guía para entender cómo habla el gobierno de Abelardo de la Espriella",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOFc2d2pKbmExZktFaHdEcl9ESmx0U1RUYzBYdUVZZVZXRU1raU1yV1lwekFwOEc5dkVQSGtFQ3ZNV2FOSHRGWTRxQ21mY0dFZUxfOXBTd1pZcWdSUHBtTHNfZVBDM2dnMEdvU28xZXV0ZTR3dGV0Vl9xb0NDYjZqOW1UX3ZiVzJXTnpJVkRHX1B5aURaa19RNnJzdHRydw?oc=5",
@@ -9,6 +25,14 @@
       "fecha": "2026-11-29T03:04:12-05:00",
       "tipo": "anuncio",
       "region": "Nacional"
+    },
+    {
+      "titulo": "La Ruta Milagro supera las 13.700 indemnizaciones administrativas en el país y llega a Barranquilla con una jornada para víctimas del Atlántico y Magdalena",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPRW94NVNxRmhWU1Nla3Z5RXVueHZnSy1ndnhKSzhpSUh1SFdKNlVjZXhCSVhMODdiR3FnVE1uN0NxMDNsVW9KU3VGRlVzT25BekZWZE8ySHNuZDVBNFNUUEhjWXl5U1E3M242VUw5SmptTHhnUUlEemdjRTRmVHhCWjByeFlaQ05rdWJYZkRyWUpBVTVDekM3YXlWc0xrNVFCZGhrRnFnS2hkNHpiNHRTRWtIRmVnTHNMLWNjU3JDSlZoLTdWOUYzYVdUdVpKSEFKbktLaFk2NjdOQnd6cDJPYkxZTDdQdENCakJjclJEdl9hNVhIdVUyZWlONEZONlZEX1ZlWFhVQm9WeV95YlotYzQtdWVtMHhsVUE?oc=5",
+      "medio": "Datos para la paz",
+      "fecha": "2026-11-28T17:54:04-05:00",
+      "tipo": "anuncio",
+      "region": "Atlántico"
     },
     {
       "titulo": "\"¿Dónde está la plata?\": mujer irrumpió en audiencia en Cali y reclamó respuestas por el Fondo Milagro",
@@ -193,6 +217,14 @@
       "fecha": "2026-11-26T16:20:17-05:00",
       "tipo": "anuncio",
       "region": "Risaralda"
+    },
+    {
+      "titulo": "De la Espriella respondió a críticas por sus videos de \"la patria milagro\"",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOFhLSVd3YUVCNzBvVVF4SkFJdXNHV2NXbUNsR3pOcExkNzlHOVBqLTJQN2V3Q1VXY2daMGRpcjhnb05IUllVMWM5ajR2Q3BiMjZNNF9Pc2ZhRTdiYWNseFpLVUxtbldXalFuV01NQkRKX2ZKTmpfMXhwN21Oc1EzZ21LSmRTN182TVptcUx5bld6OFF2N0JHemVWWkRSUmJNam1td0l2czhTVDZCUnhfRXkxQlRnOERjTDg1Uzl4ME01ZGZUYUhtREdvbDQzdGI0SkNjeVVTd9IB3wFBVV95cUxPLU1KX2JLSld4eTZTaXVXV0g1XzNYZUxtSTlvcVh6U281YXpaeDBQNWRhSG14WWNaUk1ibmNhZ1g4SFlmejhfSkdUOXJ2OFBYQ01DRmpPU3lnNEZXR2daTTBVb3k4LVVHNDk1ejU4SklnbTlhaUh2d0FvMmcxRFJ3cFpEbDFJWjNEN3BmelBMdXloY0tBdmF2cFNiNDdrYXNyUW5UWFNHWUd5cVpRV2JHRkE5enBNYUhCd0dnOTVwNFBZSGxUZk5Xc0ExcFZYQktWRldvMGUwTkllLURyUDJV?oc=5",
+      "medio": "City Tv",
+      "fecha": "2026-11-26T15:45:36-05:00",
+      "tipo": "critica",
+      "region": "Nacional"
     },
     {
       "titulo": "Hoja de ruta para la reconstrucción: Fondo Milagro priorizará inversión en sectores sociales tras el sismo",
@@ -1534,6 +1566,14 @@
       "titulo": "Araña: Bienvenido a la patria milagro",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMjc5aUZrazc5b3BuSGZ1U3FPZkVXTVV6azNMSkJNcUdPWE85cGp2QTVJcURvNnNRRHQ5Z0RndHdWRkNMVFZVRE9XaVliWWF0UVRNMExkc1pMM0dmdlFBN0NkQUFaLU51SW03Nk16TTFqRVExRVdNMDBuSUVkNEY5VFdfQkJhTjhsZjYtYy1ueVpMN0NsNUF6MzFZYw?oc=5",
       "medio": "Vanguardia",
+      "fecha": "2026-11-17T03:00:00-05:00",
+      "tipo": "anuncio",
+      "region": "Nacional"
+    },
+    {
+      "titulo": "Luis Felipe Henao revela qué viene para el Fondo Milagro: “Es una prioridad para el presidente”",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcVk3YmdNZ1JLVDN4NGgxRVoxQTFKTkxnS0JLbnhGZWt1aEJGU2RaMk5UWlB4TkFiOFpCUkdicmpaenVZNlJobjFBclNqM3dmeG5TNTNSZHJ1WDFQQXZBQnNaa2xqcXF2cW1FSjYyOWhOZlRPMmx1N3dlaFhMMnhKRW9kZWpFWDI0M3JIdmt0ZzhpUVZkN005aEFQaTltMXE0eGE3MUpaT2lCRUpiMVJ3UldTOUMzR1dKTW1Wbi15d0dmNkxFZFRfctIB1gFBVV95cUxOX2hVSGdoR0c2RmhSdzU3NzFSZzRidWJvYW1IaEtFaEt1bmJsaFMyRDJnbzJsblFqeGlYMFpXN05KdmFvNlVneFR0UmdSUzNWVTlIMno4MlhWWGppNXhwcExnVTBOdWVGYWt6YXNNanlLSWsyZzZXa0JXc1BpQXh4aHBQWlRRVGhGNndTdDVwQjA0aUtsajVhLU9SR0dJR3MyQmR2eExjY2RrSVB0cGIxMmMwOFpTaG1rXzFMeWFxVG0zbEVjdkJHMWpub1hqNXJtSEt6OUdn?oc=5",
+      "medio": "Blu Radio",
       "fecha": "2026-11-17T03:00:00-05:00",
       "tipo": "anuncio",
       "region": "Nacional"
@@ -3159,46 +3199,6 @@
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd21xd0J4Z2gyVEhidlhYeFh6Vi0xU2hvaUp6X1VoMU1fWmxRbDZyemtGM1RKMU1kem9TdlcwU0FLYm5nOXo0TUV1MU9NQnNudjJqN3pIZ2VmU3hmcUdSeW5zbEczWmpjZlFQOHQxLUdjaUFGeVpQV3NydmtuWmI1cDVadk1xYmRNSTU1SlEyX1RvTUJUVHRlV19B?oc=5",
       "medio": "El Olfato",
       "fecha": "2026-11-12T12:04:09-05:00",
-      "tipo": "critica",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "¿Cuánto le está costando al país la nómina mensual del Fondo Milagro? Exponen millonarios sueldos",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUzF5c1Vvei1LSDVTTWg3dFE1eGpQMnBGNEZTTE1sNWl5R0hpUGQwbThvWTV3N1l3dncyYk5oZ0loQmNCZ2E3MUZyZUYtYlpJNE94eHBxVW4yZ0pqakExUWNENVpYcVJ6UmhTZFBkaU96TTNONmRuck1kdzV6UUw3MkxQZ2FSbG84OGFlVW1wam9qaEc5SDNUcm9Iay1MMXFCN3hQTlY3bjdIbU1KMDdEcFRmUzJJWmM3Uktjdmx4N3NkajZEdEVHYnpRcmZrdk05S1V1NGhKeWNHZw?oc=5",
-      "medio": "Publimetro Colombia",
-      "fecha": "2026-11-12T11:54:38-05:00",
-      "tipo": "anuncio",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "¿En qué se ha gastado la plata del Fondo Milagro? Esto respondió su gerente, Jaime Uribe | El Colombiano",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUnJLVWU1Wm9KWmE3Wm9tZEFnRHRUdVJIYWhwYU1hZ2hUOEUyYmVEX2hzTmhIekhDcnNtc2FMTk10S2ZZazJWN2NEaVBDOTVDZklxdnpkclNYQm9FT3JubUJROEczWUhsV0Nma0FQN1Y1TTA3S09mR05namk2ZTJqclVOM1BWVUhET2pWamRyS2kzNkF3OWhGU1lLTW5WVHZKaHN4QWl1V27SAa4BQVVfeXFMT0s4aFBJdFpETzh6MUNmZk1qbkZCTlRNbVBZVk9GVC1yWUhZMjAyVzc5NWxpOFA0cEkzSG16dy0zRkNkOGNYbmNka3hBZ2V5X3VHYTJqdkhFWl9hQzJUc1NERlZXQzdMcW9HWC0waHZtcHpJSGxwV3FKclBVd1p1X1pYaDB5bXk3eG5BSEZ4Y2hPZTgtM0ZaOFZBajNqNTVLV0h3UUQ2MEh3NXNhMFBR?oc=5",
-      "medio": "El Colombiano",
-      "fecha": "2026-11-12T11:22:53-05:00",
-      "tipo": "anuncio",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "Gerente del Fondo Milagro volvió a faltar al Congreso: solo reportan $7.440 millones comprometidos para atender la emergencia del terremoto",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQdFRWYWJ6RGxqbVd2NXhPQlYxVUZXa0NRQkk0aDF5YUFDQzN0LWlEMmQ5WEVJcmNITzU5d19CeXdLQjZJMGZST0c4MmthcjlEdFY5WHVPQ1d4bnpfSzFKeUFzbVJtU0dONzdCRTlocWFwdmROTjBtRER3SEkxY1VEMEE5N2tXbVhSNy1RY1o3YVNDaTZwbU1YeWtVXzlvbXg5TFhsY3U1Z0tGWU9SbDE1T1FmUUlGNnBxeXVWSllhd2phT3lXMWhCTmYzU1VNV0I2WVdlTkd4UXVfNjhMOWJkczBKT3hPNERnMDlGQkxFVXpIeUhfNzZ4QUdqOFdScUFfUkRfNjNR?oc=5",
-      "medio": "El Diario - Noticias Pereira, Colombia y el Mundo",
-      "fecha": "2026-11-12T11:08:50-05:00",
-      "tipo": "anuncio",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "Estos son los salarios millonarios del personal contratado por el Fondo Milagro",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZHpmcEJrUFBfeG9YVG9TZkxQQW5nNHFCRzBRNU1TQXNOWkQ2QmdoS1VrTUFYMHc3UWNBSzRaaEoyNmF6MEJST0lBVHFqemdJOHIzaXZuYWM4aGpHd3g4MTdPamVTWjN3YlZqWjhLTWo4R080YmdieHg5aXFfVF91UnVaVjc4UTIyQVVGelgxampCYnNwVWZweXpiQWotc25INDdwS3JQenl1NV8zY0hXRzBIaXHSAcgBQVVfeXFMTlcxa0o3VzdHX3BuZDVCU1RHbXdkejdHMmlNQklBUlNoS194bGVRWDV4cVlvb1dkbEpOSTRFdExZUW8xdG1tZ3BySXctaDgwcU94Mllfc3REZ2JIaFV3U3NURWx1Zk00U1NxcnVSTUVNcGx5Y3BQLWxCakFjbHh4Nl9sdkdMYU90d2lXR08wSC0tYTVzYXdEVDhoQ1RnSmNrTmt1MUstZDNNY2Jua2Z4S3RGTGRLYlBNV2FDNWN0X3p1QlBvSlhyUUM?oc=5",
-      "medio": "Caracol Radio",
-      "fecha": "2026-11-12T10:43:15-05:00",
-      "tipo": "avance",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "El representante Santiago Osorio cuestionó la ausencia del gerente del Fondo Milagro en el Congreso: “No da la cara porque no ha puesto un tornillo”",
-      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPaURzbWdaV0VIcWNFLVdBYXFpZ1FnSVQ1SUtfeVpFTnh5NmYtbVhyMGcycUF2a0VSa0ZTNEEyWFVuQ0xCQkg4U2NkNnFwTXcxOTBXTllvaXQ0MjBGSmxManVUbkNTek12RWNfdTE5TVB3TjRJYUo1VXhuc1JUWEdKVXdQLVpTczNVQWJBS2NmMTJ5X25kMm5OMzduUVd2eW9RQTQ1a2tWLTFmblI5aDdYWnotTkREUVdMZEJCQzBMV0VTdHFZTGx4Y1pSRzRfdmhKMnBTQm5SNHpsVDY2RHBVa2pFUkpycmlodkg1MG9Cc0tqMFJKQWR2d3BuM1c4WV9uQTlQN2FZSl9qdmE5VE1wcV9wbkZpUkpXd3fSAbQCQVVfeXFMT1dCeXBtNzBxNjdzMmNOTXdxRG5pMzB4TWR2NVpFT01udGkzUHhoOVRJcC04Q3BwRFliaFNiY3NhRkhJZDI4YlhuWTcyckZncWRQTlBfSFVYTFAwTy1lMUxuUGFfbDVRcFhHbHA3ZlZrZEI5ZVljT25rU25tdkg1MjRYTmFpUG52cThPQUREbktzRll2eVhSTm5TZFJHSkxlMTFGb3VJMF9yQ1o2aFJWd3ZMbnNEUV9WRFdJd3FSUHMtMVNvM25pXzFnbkxXY2YtSlhWV1MtNGFRZHY2c0RKRS1nNm5UTVBhdkp3YTdFUWMtcmhDSVBQeElZWE1Xc2RteG1oWFY1RWt0Yk5VRXFXTFdtUnptTngyZWtHLVoyejFMMHktaE9tTy1wUXBUQ0poTmdadEM?oc=5",
-      "medio": "Infobae",
-      "fecha": "2026-11-12T09:42:00-05:00",
       "tipo": "critica",
       "region": "Nacional"
     }
