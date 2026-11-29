@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-28T18:06:07-05:00",
+  "actualizado": "2026-11-28T22:51:08-05:00",
   "origen": "robot",
   "noticias": [
     {
@@ -25,6 +25,14 @@
       "fecha": "2026-11-27T19:40:36-05:00",
       "tipo": "anuncio",
       "region": "Nacional"
+    },
+    {
+      "titulo": "Convenio entre MinVivienda y Fondo Milagro abre la posibilidad al Valle del Cauca de pasar de 2.200 a 4.000 viviendas nuevas para damnificados",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNMHpfc0Vnc2twYlp5aHlSWTFtcEh0dXU4Zl90czdzMVcxenNLS2ZJMlVrWEotMHlZSllacGNfZkE3UjBSa1NiYzBMczd3NU1LTVlMbjZ5eDUyZF9HbUt0MXNSS2RMcU5Mc2ZncWltZGl0dEJsLWQwQkNpcXgxdEUtTU9uYW9xZWd0UEg5LUVIUzBKb1lzMU1TOEJNckpVcTNLcVRwZHNpS1l1RWppOExxSjBTc29CNVotbGJ5ajk5WUVTNmo4LVpnQ25ETnBud3lEZGZxQUo5c3BzU1VUV0xlczh2aGl5eHpUUEN1RE1QdjlZSC1DaE1YYjgzM0M3OVVoRjJDY0NEY1BZTVRmU0d5WlkzbU1IWmcwVTFCcC1fUQ?oc=5",
+      "medio": "Gobernación del valle",
+      "fecha": "2026-11-27T18:23:00-05:00",
+      "tipo": "anuncio",
+      "region": "Cauca"
     },
     {
       "titulo": "Minvivienda y Fondo Milagro invertirán $1,8 billones para reconstruir viviendas tras el terremoto",
@@ -3191,14 +3199,6 @@
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE8tVm9qTE5Mc3NxcWVJUW5uM0V3TFRMaG10RW1oQ3FCcVRGMjZhM2loNllCeDBraHpjTHpz?oc=5",
       "medio": "Howl.Link",
       "fecha": "2026-11-12T08:32:00-05:00",
-      "tipo": "anuncio",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "Gobierno de la Patria Milagro recibió un FFIE con obras suspendidas y fallas de control: MinEducación buscará su transformación",
-      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQUFlfQnlialVoOFZyS3pHM09aOUw1YnhpQTlteDR3Qk9oWmZOQTVDdWVSREx1ZEV2dUJoQ0F0RmZnNlFfOG5qVjBfaUIwRDFWV00xemVMcDVJajRfMjI1dm9aLXJKc3g5Q2JWY0UtY2N5cGFjbWZLWWdHcmFEMEZsUjNRYXBpQlBWblFCTVg4cHItaFZGTi11ekRIaUZ0Rkd6Rl9HNUZtZVB5NWxnVFhBR0F1R2RpNzZ4MUczeFN1TDVTME1UUERWZi1yckk2QjVqTFJ3Um5ER0ExWUVwS2VVTE5TdGpTdE9VcGJFM1UzdkZvd0p0d3JOWEM5LVVvQ1lGT2J0V0htQVZ5MUljRkJzN3IyY0ZDUzdMTFJHV3lOd3k?oc=5",
-      "medio": "Ministerio de Educación Nacional",
-      "fecha": "2026-11-12T07:35:08-05:00",
       "tipo": "anuncio",
       "region": "Nacional"
     }
