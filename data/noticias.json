@@ -1,7 +1,39 @@
 {
-  "actualizado": "2026-12-03T13:57:00-05:00",
+  "actualizado": "2026-12-04T04:51:31-05:00",
   "origen": "robot",
   "noticias": [
+    {
+      "titulo": "Fondo Milagro firma convenio con Manizales y pone en marcha $18.000 millones para demoliciones tras el terremoto",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVjVGWWJFMWhvNERGNHh5SVNpT0JRMjQzbGR0LWZTRHpfOU1RZ1U4T0JzNjhsaW9aelZaNWJVSzJMRWlCV1RCX2lBQndrRVAzejJVT3VGLXI4WWE3a09lREItWktxem9WVzF0S0M5cDNlbHNpWlcxb2xaUEtNSk1PaTd4MmtPN0U5bFRmQ0x3TmpucE9zSjYwMnYzZWgtcy1mNUxEc3R3bW0ySWZOQUk3MDFqZFk?oc=5",
+      "medio": "IFM Noticias",
+      "fecha": "2026-12-03T19:15:43-05:00",
+      "tipo": "anuncio",
+      "region": "Caldas"
+    },
+    {
+      "titulo": "Fondo Milagro anuncia subsidios de hasta $25 millones para viviendas en Pereira: demoliciones se reactivarán",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPS3JaUkdPTHo0blFIU0pxamtPZmdnODdPb2hRX2ZCSktpLWpDbl80TWJuT2hsY0tubUswSXY4YWdpT0w0T2JNa1VDS3JTX25USjRVNF80SjdzUWNsNkFEZkNWT214cnhsYl9IdHR3d3VVbkVoQjdraDZpaDd2YVhJckhOUHZlU1ZKN01NRFRlMUZEWXhkR29qNHUxOTJVVlpuSGplY09OWFdFUHg1QUM4MkJGUXlIN1k?oc=5",
+      "medio": "La Patria",
+      "fecha": "2026-12-03T18:13:29-05:00",
+      "tipo": "anuncio",
+      "region": "Risaralda"
+    },
+    {
+      "titulo": "Gerente del Fondo Milagro anuncia que en 10 días se reactivarán las demoliciones en Pereira.",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSUYxdzVkZE5CYjZzdXRVeDh6MUE2Wk5XQ0hUSlBSYlpQcnlwdlJtaHloQjZITjZQZkhZbjVSTWFQaGxMLUNaUzd3ZnRGYnI4SFNnelFfT2otY0NXZUdYMjlCekVqU1JFQUdVcmlfVjFIWDFqbjhoaGU4WUVTRnNKTmxFM1d0TzVScWR1SVBpZDJUZXhrMzg5c3BvNHl2OXVxZ2JuNVNscGNwQU56SHYtWkJUY1dSckRKaDJQYUJjRlc5TG1k0gHYAUFVX3lxTE8wakdDUE1oSTljSW84LWh6cmFwRU5tVTAwbTQtRWotOGZNRXd6RWRpZ3JQb2dkMGs1WUp3QkI1a1ZULW90alRIZmQyNHVUZGs3a2tPZ2NjMXQ3Y0hCZmtQaGFQZDRMQTlVU0pGdC1Fc2lybm95V01sVkxZVjhYT1RtMWFpQmUzT2RxNEU4NkdZNkwyWV80Zk9yWWlrTW9vU0dWcDAzVEhUbmZTYTFudXZieVBqcFBlNmJ0Q0NsQzZZX2wyRFhCNVRFcVIxbndKN1NxemRUV0xkSg?oc=5",
+      "medio": "Caracol Radio",
+      "fecha": "2026-12-03T18:09:04-05:00",
+      "tipo": "anuncio",
+      "region": "Risaralda"
+    },
+    {
+      "titulo": "Ruta Milagro entrega indemnizaciones en Norte de Santander",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQTGswYi1vSUlZdlhPOXA2Z1RqOHhCRlNEU3BtRlFzSzNhOG95UmhXTEJUMjM0MUZrRDFlci1BSjRXSU5XemZYUEFYQkFQUkF2djNkbEs0MTlNTjBMb0hyQzQ1bFRsMHdwNGZ2OTlRYlZJVlBCQU9yRTBnbnZBWHZBS0UwXzhwdU15czZWV1JDdGlOOVBMSElzOXY0XzV2Wkdlb3pZak5pMnFRQWl4RGJMOGxaTzA1aW1DS2VRMFh5a0Z6YlFYOXJHa3hpTTBwRVROc2JCXzYtdXdIbFFvUTQycEVQeHF6UldJSTEyY25MVy1BY0U?oc=5",
+      "medio": "Datos para la paz",
+      "fecha": "2026-12-03T15:49:20-05:00",
+      "tipo": "entrega",
+      "region": "Santander"
+    },
     {
       "titulo": "Fondo Milagro destinará $18 mil millones para demoliciones en Manizales tras el terremoto",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYlJmbnBINF9GN1JUbWRKOU4zR3dveEhGeURYTk5EUHdFeWJBYXp5dl9vTVN2bnljQnZpYzNEaWNuelpBR24yNGJwVWhEOUR6d2JJOUxJeWUxX05ubUVEVTVzaE1kRjF1SWZiZ2dVWnpfbXhyWmwwaElZUUJDUE8zc0p5QUV4blRscmVJUXpmZUhKbEoyM2EwdlZJODhOTXdJaGctZF9TUmlwQlJMdlhxSFNUTmQzek9ZeF9ILQ?oc=5",
@@ -12,6 +44,14 @@
     },
     {
       "titulo": "De la Espriella pone a Palacio a revisar los contratos de más de $3.500 millones, menos los del Fondo Milagro",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOczRMeHc5bGJabXVfcFVJZk4tYWplMVdacld0eFNOM1p4TVVnU0F3OHUtZDBoU0ItRzU5eDgxbmxnX1lTcnA3TFlqRUEtMGZfRXU0VEFFS242OGRjdjFPblBpQVFqNGdYdWl2U2YzUUlDR29PcUl1OFlFRHZ6bVA3b0publk3dUttNW5BTnJkVzVRWUpSdzVZaERsRzk?oc=5",
+      "medio": "CAMBIO Colombia",
+      "fecha": "2026-12-03T11:41:17-05:00",
+      "tipo": "avance",
+      "region": "Nacional"
+    },
+    {
+      "titulo": "De la Espriella pone al Dapre a revisar contratos de más de $3.500 millones, menos los del Fondo Milagro",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOczRMeHc5bGJabXVfcFVJZk4tYWplMVdacld0eFNOM1p4TVVnU0F3OHUtZDBoU0ItRzU5eDgxbmxnX1lTcnA3TFlqRUEtMGZfRXU0VEFFS242OGRjdjFPblBpQVFqNGdYdWl2U2YzUUlDR29PcUl1OFlFRHZ6bVA3b0publk3dUttNW5BTnJkVzVRWUpSdzVZaERsRzk?oc=5",
       "medio": "CAMBIO Colombia",
       "fecha": "2026-12-03T11:41:17-05:00",
@@ -107,6 +147,14 @@
       "region": "Risaralda"
     },
     {
+      "titulo": "Cuestionan al gerente del Fondo Milagro por recursos de damnificados, contratos y demoliciones",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYU5CbDNCREVpd0xUWHVpcDFLYVgzZ0Fxc1paSkhxMS1Vdm1iZVltTmpZUGdNN18xNjkydTFGRC1vc2d5YV9tMEthZkNISlA1aGFYcWF2R2x1RnQ5bVdNNWsyVkhvSWdDSUlQM291RnNQYnJyaWpDS3FIcUx2LVBUUUpEdHdPNjVkM1Y5ZTFYa1Z3dUk3RmlETzVBMVNwT2tQclZLTU9uLU1rSXNyalR4WF9USV9Uc2kwbjhiYW9vUlRfS0J1MXVmblJ4bElON0U?oc=5",
+      "medio": "Diario La Libertad",
+      "fecha": "2026-12-01T09:55:24-05:00",
+      "tipo": "critica",
+      "region": "Nacional"
+    },
+    {
       "titulo": "Patria Milagro anuncia área marina protegida en los Cayos del Norte de San Andrés, Providencia y Santa Catalina",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSl9DWWs2cWdqZ3NHbW5kYk0xdFlZVGR1RjdXY3Fqb1h6WG03ZDRUc0EyTk5UZkEzMjV5cC1lWkZqYWtETVA1aHA5VHJ5OUt2NzdiMU9maGdBa3BKNUg2QnlMYWpwbnpxcC1wdWZUOU5oOHBtQTV3OHRFT3NOS3VBbkRlWV9HZHFxOFQzV0NDS3UzUGlSb1BDNTN1TDlycmR1eXVDNVZlcVZnZU4taWJGQ1lWTWJITHo1a2s3alZJUHdXYllNZ0VoQmptbUx1T0JWRXBUUzJnR2RGZw?oc=5",
       "medio": "Ministerio de Ambiente y Desarrollo Sostenible",
@@ -115,12 +163,28 @@
       "region": "San Andrés y Providencia"
     },
     {
+      "titulo": "Entrevista diciembre 1 de 2026 con, Gerente - Fondo Milagro , Luis Felipe Henao",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE91cW56WkFfWDJCeTVQYUZtODBvb1hMWkM2Y1Z3RUxnZmNSR2pybVRNNF94RXRIV3ZtQmozc1ZFNTlCdm5DR1o2TWRBZFIyWG14Ul9Uel9tZ0tKbUJoVXZDTmZmTWxzdVZLUVk5MlNFaUNDLWc?oc=5",
+      "medio": "LaRepublica.co",
+      "fecha": "2026-12-01T04:45:11-05:00",
+      "tipo": "anuncio",
+      "region": "Nacional"
+    },
+    {
       "titulo": "Veeduría denuncia en Fiscalía a Gerentes del Fondo Milagro en Quindío y Risaralda",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ3lCSWhoYWhLT2YzbHZJbmFfQ1VZNEZXMVlFRzVSWTBLZ2gzQ0N6d2Mxai1tVm0wMkl5eFFpaFJiMjNYV3VDVHVsNVdNcFljeFVyU0JuRXlLZkN6STlVN2F0c0ZxbG10aEJOeUhBNjVyQmh4T3dDdEMweDM0R0JSWnN4Z3FuZjZFQnJIUnppWS1DaTdhMW9lNWU3YWRmX0o3WU1lam9lVXZUOVE?oc=5",
       "medio": "El Expreso",
       "fecha": "2026-11-30T18:55:44-05:00",
       "tipo": "critica",
       "region": "Valle del Cauca"
+    },
+    {
+      "titulo": "Fondo Milagro y las cuentas de la reconstrucción",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcmpISUgySjNZMWNJaEp5LTV5bG5RZ2pVd3puNXFHM3JQTWd0NGc1QTlZdkZVdkJpREcydXVVRE1keW1lY0JyamtleWhqYzhBQXRqZWFpV3EySHVIeXRITlVQV0xXUV82R0ZFaGtwZXc1TUljb3R2NWtMZEc1THIyUG81T1VNTW56MGZtTk0yM1ZsRlFlX0ZQQg?oc=5",
+      "medio": "Diario del Huila",
+      "fecha": "2026-11-30T15:42:07-05:00",
+      "tipo": "anuncio",
+      "region": "Nacional"
     },
     {
       "titulo": "MinEducación destinó $7.500 millones del Fondo Milagro para recuperar colegios de Cartago afectados por el terremoto",
@@ -136,6 +200,14 @@
       "medio": "Valora Analitik",
       "fecha": "2026-11-30T11:40:00-05:00",
       "tipo": "anuncio",
+      "region": "Nacional"
+    },
+    {
+      "titulo": "Gerente del Fondo Milagro denuncia que Luis Carlos Rúa, el ‘Elefante’ blanco, lo grabó tras un telón para desacreditar la reconstrucción",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMHVkS1lsSHRzeHNKX3I3QWdrZ29IWm14RWNZUmN2dzVQYS13cm9KeF9KZGxyV0J6b2Y1WHUzX0pDeU5NQ2lxaFY4TWswNXN3Z3QzZ3RfT2MxM1ptdmhvY05hMjZOTkZOVkFHRXd2MFFxd0g3eV9iLUxvWmk0aEY2Zkdodkx6NmJHaWpoM3dLd3cwODQ2T2pIMk9udWNmV3BXdlFmZzlaazJnT3p5T1E3TNIBsAFBVV95cUxPd3JZQ01fMzNTZ1hWZ2NuTm43ZmFYX0ZWQ2JQS0pBS3ZfWU1oeE8ycWVPd2ZVS1ZTUjYyZGhicWRTNGpKWGc3OC1kbmU0bEI3cmo1b2hWOGw3ZGt6X2NVSnE2RFlUbXE5ZVMyVzlzRGlmMUZKc1libHo1ZFFRTW5naWw5YkVSNjVKZEtNS0VQQWs4N3JJOHo5SmRYcVFHLUI1SlZmdG56MFpNbXpUdVhJMw?oc=5",
+      "medio": "La FM",
+      "fecha": "2026-11-30T11:31:16-05:00",
+      "tipo": "critica",
       "region": "Nacional"
     },
     {
@@ -779,6 +851,14 @@
       "region": "Nacional"
     },
     {
+      "titulo": "Fondo Milagro tiene $15,3 billones para reconstrucción de $54 billones",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUU1LdWN3NDl2UGgyOTBBUGpjelhjUkRhVk15djlHYTNVMXlhYmU2dHpJc2VNb1hlcks0clFyaUtJQmwzc29pR3k3YUw0ajROdmNIcFBrTVRDLWhJeWNVVGhzZzhYcUNha0lkazBTaVVjUjR5TERMaGNYV2k4Mjc3VHFPWThvNUtrX0QwYjFZNVJxSVFEaC1MOHNrdi1KNDkybjQ0YlkwRm82Q2R4NmlUbmEzUmRHWmpIR0RJZktWbjE4Zw?oc=5",
+      "medio": "Diario del Huila",
+      "fecha": "2026-11-25T14:53:57-05:00",
+      "tipo": "anuncio",
+      "region": "Nacional"
+    },
+    {
       "titulo": "Fondo Milagro denuncia campaña de odio con $3.000 millones en publicidad en zonas del terremoto",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTWZncDhTdnNhSUNqZE5qTHBWSHEyRDBpLW00WUk2MjRkRk9KWl9jWmhtZEJxcGpVcU5LYUZsYThhWGZVN2R1RHpMSjdySkhBdGg3N0xId1FkbktIWFl3SnZuT2l4dGJhY1dZcmtNVzhScXgzYm5GNTBqQzcyZ3hIRnNoTnB0YnlGSklnUENodDZWRDM5REtfUmxSX1lRajBqUmNWTkVvTUl2TFhrbGlVTWhOSnFWZU5PN3k4Y245QlVZWk1IVzFV?oc=5",
       "medio": "Minuto30",
@@ -856,6 +936,14 @@
       "medio": "Revista Semana",
       "fecha": "2026-11-25T12:19:48-05:00",
       "tipo": "critica",
+      "region": "Nacional"
+    },
+    {
+      "titulo": "MinHacienda asegura que el Fondo Milagro solo a ejecutado el 0,027% de los recursos",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOczVvV0ItSUZXQzNyUzFjcDRwOWh0Tk80NFFhQ1J5QnMwTGE3bnpfenVIV2E4WW05V0RpTDU3RlF6TE5CWEp6NjVGS1VNSWRVTVFhbUNwRE9wbi1ZQ05IUEUtODhSWkhlazdIMG9hR2s0LXJ2aWxqOFpfNlloXzY3UTAyREhjdHVkRi1DUzlvVjVqZ1ZpMUhQV2UwVTloOHpTV0lYMUVBNGdjZXFibFVielR2Uk5fUlluZlpGRHlR?oc=5",
+      "medio": "El Quindiano",
+      "fecha": "2026-11-25T12:10:54-05:00",
+      "tipo": "anuncio",
       "region": "Nacional"
     },
     {
@@ -1171,6 +1259,14 @@
       "region": "Risaralda"
     },
     {
+      "titulo": "Alejandro Ocampo pide investigar presuntas irregularidades en recursos del Fondo Milagro",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMXJCNjRyTHVwcElPNm90UU0zRUw3YVFRTjgyVnFEUGhhU0VKRmpEUkdUVng1dEJFOHpZeXBCN0kxUkFWbEZvN1R0Ylk3cENZSDlnbnpsSktfYktxQlJYcDZMYnZTSmdkUlVsc1F4TXBfT2FnT0NxOTk3cElIU2E1U1huX0pMYjBQWWdkd21HOGwtMElCYl9SSmRsZjhHZGxnS21lQ0ludDJzMGI4UldFRnBaMmtldm0wb1plcTJxNUJPbVZJRmhtMmVudzJfNWNoTEZR?oc=5",
+      "medio": "Infobae",
+      "fecha": "2026-11-23T03:00:00-05:00",
+      "tipo": "anuncio",
+      "region": "Nacional"
+    },
+    {
       "titulo": "Metaanálisis de las bases del Plan Nacional de Desarrollo 2026-2030 “Colombia la Patria Milagro”",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcVF2eFVmMHNkVFVxZmU2Rk1tRGo5YWZYOWM0b2dNRThrVEZ0UFAtOUdWY2R1MHpwWkhKOFNJWEJrMnotVVUxMDJFeEd2dFNQdXJsSzRkWkNlbVZRLTVmT0NDd2NiRWJ0REh4cHRCeUNyRlVRZVUtZ1V0d3lxOENQQUR1OW9Zb1ljRVpxZHpmbU83WU95Y3I1SFdVbnppblJvdDd0VV9ldjFDX1RXREtTTV8tdjIxOUxiUFBzYw?oc=5",
       "medio": "Razón Pública",
@@ -1289,6 +1385,14 @@
       "fecha": "2026-11-21T14:41:38-05:00",
       "tipo": "anuncio",
       "region": "Caquetá"
+    },
+    {
+      "titulo": "Gerente del Fondo Milagro donará su salario para la reconstrucción de Risaralda",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZmt2VXdQQ1kxTmQxR0xMRlh1bE9kYWQyT3NyVGpjLUdGQjZRREF4Mmw1YVdNVUxOcjVfRUNNUUpsR3JCXzdxRWtaYTduVkUxQXZqUkk3WFRfTl9TQ2pZWDBHckFGTE8yX2JXcDlnNVZaOGVoS1plRW9XbkVlTUpfWHpCbkVjdWpyOTMwbHl4R2pBWC1YeGQ4SDlFM0VXZGIzXzlaZEwyNDUwNDNqcGlpNE9wSW9OQU9f?oc=5",
+      "medio": "El Diario - Noticias Pereira, Colombia y el Mundo",
+      "fecha": "2026-11-21T12:43:08-05:00",
+      "tipo": "anuncio",
+      "region": "Risaralda"
     },
     {
       "titulo": "El gerente del Fondo Milagro anunció que donará su sueldo para la reconstrucción de Risaralda tras el terremoto del 10 de agosto: “Vamos a tomar decisiones rápido”",
@@ -3095,110 +3199,6 @@
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORmR0YjNGcHRQUktTQjV2YVQtSUVEcVlyS05zSDhrcDZlek52WWdDRXNnM0RJUndPRmRsQlc3dFJ1VkRlVFlrNFZiZWRESUg5RlJaajctT2hzbWlWWi1JMF9mY2RDdERwb2Z6MTRlYUJFSUhsMWU1NHdPR3lwNUVEa1VfYTYwaU5JY2V2bFpNMDl6NGFhRWVWT3VTd3BTeWMwN0VkRnQzWQ?oc=5",
       "medio": "RTVC Noticias",
       "fecha": "2026-11-13T06:30:57-05:00",
-      "tipo": "anuncio",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "\"¿Y los damnificados qué?\": Néstor Morales, sobre salarios del Fondo Milagro; De la Espriella respondió",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbVVNNjNCMXRHUHNSZnVWek5UZHFUeV9faExCN085RnRTVDI1U1h0WmxOeEFXX29mOU43WVY3RFdiUmh5cXNJbzNmM3ZnWFRLbktHNmFKNThDdTFmYzVXZWlPNjVzYVJKd2VweENKQlUtakY0aldMTFFad1BMR2lyc0dINFREQnpGQzczWjExS1lNVFp1cG8wOTQ2MEfSAaIBQVVfeXFMTTFEWE5PUl95TG5ST2hCVDNXb3hYOUt6ZjdhY0k1MnVNQmQ5M2lSVUNCOV9HRkxSQ0tMMzNNdGo0SFcycG1STU0wUktabS14dFREZUt4MHdCeUttM1ZQVklKOWxUY1lpY1VrdVIxZTZTUHJjVkFZQ1oyRHNISnN4eXpaREVZOHF1dHkwWHhqamNFUno5SUZGMXlwY3pRblJhQnZR?oc=5",
-      "medio": "Pulzo",
-      "fecha": "2026-11-13T06:06:56-05:00",
-      "tipo": "anuncio",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "Las medidas de austeridad del Gobierno De La Espriella: freno a sueldos del Fondo Milagro, recorte en viajes, publicidad y puestos",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPSTFRR1FvdmN4WWllTXY4cFNYcmhBb3kwUWpKblA1X1lidjN6LXlxX0RWNkJYV2JlQ25jZ0dyU1FiM0RNUVF2Y2lZa1B6UXo3OWdON3BnX29KZlREQkt5d1N3djRzbE5qYzFjMWFEWkUzN1FobzdsYldXdFBKS19mdmhQYlRBNnRqVzUycUpQVG9PUmpiOWt6MDc0dXJjMHhZekhOWFk0RHM1WEVqWlhIN2NfcERIQ3NUY0FqUjhmY1JDSHpaRThVOVZhdi13aGxrSHYzNmwyclVHdjZOUnM1V216Q1ljMmVsVk9nMjI2ZXFXd2wtbGJORnh4ZGdhaklId21tenBPQdIBjAJBVV95cUxNbHFIeUk1bThjMllBbFU1Y3FFUS03eGx4Wkx3MFE3NVpJRGYwd3p3X2dGLTRiVXVwaEdoaWF3SHNTa1UwV3BEelVoX0JTMG54X3pvTHRZNDBRSmZtSTVNQk5UQkltQzVzTldFU21YUHh6QkQweXpJUDBBWHhaNDN5c2VBeVBkN0I0SzRSNDNHckZLck0yWmxxQUlrcGMtYnFpN09OT04waEUtMEc0aUNBTHFNVzlHNXppNUZkT2o4d0ljN2xwRmpCOHgyb2IzSGc5LVFka04tTnNQUkxYbzg1RndXTW9DWDNFQm5WajNjd0tJMG84Xzk0UkhWWWpWd0tlU2l6U01Jb3NFTHp3?oc=5",
-      "medio": "Revista Semana",
-      "fecha": "2026-11-13T05:16:54-05:00",
-      "tipo": "anuncio",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "Polémica por nómina de $765 millones mensuales en el Fondo Milagro",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWl8tRW84Q2EtV0VYQVBEbGtpR3V0eXpBaGwxRXZlOE03MjE0RGdDSTROa2hTSndKa1hqVGRUVzdWRWdzQ2dqZnVfcXpBYWdmWU9ucWtkNDB5QmlLeTdSUGJ5ZXdqNkFiOTlJNzQ1bGRaRnFKQU9XYTN5eTNyMVk5Vmk0RUJpQ3pRRUtWRFE1M3dvaGJsTXBtQnZlVVk?oc=5",
-      "medio": "Opanoticias",
-      "fecha": "2026-11-13T04:27:59-05:00",
-      "tipo": "critica",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "De La Espriella ordena revisar la nómina del Fondo Milagro y anuncia correctivos",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaVdRekFoejBMQVR3QUJ0Y3QyT21rdWpXUlRTMlJvUWFiX181bkNXZW9GOHRaVTZxWVIzVU14T05HcC04Rl83NF9DYWVVSzhZWnd4UEgta3UxUTg3dTQyRENHbjhBUzlGaVJoZWFGOEhvMGVDZUN3Z2RWdXFXd2k4RXEzTXFTOU1sOUxRS01ZeklLelhsQnlIc2FHcWNZVFdtWFFyVnZHdlktRUhOQUE1eXRZTVU?oc=5",
-      "medio": "Eje21",
-      "fecha": "2026-11-13T04:21:45-05:00",
-      "tipo": "anuncio",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "Duvalier Sánchez pide salida del gerente del Fondo Milagro por salarios y baja ejecución",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQajhBQ1ZLSFBfU21PUktkcFdEX05GLUttTlZNY1NBVENqYmFnakhkbnJjM0g0UThnZ1loRUphMTlheTdYRVBIbGpJSUExYWc5MDVlUjJZSXhHdFVjRDZoSkVkQ0JOWTJBanZaWFNpdUxKN3d1NHNVV0tLLWRKWDA0NVlCTmhEUUU2LV9wX014SGhWeUh3MHNhdE1HYUtVblh6bWlRYU9ORWhqNzd3V190NE5yQXlqcEJRUkp3SU0zWTlRa3A2NkJWTDFsSUg1Z9IB6AFBVV95cUxPaW91cU9vNm1nd1NzTnV0T1JqclRiRGpnTUhKUEFsRnpYc3pVRzBNRmIyeWdtYmJfVHVGVWxUUHVYczZMOEtCMVVnaE5KY0hJaUcyR1hLcHMzUl9RRnJIQi10WjFyY1ZjdHFFOTZXeFBpNWxOMklTbG1HdmZEVk1wUzhxOG8xT1VtX2RPeHpYa2tqQ2ZNYlJjZlc1VnlzZjhsdl9UVWloUFEyOG9qVkJ2UFlHYS1TWXZOdXVWZVNiU1J1blhKdVlPcDVmSkItR1BkRWN3TmQ4Y2JiOWh3VEU5OFpkblZObnJR?oc=5",
-      "medio": "Infobae",
-      "fecha": "2026-11-13T04:17:00-05:00",
-      "tipo": "anuncio",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "¿Quién es Jaime Andrés Uribe Tamayo, actual gerente del Fondo Milagro y empresario?",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVURHX1FRN0tFV1d3UTRBcVdES3h4bEhJUHdfekFvWk5Zd3hpMzdnZ1VwdENqblY1SVVyNHhzdmp3V05MbnFtRGhtckNVaG5kUXJmdXZIUTNfWU96S2FRT2VoREpWdUs1Vm1nbVBxTjRhNXhVcENiaUhzZkdwM1Q1bU5mazVXdmprZVdONWNWZ3VheE9jVkJZUGljNmtJdk5zZEVOUVVWY9IBpwFBVV95cUxNTkpTN0NXS25yUmFqenZIVkVIanNRbjZudEp4aVRWTUxfLVFCTmJJMHd5T2NUNzlqQ1FlYUhVTUk0LXdVUnV0ZlZnZ3JxeC1DeHYwRDJVQ2MwQ2hibFZETjV0Vm10bFNBd01GVElKbkhtX3lHVmctRF9uUHZaTmhxWkhQbnRod0tndlI1bDFRRzhRT3l4LWpuR00yZlJoVzNwa251c0RsSQ?oc=5",
-      "medio": "LaRepublica.co",
-      "fecha": "2026-11-13T03:00:00-05:00",
-      "tipo": "anuncio",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "¿Quién responde por la nómina de $765 millones del Fondo Milagro que desencadenó la renuncia de su gerente? Función Pública aclara responsabilidades",
-      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQa1c2c3l2ajBMTS15aHlIY2k4Y0U1SGEtS2htMVFVZS1uX2JIbjh6elhwdVE3OFVBTkdWMktORkpHbUNsYk5ZMTh4UFljcnFDNFBiQVZPamtCZjYyWDM2UnAwRXNoYml1NGZGZEZEZVJKV3VuYmhYWEdFcEVwVERMZkU2M0RndjJ3VHRkcGJjd3VSNHN3d3J4dXRobllHWVhFeHdsVzdsM1hXaHJhZ2pOTWdoU1FwcXpIcWUzYWVjVkZrYVBwaEJEcnNMaHVnYzUyX21OazN5RXM3RGwyOEc1R0JhSlhncGpVT0FzM094bGg4NUVJNk40NEJjTjZmVENsM2F3Ml9SY1NYUF9OUHAxUzR4UVE0S1JvdUHSAaYCQVVfeXFMTjR3UE02dnpMQVpEOGhLREFDU0dwSmRQcEdsR2Z3R1czOXVxTW9RaXVNY3lYRUxzQlNrUW5oVmI2eURDNjhheUdUV1hsVnMxVVludkpKT0JPTjRzMy12RUtVN09lXzBNVVNHS2FCWWY1LTl6SWxIQVgyTmVXVVQwUDN0dkNuMDJLeVhTMmdycjA5MVctMzBmYWY4ckdZRmJSUV9fSktlMWFpS0dDemdhNWFHX2NSVjFjdWJWNlcwdFh4SmkwTkZfQUx5alRvRWU0NDY1dHNWdmh3Q0RBbWlOLW1QZU5JR0RTcGlpRWRmcFNBM0VXa09zS3Q2OXhQdWVvNnk5c3NkNmtlR3VlVkxtejZqaFVRb2N4NEpQVnpnTTZWQ0dnM2p3?oc=5",
-      "medio": "Teleantioquia",
-      "fecha": "2026-11-13T03:00:00-05:00",
-      "tipo": "anuncio",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "Renunció gerente del Fondo Milagro tras polémica por millonarios salarios",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOY3dMQWFEaHRxcnROcWxxOFRWX1hzT2JBcXJuX0g0dG5MS043cUE3OFFkcldPUV96NjRNZ09La3NKNzhwZ1l6dDJnYXZIZWRNQmZzZFpQb0RwWTdIRVcteXMzVVVrSkZtUG1ra3ExVUhPMm45eWxiNTJ5Vm1vX2RzQmVsc0MzSkwycU5URDlpM0tfM2UxR2NUc0ctcFpVYk1LOTRn?oc=5",
-      "medio": "El Olfato",
-      "fecha": "2026-11-13T03:00:00-05:00",
-      "tipo": "critica",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "¿Quién es Luis Felipe Henao, el exministro que llegaría a la gerencia del Fondo Milagro?",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTTFtZDc2cUMzdE5ONU1Cd210dW4waXRVS2JndmhmbkM4d3Z0TC16Zmh1TVJpc1VfMzJnZFV3UkVkdkRya0lRa1gyZ0Z0WExBakt6YW04Um1iSl9GakxSdGtGV085SUZzN1FRVlozNVk1NHZuU0x3MTg1U1FqRldJUnBQazMxS2JxUEdrOGhnQnc3Nk52UEptVG92WlVsSlU?oc=5",
-      "medio": "Minuto60",
-      "fecha": "2026-11-13T03:00:00-05:00",
-      "tipo": "anuncio",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "Presidente ordenó reversar millonaria nómina del Fondo Milagro tras denuncia",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNzJESzdZN19KME1hR01KcDJ2WUV3ZGNGMVhVbnI2Ny1UZFFOLWlOazhMWnRVTmFEX0RHWFBNc21SVURROEh4aVFNNF9HLWlsRl9YYlB6QVFESjFFNEZDbXNtYkhfbEplTGZyQWNla25Rc1U1RlcxbDJMcVRGRFdYNHlZYVQxaThTSXpNZDI5aWhfYWNWTU5Lazd3bmJYU0VjOVZ0V21rUnR2Um5CXzdLUEpIeFBkZkZYekMwVklhYjNXd3ZDb0E?oc=5",
-      "medio": "Crónica del Quindio",
-      "fecha": "2026-11-13T03:00:00-05:00",
-      "tipo": "critica",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "Renunció gerente del Fondo Milagro en medio de polémica por millonarios salarios de sus funcionarios",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYjZjNTNzY041b1B5QS1CWlFBUUhsNEk4TTdXM1V1MllDLVpXQjlLRXZXNkR5Zmg5T2tUNVFQNTVQSjNfNXhOZWFqSEVmU2s3NlBjYWVpNENfUW1nNWVTMExEci1qXzNyakd2Q1owQjU2S2J4NWFxVDlNQ2liSW9rSXRqZUN3N1hEQ1doamR4SmN4Mnotdlo3UFZEbF9LREdsMUJUQkt1R1YtMm9TeG5Kc0NnOTVaZFRid3V6NQ?oc=5",
-      "medio": "Ecos del Combeima",
-      "fecha": "2026-11-13T03:00:00-05:00",
-      "tipo": "critica",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "Polémica por los millonarios salarios del Fondo Milagro mientras los damnificados siguen esperando",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPd2M4VXBSWVRNNDh2TV85RWR1NUZ4bnpveXJSNGxSbFIydEUxRkJpWF8tM2N3M29WNzdrdW42OFJwejFVdnAweXFrOHpsRzJMWUhHX1BSemR5cUZsQk9DSVpYTlh4czBLNWtyWXVRa1BBYkpCZ1V3OHBEZlJITW9BQnNUY3dfMXV5MGM0RXFHN0k0bkg4SlN2dGtlQ1JoRzJlcUVqSnJRWENLb3AwNHhhWXNCbERvd19mODNuY1EwOERLSnkyTDFqY1BINA?oc=5",
-      "medio": "El Cronista",
-      "fecha": "2026-11-13T00:53:04-05:00",
-      "tipo": "critica",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "Así es como la empresa privada se coordina con el Fondo Milagro | El Colombiano",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeGpzcGhIcnVlWEZsbzJaR1NXT2xWb3pWUExkSFBnOUdNZGlHZENsdnlmYXI0ZFRSSDlzSEVpbTJRZTNEM04xQWE2d1RTX3hWdm9zNlkyV3AtOVZKMnY0SHRfQ0s3TVFpWGVyZlJXeVZrdElVLXVXc2tyNjlZMnJOQkJjYmZEQy1PWDQyY0tDZk5VZmxEaHBWeFk4VGZyVXdQSVhtc09NWmxKSGVIeFhGYTFDMFd0SkswYXEwMmNLZ9IBxAFBVV95cUxON2JsbElyN0pWZ01BRHU4YU5BamhLQjZ6UUg5dTJkVE5FNW5MLU9aemRvdFpKcUVzRkJnV2h0SUU5Mjl6dWNnQU4xOE9BeENYaXcxZEIzU0l0TlMwVnBGNVdVWEkzRXhXaE5jQUp1S01qY1FVUWhFWkxHREpOQ3dGQ0dSSU5BU3V3cmhaUkF4S1RKelgtVjhfa25RV3d2OEoxazNUX0o3YlBuSnZXNmZUYWt0Y2hzZi1vYnVVU1ZxRFVFVFE2?oc=5",
-      "medio": "El Colombiano",
-      "fecha": "2026-11-13T00:08:04-05:00",
       "tipo": "anuncio",
       "region": "Nacional"
     }
