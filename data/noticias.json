@@ -1,7 +1,47 @@
 {
-  "actualizado": "2026-12-04T04:51:31-05:00",
+  "actualizado": "2026-12-04T13:32:43-05:00",
   "origen": "robot",
   "noticias": [
+    {
+      "titulo": "Gte de Fondo Milagro y Alcalde de Manizales firman convenio por $18.000 millones para reconstrucción",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQY1A0ZDR4b014Z1BXTGtIZ3AxRmdROFB6QVpmX1lpZXBMOTFmRTdjS0NQUllMeUctZDhHMGc2MG5FaFBCZ3NwNXdieTVZa2YwWnJBbXVRa1pqWmlLSDhrQlZIYjFtSlVxRUk3UDZCcjFaS194NXdOS0x1bVJVZ1pHcDlucFh5Ykh4cTBDX0cta3NYS0JVUE94Yi1CYW05WXVsakdFWE1DSW9qV0t0U2o1MWs1R0tHU3VOd1UwUTM5blhNWnRHSkNoWFZtaXVOd9IB4gFBVV95cUxPWnBfN0JkNzNKWW1UTWt5ZGVOM0NVbVBMcXFyTmhQbjZLbUZEdDAzaXVNQVRJLU1fR3hZaGtaWkpFUEpWYUpzU09CbUotdzF4b0NPMTV5NVZiVHdnUlJfUDNiOV9UYjgxS0oxTVZrd0lTUjhIb2hvazdKTnRJYzZKNEVvWVBoVkphUU5vV1hIOUh3WkhKUG0zb09MZXc4TWRURlNxOXQwcTYzVndGb1Z3RTllaUc2dVhJVkZUNE9YbGZtRHIzSXc1eGRGWnNaS3BfZFNkajFGY3R4M0RXU0pMY2hB?oc=5",
+      "medio": "Caracol Radio",
+      "fecha": "2026-12-04T08:09:48-05:00",
+      "tipo": "anuncio",
+      "region": "Caldas"
+    },
+    {
+      "titulo": "Caldas y Fondo Milagro acuerdan cofinanciar viviendas para damnificados del sismo",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTW9HcDljUjBJU0VZMFdLSkJZQ2FiVl9Wb2R3cG9TQV8zWEd6bFBXVVdaeVVscGhjczhMSUh5YU9neElrbnpmQV9YcTZxNzJvNkIyeUNUXzRJUXM2amNEV2hnVzA0RlM2bnBhT3lfT25HeVQyMlpMYl80M1R2VFpnUlVKVmlUWXAxaGUtRDUyRGdDMzF3RXJOc3U5aEFvSmhLUk1wRFdaR2Nid3hiczVEOXRB?oc=5",
+      "medio": "BC Noticias Manizales",
+      "fecha": "2026-12-04T07:47:05-05:00",
+      "tipo": "anuncio",
+      "region": "Caldas"
+    },
+    {
+      "titulo": "En Manizales firman convenio con el Fondo Milagro para demoliciones, vivienda y apoyo al comercio tras el sismo",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaFdBYW9OeGh5VTZfY3NweTk0bUlQYzd5Mm9TLVVFcW1ESGxKWnUxMlNGbUFDU0dzb0FqLWUza0RERFUwMDhlcHQ0VTBZMTU1YVBPdlptQkxqRXVzbmZsQXB1b0xIMEdmazhEbjdBVW9iSjNrczcxVHFjUWRPazN1R2NzM3QzSml1QWpodjJ2MkRZWTkzWHdOSzZpTkd5aTZjbFl2ZHhfRjVORE8zUXVUN29sbFhjUGxSa1lpLWNVTXRVdnJySWx2RzNoRTI1WW1Da2dQdHJQaW4?oc=5",
+      "medio": "BC Noticias Manizales",
+      "fecha": "2026-12-04T07:43:19-05:00",
+      "tipo": "anuncio",
+      "region": "Caldas"
+    },
+    {
+      "titulo": "Fondo Milagro anuncia subsidios de hasta $110 millones",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUld3VHFCR3JUb29HS0dNRWtOMVN2VlBxM25lVFYxZkZlU0hfZjdZRE5lRDRiUVBveHdaUFhHWnIwa3J3OFM3b2NhQmd4QUVJN1hqUWxwc0JJOTNVLXREY21LTWVwYlpBYWR3SzJ6TnlMMjFuQWFWbGpxNW9HaFJuanV0Nnc2SWZMaXV5WjhR?oc=5",
+      "medio": "elnortehoy",
+      "fecha": "2026-12-03T23:13:00-05:00",
+      "tipo": "anuncio",
+      "region": "Nacional"
+    },
+    {
+      "titulo": "En Pereira, el gerente del Fondo Milagro anunció recursos de hasta $25 millones para mejorar más de 25 mil viviendas",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWFBpUGlrMWdWbUxYS3hOTUhRUnR3MzRya3J4M0F0WFdVeXcyZTBGbzYyX0JKRzhBUEFrRmhiNElVZkdTelRLdHhsMVpDRXNYclIxS0doRThoSnp4SjVLWVhCbzN6Y3pFX29sRjY1ZVVpcEtzdW5hZUt6RVZNSlV0Z05fRThSTy05OVBVcnBGUUtSWU5ub3hSYnI4cWQzRC1Nal9NVHVVMTlIb2c2T3JvVFV2Q2hLUdIBtgFBVV95cUxOQzJLd2FqNmhvOU04QjJvT0J3Nlk2NmN4V3M3TjRiMWRTQ05hUjRfbkY5RVRlVUdCUWlnRXN3Wkh4Z2Y1WDV0cUR6YW1rMzJRZjBrS1JZeUtjem5jNlJIMXdxelNzQXRpMFZKVktYb2JrTlVGRUxDU0ZkX0dGX1ZfazF2STJfQ0xfQ25WZVl6Y2VudjJ6V2JObER2UmpLZDRWWS1TT181aDlFbGc2VjBHLVdoM3VnZw?oc=5",
+      "medio": "Alerta",
+      "fecha": "2026-12-03T19:33:45-05:00",
+      "tipo": "anuncio",
+      "region": "Risaralda"
+    },
     {
       "titulo": "Fondo Milagro firma convenio con Manizales y pone en marcha $18.000 millones para demoliciones tras el terremoto",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVjVGWWJFMWhvNERGNHh5SVNpT0JRMjQzbGR0LWZTRHpfOU1RZ1U4T0JzNjhsaW9aelZaNWJVSzJMRWlCV1RCX2lBQndrRVAzejJVT3VGLXI4WWE3a09lREItWktxem9WVzF0S0M5cDNlbHNpWlcxb2xaUEtNSk1PaTd4MmtPN0U5bFRmQ0x3TmpucE9zSjYwMnYzZWgtcy1mNUxEc3R3bW0ySWZOQUk3MDFqZFk?oc=5",
@@ -156,6 +196,14 @@
     },
     {
       "titulo": "Patria Milagro anuncia área marina protegida en los Cayos del Norte de San Andrés, Providencia y Santa Catalina",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSl9DWWs2cWdqZ3NHbW5kYk0xdFlZVGR1RjdXY3Fqb1h6WG03ZDRUc0EyTk5UZkEzMjV5cC1lWkZqYWtETVA1aHA5VHJ5OUt2NzdiMU9maGdBa3BKNUg2QnlMYWpwbnpxcC1wdWZUOU5oOHBtQTV3OHRFT3NOS3VBbkRlWV9HZHFxOFQzV0NDS3UzUGlSb1BDNTN1TDlycmR1eXVDNVZlcVZnZU4taWJGQ1lWTWJITHo1a2s3alZJUHdXYllNZ0VoQmptbUx1T0JWRXBUUzJnR2RGZw?oc=5",
+      "medio": "Ministerio de Ambiente y Desarrollo Sostenible",
+      "fecha": "2026-12-01T06:53:10-05:00",
+      "tipo": "anuncio",
+      "region": "San Andrés y Providencia"
+    },
+    {
+      "titulo": "Patria Milagro anuncia área marina protegida en Cayos del Norte del Archipiélago de San Andrés",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSl9DWWs2cWdqZ3NHbW5kYk0xdFlZVGR1RjdXY3Fqb1h6WG03ZDRUc0EyTk5UZkEzMjV5cC1lWkZqYWtETVA1aHA5VHJ5OUt2NzdiMU9maGdBa3BKNUg2QnlMYWpwbnpxcC1wdWZUOU5oOHBtQTV3OHRFT3NOS3VBbkRlWV9HZHFxOFQzV0NDS3UzUGlSb1BDNTN1TDlycmR1eXVDNVZlcVZnZU4taWJGQ1lWTWJITHo1a2s3alZJUHdXYllNZ0VoQmptbUx1T0JWRXBUUzJnR2RGZw?oc=5",
       "medio": "Ministerio de Ambiente y Desarrollo Sostenible",
       "fecha": "2026-12-01T06:53:10-05:00",
@@ -383,6 +431,14 @@
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQN05heGNoWGtPRnRtTS13b29qcnlyTHZFdWpJeGJkdmtXN3oyZzNwZ2pTb3lROExxSXJGWWZsUU1ZVHYydHY4TmljTWRHQ2JUbFpwRjZsMzBvVU9Td1FLeEhZZjV6X21hWnRsVzh6cHVlUDVFYm1GTC1PbmN6ME0zSWJiR3ZqU0lXeUtfTlhWdFdrY1E?oc=5",
       "medio": "El Tabloide",
       "fecha": "2026-11-28T15:00:55-05:00",
+      "tipo": "anuncio",
+      "region": "Nacional"
+    },
+    {
+      "titulo": "$54 billones por reconstruir y $15,3 billones en caja: el reto del Fondo Milagro",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSGN1aXYxRFJSOUxHbUdacUxpV2VPRDRJTmM5RHA2Y0xDUWl3MTlHV0diZWo5R25oamxoa2V4R0pPaTRRcjdMc2I5TmRYczBrbkJfQVhOaHdkaXFtWmRIZXpWcmI5X3JJcnZQU2hvV0I1aE12S2RMemY1VjVQNmkyUFVMRE5qZ2lnUEU1bEpwaDl4cHEyOFptanJKMDkyenVVZnJfUlBDNGd1MU5PUTNZ?oc=5",
+      "medio": "HSB Noticias",
+      "fecha": "2026-11-28T13:51:14-05:00",
       "tipo": "anuncio",
       "region": "Nacional"
     },
@@ -3144,62 +3200,6 @@
       "medio": "Infobae",
       "fecha": "2026-11-13T08:05:00-05:00",
       "tipo": "critica",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "Fondo Milagro: así va la ejecución de los recursos y por qué el presidente De La Espriella ordenó reversar los salarios",
-      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOZlR3THZXTWxjbUtTRGpTUGFpTW9mY3ZKcGNMM2NkMURneC1YZ3lhTkM5MmtfcER0bHBLYmNxS2t1ZFZTTzVrcV9VMWJRcTQxaWpUNVlXWVhyeFFCdUd0QjV5QnlwWnU4YjBBd3E0azZXSmhtYWZYc3RxZS1NYWQ0bmxGSXJ0cS1IYm9hTTViaEVHcWxPa3FaUC1FT3VmU0dzdU9ZZmJ3ZHFONXZEempCSWtOZ2oteEF2a092eFAwYm02cnpvbmFoaWxyTDlPMGFGcHZBSzBCX3pFTlo3Yng2RC1JRlRHUDN1WUFNbXpnYlB4WE1QdEl1N1JaSU9hbnZxVjZVM0RRd2ZnQ3ZnMmwxS1h1TEhsTDlE0gGeAkFVX3lxTFBhVVRRaVpCMTRUbWFpRjM0Vlk1ejNVOHlEV19aRzFvZkZlQTRIa1RrRUZJaFNSdktTWWJYLTRaaU82WXpwSU5DUHZlUWlUdXhqN0c1dm9vUlZud0IzMk5RRi1CejRUNlFRRWhucjdVWndpeWdUdEtlWGlvMVkwR2h5MEhmLU03WW82bGVXUWhBYXFlN3hKQzA1QXlFaDJLa0tNSWFvWFFFNklaMVJlaWNNcUQ2VE5pTTJKcUhHa3RVTXVWNDhBYllIWVdPUXpMMXpmNzdKT04waU12bjdYTVlQdHMyRW1MdHVxbFhTOFNSeUtBaXJOdXlGZkxZSl9XVFNIQmJyV1BITUtyZWt2OExmUVNQWFhPYjJwOTRzalE?oc=5",
-      "medio": "El Tiempo",
-      "fecha": "2026-11-13T07:52:56-05:00",
-      "tipo": "anuncio",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "Abelardo De La Espriella frena nómina de $765 millones del Fondo Milagro por altos salarios: 'No los autorizo'",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPOGJJQ0FOZXI2SHhSQzVOTjNFanR4ekF6cFZMaGNja0VMZmd1djR2M2hqMnZKVk9fdU8yMVQyUTRLXzhiZUJOMzJaWldFY2tVX2ZJS2l5RFdTMW9zdjBPVTZuLVRIR0lDR3FUWjBuNXd6U0tRVVNtUHNhUjEtVTVyVk9FdURmbGpSMERnaVM4Z1lUY1BkR2VVSUFRZXFacTJwZk1vOWJjektPUkR6RWgyVFZJZG4wVll2MFItMXViblYxSEIyczhjTEF3bXEtZnFLdUZzNWJiNFVsN3lRVnl5MmZEVlZMZF9EcWw2aFR30gHzAUFVX3lxTE5WZ0NYRk1wbllHdjNsTFA1TmdSdGhxT0U5NFMtRmM1M2RMc3o3b1U4T1ppWGUtVVloQ1VNd3c1TmM1a1M1UGFsVWRzeFEtZlptdXRGMGpwczdDXzNSYTVQOTlrSWZLdkJ1S0tPc2d1alZnZFVSVlJCYXRlQy1pU2wxbDlra29NNGdJRTJRTkFoUzNLN0hXX0ZTNzM2S0hNd1pLZ0Z1VndaaFFIUGo4UDcwRElncjBzbFFJREdDdFppR2hIRldQeEtPQ2R1aXZhbGtRQ3VJaDIyclJUNGZpTEt5a2dZc0JwR1lqLVBtaDZ0azN4aw?oc=5",
-      "medio": "Portafolio.co",
-      "fecha": "2026-11-13T07:51:18-05:00",
-      "tipo": "anuncio",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "Los millonarios sueldos de los funcionarios del Fondo Milagro que el presidente Abelardo De La Espriella ordenó frenar: ganaban más de $30 millones",
-      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPY0VHTjNEUUUzMS1rNndONEdkVHViSDhpcUt4OVNXNjJRVlJ3YmhlaW1COTlLa1VTbmpsRDZ4NWFfWjR5aDRjU0txSlI2Rm9pRXl2UzM5RVZQb1ViY3RuSkVPek8zT09RbGNUcWJud0dIY3dFZEdSVmJQWktXdUhaQ1RCei1UOGszSlM1STFXX2JUekd4X0d5VUZyQW1GM1pPYXZTMVFlSUZVc1RIZzRSdzZsQXFNSHZqVnF3MFJ5cVdYMXdfQUFiNlFaNGxqQWJkNmRLbV84d2Y4c3RsenVMSVg3elJpRGVRM1lwU25TU1JzY0lIcjRVeEtoTUMtVkVCUkJmUVFjczViSjVjN3oyV0lwaG02LW5XcncyNTg5U1ktRUFxRF92cnRtSUk3bkFrZjBYS0dac9IBvAJBVV95cUxPTHlHenlRb0JDVVc4eTJBNDFCUEcxcl9VTjRvcWc0Q0VCNnpPTUZ6RWlka2Z4NVplODIyTTBnS254UVB5WlM0bGRVZDE1OUFYOEJBVm4tQkZ4QkdFWHNoMkZXOGFwWE8tQzRoZS1ZSmYzMFdpUS15akxpekJRalF5cGlFa2luZWMwRWZkTkJ2bmIyVGlBZndoYVp3cEFwdWE4Wk9nSkRWQW1RYndLRk1sV2NtZWpWOFFPZGtCdk8yckNlX2JCMS1qNGdiU3UzRnJnUW50ZDVDeTRoamhYdG53dDV1cmhXd3A5RnRBR3M4ZEhuc0xCS3VZd0x1YWRGdjBtNjdqeVc5d1R6eWRORHp2NC1jSUF2eERoMlVlMEdlNjlYZ0ZrRml4blJLd3p6cU9iTkZXZUM0R25MLTN4?oc=5",
-      "medio": "El Tiempo",
-      "fecha": "2026-11-13T07:35:49-05:00",
-      "tipo": "anuncio",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "De la Espriella frenó salarios de Fondo Milagro por austeridad: así reacciona país político",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaFBkdjlRSFVqTUpRQ3dNcVV2V09BV1ByU1dwOTZ6cW4wUjlBbkl5VTdoY3JzdFVfQ2Uyb0ZiME9xa3R1UjA5ZEprbk1Lc2Q2TUZVc3NGbDk1WWpwNUF3M3FNc2EzUjJ4Ujc5cmk2d2hobkJ0cjhpWE01c2IyVXo5cERXNHY0ZmhOY0c1aUhBSk5OaTRjMWFRa0Y0MzFxSi1TYWFERmpVakdrcUtjbDAyeWxDc09IcVhMdW90NXBPM2w3ZkRZeHfSAdoBQVVfeXFMTko5TlpmWmxncWV0TUJ1ZkFQSmVyUGk3MFJqOVFCQVlsbzVlVzU5U0IxRWM3ZXhTNXBVTWxhdWxGelJ4WUdJNjl1Q1VKa0RUYklxMVNPQWFQN29GYnFjcWJiWmxYTHBUb0JmQzVPZ3FFZzRiejR2c2JnT1ZNc2VJMnhGWEkyR0hNM25CUm80SDZoQThrMmNycmNfWklUQmFZRDNiakZlNklmdklha21xdmh4X1NKeVJrVG9QUUNtQXQ4TXNjT3dHOS00d3o2S0RqRWhlN2l0NHNxYVE?oc=5",
-      "medio": "El Espectador",
-      "fecha": "2026-11-13T07:01:25-05:00",
-      "tipo": "anuncio",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "Nómina del Fondo Milagro incluía 27 cargos, más de la mitad con pagos de más $30 millones",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNeEVjYVVRek5Mb3ZiWnk4TWRZR1FlMElCMUJtQS1BZVk2Vmhnd2c2TVVYaHpBUi1zWGNtOUVEV1gtOWRIMEdLM0xWTEhaenBva1hrUE54WkZDdW1Db1k0NXUyYzdMcHhHb1ZLMEQwcmEzTzlsbEp4QnNWWm94TlBHSFRYeGc2eU1zUnVmcklMTHMyeU8xWTBxUzUycFdKUG83R2NHRXh4OHB5RURJejRkWXlnY3BqelFJMlBYT01OekFuNnBDdHprV1JUZ9IBywFBVV95cUxQTUNYeUZVWDFTNnR2QVdrY0xwQUpjeldhZ010MUo0LVRLUklrSTM1aHJWSVJIeU9PaGt4c0NKcHh5eXgyWEtUTGNRQ3c3SXdub0M5dWVNaXE0eXNRVXJVa3hwaDZpOUZ1cTFGUHNzcFI5eHlTdlFYQ1phN3Qtell6OWF0ajJHUnZEd1JscXpkQ2diaWRQaHBwNHY0eHZTZDV2WEtIMVVBZklibGZUUkdjUnJCdU5ZUUt0LXJ1MG83eU1NY0FNYUtaeVdMMA?oc=5",
-      "medio": "LaRepublica.co",
-      "fecha": "2026-11-13T06:50:55-05:00",
-      "tipo": "anuncio",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "Polémica por millonarios salarios en el Fondo Milagro: presidente De La Espriella intervino",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUi1rV2V0a2xzanEwQVBwMW1hUUllN0plUU04Mjg3Nno5RW5tRHhpcDQxa3QyOFlhQ1otb09jQU81LTdmcDlxSGpRN2xiVkM5eGdUcTZmWE1sb2NZM2pxQzJ5YllMcUEyejhJRl9GSmx1c05ORkYxUDNhcnBXUUhTUTdIMlpaSGZwQ2ZRdDdRTEhXbXI2aUVickxJbmtqUDdyaXh0cUhRT1h3R0s2MHZ0aHdGdC1LMG5RSFRj?oc=5",
-      "medio": "La Nación.com.co",
-      "fecha": "2026-11-13T06:40:15-05:00",
-      "tipo": "critica",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "Presidente De La Espriella ordena frenar la nómina del Fondo Milagro por salarios que superan los $30 millones",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORmR0YjNGcHRQUktTQjV2YVQtSUVEcVlyS05zSDhrcDZlek52WWdDRXNnM0RJUndPRmRsQlc3dFJ1VkRlVFlrNFZiZWRESUg5RlJaajctT2hzbWlWWi1JMF9mY2RDdERwb2Z6MTRlYUJFSUhsMWU1NHdPR3lwNUVEa1VfYTYwaU5JY2V2bFpNMDl6NGFhRWVWT3VTd3BTeWMwN0VkRnQzWQ?oc=5",
-      "medio": "RTVC Noticias",
-      "fecha": "2026-11-13T06:30:57-05:00",
-      "tipo": "anuncio",
       "region": "Nacional"
     }
   ]
