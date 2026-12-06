@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05T19:41:03-05:00",
+  "actualizado": "2026-12-06T12:19:13-05:00",
   "origen": "robot",
   "noticias": [
     {
@@ -33,6 +33,14 @@
       "fecha": "2026-12-04T21:29:16-05:00",
       "tipo": "anuncio",
       "region": "Caldas"
+    },
+    {
+      "titulo": "Subsidios de hasta $25 millones en Pereira: Fondo Milagro anuncia 2.000 viviendas y demoliciones en pocos días",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWGdKUFowclFjWkJTTWtPLVhZQy1hNnFYbF90dkxFaXlTUllMVW5ta1d4RHVzUDh4akg0WEE0bGRLUXVFdXlZdFptbEF2SWpBX3lib2cyczNLOEpUTEE0Vm5NSzgzSGo3MHlEWTB1dktlbTlObWVybGVabjQ2M3dldkFqLWM5WGNScktOcjFobDBvT3R2aHpqZ0JXa25jN25IbkY2d3pEOVo?oc=5",
+      "medio": "CiudadRegion",
+      "fecha": "2026-12-04T16:30:50-05:00",
+      "tipo": "anuncio",
+      "region": "Risaralda"
     },
     {
       "titulo": "El Fondo Milagro reactivará las demoliciones en 10 días en Pereira. Además, anunció convenios entre Alcaldía y Camacol para subsidios de vivienda. 🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
@@ -288,6 +296,14 @@
       "medio": "Diario del Huila",
       "fecha": "2026-11-30T15:42:07-05:00",
       "tipo": "anuncio",
+      "region": "Nacional"
+    },
+    {
+      "titulo": "¡Sale a la luz tremenda polémica por nombramiento de Abelardo! El gerente del Fondo Milagro es esposo de la presidenta de la ANDI y surgen alertas por posible conflicto de intereses",
+      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOX3hleUR1UW9IVW51am5XREIxUTZ6dFh3UGh5WklmUzUwSXhPOEhwX2FTMU4zb2RVOEZadVZVbEJ2QktEVGlReWhDbDlIWmEwRDNpOVpzcFd1ZjNtUHVqd2EtTTR3YWd4ZXpEUlQ3N18zRnFtTmdZMU1zTGFaMWFmNlpPR0N4cHFHZ19jT19GbGVfcnlvUkMwOWtVaFQwMWZCS0NISVBmS3I1NnFOY21raXFKVXUwYXZjUlVNeHFKZGI4cFVIT05VZ0VjQWJfMHJJYTdxMG9oYTN1NVpJY2dmVmZ3NXZWNWluXzI5TmxyeFlkbUZNZDJib19uVHlOeTRIejVPRkwyM09OcVNmX0JpbWFEOEJWZHlnbEJVcEM2Q181cHNEalNrLUhfbw?oc=5",
+      "medio": "Al Punto",
+      "fecha": "2026-11-30T13:08:46-05:00",
+      "tipo": "critica",
       "region": "Nacional"
     },
     {
@@ -691,6 +707,14 @@
       "region": "Risaralda"
     },
     {
+      "titulo": "$2,7 billones para el Fondo Milagro y desatan pelea",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaEhKM2x2YWM0VXppeG9YNVpPX2RUaWV6RC1aZmo4RHpCdUpjbmRjbnNrTXZiTjh3cjNGMG5EaXN4eXNUdFJBZ3V5UmxJVlhSNVZpdXF0Z3VBZTNsM2hBZEZ2UUR5NTNjckVLNWU4b0IwZ2hsZHE5ZkFVX1FvZDNqMXR5OEE?oc=5",
+      "medio": "Nos Cogió la Noche",
+      "fecha": "2026-11-26T16:10:50-05:00",
+      "tipo": "anuncio",
+      "region": "Nacional"
+    },
+    {
       "titulo": "De la Espriella respondió a críticas por sus videos de \"la patria milagro\"",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOFhLSVd3YUVCNzBvVVF4SkFJdXNHV2NXbUNsR3pOcExkNzlHOVBqLTJQN2V3Q1VXY2daMGRpcjhnb05IUllVMWM5ajR2Q3BiMjZNNF9Pc2ZhRTdiYWNseFpLVUxtbldXalFuV01NQkRKX2ZKTmpfMXhwN21Oc1EzZ21LSmRTN182TVptcUx5bld6OFF2N0JHemVWWkRSUmJNam1td0l2czhTVDZCUnhfRXkxQlRnOERjTDg1Uzl4ME01ZGZUYUhtREdvbDQzdGI0SkNjeVVTd9IB3wFBVV95cUxPLU1KX2JLSld4eTZTaXVXV0g1XzNYZUxtSTlvcVh6U281YXpaeDBQNWRhSG14WWNaUk1ibmNhZ1g4SFlmejhfSkdUOXJ2OFBYQ01DRmpPU3lnNEZXR2daTTBVb3k4LVVHNDk1ejU4SklnbTlhaUh2d0FvMmcxRFJ3cFpEbDFJWjNEN3BmelBMdXloY0tBdmF2cFNiNDdrYXNyUW5UWFNHWUd5cVpRV2JHRkE5enBNYUhCd0dnOTVwNFBZSGxUZk5Xc0ExcFZYQktWRldvMGUwTkllLURyUDJV?oc=5",
       "medio": "City Tv",
@@ -779,6 +803,14 @@
       "region": "Boyacá"
     },
     {
+      "titulo": "Fondo Milagro destinará el 77% de sus recursos a vivienda, salud, educación e infraestructura",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWHkxbG5icnZCVmZCaUpTbHFHd0stVENNQm8wbWs5R0ROckg2Nmk3eWE4LURfRDNNXzVqcVpVZ1lLRUwwS2xTM2RqUnNxQ2JCUEFyb3JPQ0hPUzBvYXhiZkd6ZDU2anVvUTVGUGFGMFFGbGZTWm9RdkZsbEJzSWdWZTFXRkxCQUZVa3JDc21zamk4ajMxS1hTak80dF93cExESVljaHlsTjdIbGxYdmFtVklHN23SAboBQVVfeXFMTlZWaUdqVFNBOHR4azB4VWpmT1lYUE0zd3RkbWItMGdOUHJ5OEZaSkltUlZmeVlTSDRHMnFzd1lPZjhlQjIxMDg4Yzdna0M2OUhIdUJYWGlhMFVlVy1XempSaWdHb21PU2tmOHRUU2Y4b1FnaGZ2WGl3cE1JR3VXdXc1VExzNnA1X1JmMDZRZlVKaVZIZ09zaWZWcGdvR2RCekJIdEtibU9ITElsQV9CN1luRFNCVXlpZWlB?oc=5",
+      "medio": "río noticias",
+      "fecha": "2026-11-26T09:22:36-05:00",
+      "tipo": "anuncio",
+      "region": "Nacional"
+    },
+    {
       "titulo": "Crece polémica en el país por los $2,7 billones de adición aprobados para el Fondo Milagro",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOT0Y5Z2xtYzVtOC11ai1GeG1ORzhING44MlpvS1Fqa01uX1duU3gyNlktdEpwZmdKZGVZbnV4cER3Tnd1RTRkYnFLSjJReUFpN2pwUVpVM3E3VlFOXzlXMXQtclc2akJLem1DYTIzQWlqbGZHNTdwdExkbDBTbnZKZ2s5VDhPbFNEZ1NHb0kxSl9xX2tEQ1dhOGRBTHVXbk1PWjhlbWVpSmdpSFN1YjB0SW1Ib3FScDA5TGFTNmltOA?oc=5",
       "medio": "El Cronista",
@@ -815,6 +847,14 @@
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOUxkNmpiTmRyMmVTdVpXeUkyUHhQM2VzSnFwT3RTWXkzWUZDMUlwN1pmeWJRdFFFcV9vemZ6QTU5SmZKblc2Y3hUSzNRZ3I1ZXhRbDVsN3ZUQVhXQXBhMTdManl2RDZhbVBCYkM5ci1PMmpuZ2VfdEw3RDRod3lfbjlKZ2YwZlU3eklSbXJCTWxmSFNyS1ZDT2FSRFg2d29reHU2aVE2MW5WTGE2b25KbGItRWpyaTk5ZEkyYmJYampoZw?oc=5",
       "medio": "Ecos del Combeima",
       "fecha": "2026-11-26T06:40:08-05:00",
+      "tipo": "anuncio",
+      "region": "Nacional"
+    },
+    {
+      "titulo": "Colombia Mayor y Fondo Milagro: Los cambios clave tras la decisión decisiva del Senado",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbG5JbWUtbkhLMVdRc0paQ1FXZUpWWHA2RjJDV2xsZjh4TGxoYmFLRmg5MkJLLVdlNXhUM1BRUU50SnFCZkk3UFBUSjZOXzV4N1BRcVVvdnlUUmVRVWQwbXFmemRlT2FHQnhHazVvMDkxY3FEekRwblR1TjNldHd2UXJ5WkI5RDNUMlQwZ1ZEdlBCSmNCRlFscnlGU2JQTUpETmJSWFA1MFJ4VUdHODBGRV9tVEVUdElScS1ZTXZKSFBQZUJJdDd4dXhyRUlTMGtIX3dR0gHgAUFVX3lxTFBKMW8wX3dMZ1dOeno4cE9xcDFPX0pGZk5GUDViYjVlWmVoWjMwTEsxN0had2p2ekpIaFJ6RllvNmxsSGgzVXFzMEdLMUlBczJ2ZTBTM2hPZTc5MGlFb3pRZVhlNEt6al9lbFpYT3JERjN0QlRNTnBGUVZERmhYOWxyVHdlNjVUb3Q4dGpISlZQY3dsLVBSS3U5QXBmblhEWjNCWm1PSHZORUpad2VreHp0c1JadmJaNmVxYWdmUDZfNlZNTnM0Rm9yY1BqVzVoNTN1MkQ0VmlZUzJYeWttaUpO?oc=5",
+      "medio": "La Kalle",
+      "fecha": "2026-11-26T03:00:00-05:00",
       "tipo": "anuncio",
       "region": "Nacional"
     },
@@ -3160,46 +3200,6 @@
       "medio": "Revista Semana",
       "fecha": "2026-11-13T10:39:01-05:00",
       "tipo": "anuncio",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "“Al país no se le engaña con doble moral”: MinInterior, Alejandro Ordóñez, al senador Iván Cepeda por sus críticas sobre el ‘Fondo Milagro’",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBVc2ZMYkI1Ry1PZi1VajNuU3lIeXpPWV9JX1NqNXB6SE1EU2p3ZzY1aGNpN3lTb0I3VERJ?oc=5",
-      "medio": "Howl.Link",
-      "fecha": "2026-11-13T10:26:00-05:00",
-      "tipo": "critica",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "Iván Cepeda criticó a Abelardo de la Espriella por los altos salarios del Fondo Milagro y activó un agarrón con el ministro Alejandro Ordóñez: “El ladrón juzga por su condición”",
-      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQWGVna3dkeGNpYkFVSmkyWUFKV08yOXFIUWxTYnVtQWgyeVpZYnZGYzJzSlpyRHhsMWtTc0dEV1U4ZHV3NmF6M3A3NnlSb0JGRTl2cnY4TTdhV2FCdm83X19uS1I0WVJkV2MtUkl2NjZsRjdvcHhQbTZNanQ4aVJSbXRtbXNmSWVjQjJZc3lTMU04RFpsMnV4Q0I3N2ZaSEFQUzZHTERZVVZhcTJGelZ2M291bXJlNFBhaXVtNmluSHhmN0dTNlFQV2NWYUJGNjRSZ0c3a3ZlNm8zcGtfOVZ3ZlhpN1lyZjgxWHpYblkwakl5eGZSaGxJVXBZN0MzRjZTSlotU2FrcEJUTGh4cnZsY1M1aW9vQ1VlRUZ6ZXE1MWgtd3NJOGhoUm1SYk9jeHZITXlQb2s1NFdXdnUyZDRGT9IB2wJBVV95cUxNU3J5b2VBMEZWVThJUlEtdVBCZThJQ0hOYXdTajlRZkxYSHgwcmRYRHlaVklxcktieGtzekpqSzFSWGJIZ1RGV2kwdm5iUjRUeEdYclhmRU9CZHl5UHpMWGFKRnFXVkxtVXFxQWVUa2k4Y0lySi1VaXZhRUZaaWhTVFVFeU9Fc2RLQlZ3Wjh3S1ZoaUJ1QWRlaDk4cWxla1ZsQTR4ajBjV01hZFNkOHlHNm1IZzQ2U2ZfeUtYTVJ6VEZYLXFOSXVaTVMyMmtSVFRzMkMtOEcwSndwYUlPVEppWGU0T1dUMlRmdlB0R1Z6eWdteWFYNUZHZW1paGFGeWVGazRvY0IxUEJYenhNd1NyUHZMZldnVmcwa0JKNjY3YndJVG5rT3NIWlNqM0pZNjRMa19TOFR6ZUFZaEE1VXJBUFF4V0w5NmZPa096ZEw0bUEwWkhxOEZoWktLNA?oc=5",
-      "medio": "Infobae",
-      "fecha": "2026-11-13T09:57:00-05:00",
-      "tipo": "critica",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "De la Espriella echa para atrás la nómina millonaria del Fondo Milagro",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdkxTdms1RjNFdWpMSXJ3VHl2RjhOdkRFemwwZWQ0Q3lNdXRuZG1tcU5EblFQOFlqMUNRNWtPTUJlVkwzeVJpaVRlVHQxb3FldW5QaTc4dm9Va3pNM19tYTRIbVJhQ0dDZlo3U3lTQVZ2c1kzQzVXTHEwWDdhZFpiREZHWUQyVU0xa2o2S2RWYnN3cEdXYzB0ZVhYUnhEWDFsNzRXanBjN3FUdjl3?oc=5",
-      "medio": "La Silla Vacía",
-      "fecha": "2026-11-13T09:50:35-05:00",
-      "tipo": "anuncio",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "Ya hay respuesta de Función Pública por los exorbitantes salarios del Fondo Milagro, ¿qué dijo? | El Colombiano",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeU83WjByV3Fmb1gzblhOX2NsVmlHR1FuYXN6aTJGZVRKVTZZYVpFX1QxUjZZN0t5WUNHV05nQ2tuMThDalhNZUptOW9ZME41dHVoRFYzQzVsRXF6aWVDZTR2MVpzemdKWGV4NjY1azgzWXp4LW1OSGc1VWhOdEgtWW9fVE1ldENVR0o1OW45cnVnNWlOUmIxNWdvOVhVY21idTBlLVN1Uzg1Z9IBrwFBVV95cUxNTndsYmZrazlrcWxpOGppOXI3WFQ2TUZWcWxqYS1fejJROWxZeGxjRTA5V2hUaTVWeGdaRlNHUi1vZWNuSU56X1o0QjRwV3FnVEV2Nk5BTGRyYml3b1ZpYWVMSGg1ZFNKVkZUcllDd0prRXJVNTB1TGtmdXhVaFpfVUlHTTJ1dlNsOEhSV3hlVE1BSGNrMlVrY2dfZllaSmxPSTRES2dlVThrMmNuejln?oc=5",
-      "medio": "El Colombiano",
-      "fecha": "2026-11-13T09:50:16-05:00",
-      "tipo": "anuncio",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "Coordinador de comunicaciones del Fondo Milagro tenía sueldo de más de $30 millones, en medio de críticas por falta de información | El Colombiano",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNR0VGY1BDVW5xcW5Rd0FDOTNpck1xQThJYV84TkdubEx2U3dfcXVhWlZVT0o2SHMwRk15aDNFRm1TSUh0SjdfOXJ1aDNyRkFTQzVxVDRKeGtEcHN2SVc3S0s3TEx4dEtTZDFCbzlnWU5CSlY5Q2NRbEFOYld1NDlzY2MwZ0dmRjZ6VGlZbVcteFFIUTd5YVhDQ2hTTFVDQTFVTEd4OXF3b0J1bXFzWWdBYVRITE9ZeVZV0gG-AUFVX3lxTE5wYVFJbTFyaXF2V0hyR3FBdFFuY2lScjRKR3RPYzRVV3JJX0JwS2JwLXhQYVpIWHlvX3ItWkZ0NzdQUTBYRW0xSUlIMWxhZnh1NFkyZ3B0dmJxZGFnRlVIZWwyM3V6MWtucnNVTjNBX3BvWF92MW1JN0gtZUlpRXJhdV9ZdE40V3dXWkplbXNpQXRmbXhBWDdSb0NWUXQxRVR0ME9uUXBFSG02S3RHMklOelM4RldZY1ZsZk9GWnc?oc=5",
-      "medio": "El Colombiano",
-      "fecha": "2026-11-13T09:44:31-05:00",
-      "tipo": "critica",
       "region": "Nacional"
     }
   ]
