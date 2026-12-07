@@ -1,7 +1,31 @@
 {
-  "actualizado": "2026-12-06T23:26:30-05:00",
+  "actualizado": "2026-12-07T10:56:10-05:00",
   "origen": "robot",
   "noticias": [
+    {
+      "titulo": "Fondo Milagro ofreció hasta $25 millones por hogar para reparar viviendas en Pereira, pero en Chocó aún no define recursos",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOemlKZXY3M1MtWUtvb3F3cFNxaUZxX2xIbWlSOG9ucVhYVUViVXpieHRzb3djN09BeVhJQXJkU1VORWlOeEJsRHphdE1ZbVlid1phYmNydXY2ZFEzUGZ5ZC1ZTUs4cXlwUm5wa2NPOWc4SWRZdEV5MmNWcVJuT3JIMzlJbk03ZFNRLUh1NnZ2dlViVXdHcWNyOWZFOGVTSmtlLUd3dzVRNW1JT0hNVmZYQThSWGg?oc=5",
+      "medio": "IFM Noticias",
+      "fecha": "2026-12-07T09:52:41-05:00",
+      "tipo": "anuncio",
+      "region": "Chocó"
+    },
+    {
+      "titulo": "Fiscalía aclaró que archivó otro caso contra la primera dama, no el que obedece al manejo de recursos del 'Fondo Milagro'",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPLW1hYTFZLVhZZUJDdDlhVTc4R0NTZVRBd2lZVWEyckYwZ2ZqUnF6UDdpdHg2M0NqSVNHeVJGT1g3Nkp0ZnBwaFNGZ19CYnVFTThpeUZiNmtFcG9nblllWC01UXdreHp4azZ5T0s2TUhRRUVFb284QXZUdlJCakFuZFowMWs1TkI3cnA1bFNKZGtrNWVNUWlteDNJd2FaQ3lENlNfN3FxU01KUTY4YXJGa0ZYdFJid3d1M1dnT2R3WV9iQjRqcDZKaUEwMWpKUXJ0bldxQ3RnYlljQQ?oc=5",
+      "medio": "impactonews.co",
+      "fecha": "2026-12-07T09:47:50-05:00",
+      "tipo": "anuncio",
+      "region": "Valle del Cauca"
+    },
+    {
+      "titulo": "El Fondo Milagro 2.0",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTnBaMWxUcS01bXhsUGR5VXpPeU5BT25FSFdjaFRQcU5iZm90WFZxZ3FyaUloMnpfUDdKaTJ1eDZ0Q2JDMy1GRlNlczhUTFFwbk5HRjJDa3EyZE9Pd1ozalFsMnpPcldualhJWHF3VDBHdUw0YjZkQ2d1eVlfLWQtMkFtUXFSVnpnMmFKZldtYw?oc=5",
+      "medio": "La Patria",
+      "fecha": "2026-12-07T00:00:00-05:00",
+      "tipo": "anuncio",
+      "region": "Nacional"
+    },
     {
       "titulo": "Fondo Milagro no concreta recursos ni número de viviendas que reconstruirá en el Chocó",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNemFjTlZEV0V6XzVCbFR2MUFiOXU5LUkzUm5jbHlUMm81VFZ0QmpianM0R0d6Uzd0WTBxcWVmYUJsWWp0bGFhRnZ2eHJtNUdlanNibDVYMGpaa0MtSzlGa0hhYU5VZTRjbzBOM2cxSUdXZWMyVUFZTTU3ZzFOU0Zib2JsZ1MzbXJIeUMxM2JIQWpTTU1sYjB1M3hrZldyRTdrRUJNRWRPTV9pZzY1M0hv?oc=5",
@@ -9,6 +33,14 @@
       "fecha": "2026-12-06T20:30:00-05:00",
       "tipo": "anuncio",
       "region": "Chocó"
+    },
+    {
+      "titulo": "Así van las obras del Mirador del Sol, el próximo atractivo del Malecón del Mar",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWXdyQ0lhNW5iRXM3aTQ3NGppSENqbmVHRmFuTnNwYlZ4eHBDMlBvdXJQcXBaMFhxNllWOUx3VWZmeTlWQXpqTGYxX0t6bXFhWnB0dExKdjVXZnNYUE9vRGFpOE1UM3doelBULXpuNWx3UTBRU0F4cmYxNWRSVjcwSENFWlptVVI2T05EUG9PV1lLUGJLWVNmMWg4djRIWkJCbkhYQm9wX2ZaQVRhb24xUkgzQ1VwcWlZM01JalowV043VnpVeF9Fb29SUQ?oc=5",
+      "medio": "Eluniversal.com.co",
+      "fecha": "2026-12-06T00:00:00-05:00",
+      "tipo": "anuncio",
+      "region": "Nacional"
     },
     {
       "titulo": "La Patria Milagro le entregó a Sucre el primer tractor para apoyar a pequeños productores y reducir costos de producción",
@@ -89,6 +121,14 @@
       "fecha": "2026-12-03T23:13:00-05:00",
       "tipo": "anuncio",
       "region": "Nacional"
+    },
+    {
+      "titulo": "Fondo Milagro firma millonario convenio con Manizales para su reconstrucción",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNenJYaWlQaGU2UEtNQ2ZRQUpOODRGZ2pLeTZTZG9lZld0M05vUmNfQW9ONk4xdVFjZFU4Q0RONTNHOWhXOWQxbWIwNXctSTBGS3hMWFR5UU5HNWdGMnk5TmR1RndLYk9jNHJmXzVFS0paRDNyc2lMVmh2bkJDMjJud2k1QnVDUXE2aWltLW9RM2JnMHFjSjNQTUpWWEFCQmVPQzZuRG84SVdkQno00gGsAUFVX3lxTFBOR3hzWEhadW53eXNBZEFsaVltTkVMdUw2ZmlOdTBGLVlqOWNuYlJzSUF6VnJxNlQwQjJDVTdzdUR0REMxU1BtbEFXcWkyWHZzajdpQVNEVlBpUFVVU0RXSkFBVnhuUnNTbi1fVHUxMEtqcjllVEpBMG9JVHUwV3RuMV83eUhnSGxHS3pZX2ZMY3FUTzM1WWNELXotNGNTaUtBM1dneTNGQ0JSZWQ?oc=5",
+      "medio": "La FM",
+      "fecha": "2026-12-03T22:16:00-05:00",
+      "tipo": "anuncio",
+      "region": "Caldas"
     },
     {
       "titulo": "En Pereira, el gerente del Fondo Milagro anunció recursos de hasta $25 millones para mejorar más de 25 mil viviendas",
@@ -3159,46 +3199,6 @@
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05NXkyRzR5dHZyYTRHZVo0eUpIZ3p6WlktZ1E4RjFpNXpUVW5nVnY5anBxMlZtOWpYNDU4S0o5dWs0dmhxaFNiTkZqUjk0V1RyWVZfNHh2dU5XQUNMRGhNLTMya29MZV9VNUoxVjlJWXE?oc=5",
       "medio": "Hora 13 Noticias",
       "fecha": "2026-11-13T13:30:05-05:00",
-      "tipo": "anuncio",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "Presidente anuncia más de $170.000 millones para ampliar el Gran Malecón del Mar en Cartagena",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaVNmc3ppQmtXRl9kb1loMks3d3p4Y3FUWjlSMU9sUjJJa1QwSGdzLWFkX1BLTmxaaURzNi1DQ1M1TTFRRkJJb3VhWkF1NFFuMFhRdld2TzAteUt1NXZ6YUIwVkpocEFiSkpiRWJSazdXVzJibGFYNGhRVEU1dnduTXNfUGZkdzZDN0ZyMkMweGIxeE1xS1dpanhCWmczWFVxQlB2UWNoMXdZMkVUdHV6dF9qV3ZscWI4QWFucjgtcHBaaWlZ?oc=5",
-      "medio": "Defensores de la Patria",
-      "fecha": "2026-11-13T13:18:29-05:00",
-      "tipo": "anuncio",
-      "region": "Bolívar"
-    },
-    {
-      "titulo": "Gobierno asegura que salarios de trabajadores de Fondo Milagro no están sujetos a escalas del Estado",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWTMwZW8tcktiRWQ3V0tjUEtXWmxRZ3VVY3JKTVVUN2ltakp5WkJ5Q3p0NVN1M3BwdXdMV1lJQ1RYVGZsTnRPSzFUcHhkWDZrekMzUy1UaDhjeHFVelpTb3dHdHBxT2ZINVkyak1kM3l0REdGZHFzWHREYmxmb3E5TEpidzRYMFNIclZSWjA1NV91bTRYMDdqTjNxOWVsUnY3dHRObGc5WjhYLXBOWDVrbFVXd3llM0VTSFpGd1VCR3RFYUVqTzgtZEFCaXQ3eTZp0gHkAUFVX3lxTFBkY0I5NkljRnpNOUUtZGw4eXNXN0dlb1ROV0dka2dUNzBTTzl6dzBteWZxM3Z3Nkg0aGpBOXpCS1loOFh6OGw4cHo1QkpJa25HSFc1ZE9fZGlHNzM0M3N3eElUN2pnTXZuS25xbWMxekJQZ000VmJfeS14NEd3Yzh1WW5pX0hpbm1UMWZfZm8zOHJ3d1hIa2M0T09rcmxhdzJ5OENQZTFfMWJLMzFxMG5WNUNwUFl3eWVLTU5aeEw4ckVDZHNtdUYyWGhady1vOER4THNibkhYZmFPVXRVbXJqMWt4TQ?oc=5",
-      "medio": "Caracol Radio",
-      "fecha": "2026-11-13T13:15:39-05:00",
-      "tipo": "anuncio",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "Fondo Milagro avanza en la articulación de proyectos para reconstruir el Chocó: esto dijo la gobernadora del departamento",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPc2dUd2tMaTJRNFBzdzZsUmxxMlhvTEJWdW9UWEJCdDlHenoyQWN4dlpYWUlrZGpWMUJhTUhGTDEyOFlPcFBJOVJObXVRZlYyZE1RVDVNSGZwNkF6SFAxOTdNUjdUOGFmZTJDcXpYcUowYVZWR3kyOC1DeGlCT3lkZk05T043Q3ZlQ3hYQy1nZy14VGRDeU1jV9IBmAFBVV95cUxPV3dqMmhvLWlRSFR0YUl5ZXVaMTNGUDFsYnRlTUdKZXBxNGJKMHhDbENiOGNfaHA3UWt5cGoycUx0MDl6MDYza1B1d2dCcEJHdTMwdTNwUUsyTzRtRlVTTHlid2RQazJTQlF4bVQ0M0k0WGN3UGM1aThIQjdJUjVjc0g1Wl9DYXJNY0pNekNkY0pXbzFVY3VlUw?oc=5",
-      "medio": "La FM",
-      "fecha": "2026-11-13T11:36:06-05:00",
-      "tipo": "avance",
-      "region": "Chocó"
-    },
-    {
-      "titulo": "Fondo Milagro se rige por el derecho privado",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVkJrRFZGRm5Bb2d1NWRkTTBTWG9pVmp0ekxpenZrOE8zc01NSjZ4ZjlYcUgzelZWcTV5c0FsS1NMcFhLajBMM1dfMHU1QWhkVHc3dHAxWktlTzZYT0xJZ1hlRzgybElMZTBueC1GNDEzeVgzN05pQlhhdGRyZFlhazQ2NjJMTlNuWmlGRU00T0NFQlh6TWJWQ05R?oc=5",
-      "medio": "Función Pública",
-      "fecha": "2026-11-13T11:07:21-05:00",
-      "tipo": "anuncio",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "¿Por qué el presidente De la Espriella no sabía de los salarios del Fondo Milagro? Hay razón de peso",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdlZueWhZdUVmR3dsa2ZTX3g2aElBRXR4eHhJRFRxQlBRSnlyMExkaE8xZnk1MUY0T1ItZ0JSWWlBcUJtQjFDd1AzSUc1WnFjZWl1WmVpSzZUd1U4QnBybV9PZkpJaHRKOVFOV0ZjMmsxMU5pY2duakU4djRPa1FmSUdoWlJlN3ZYSUh4THhJNzhfNmVZOUVrbWNUY1NJWjhUR2Zwb185TG5GN0JrbDJZ0gG0AUFVX3lxTE9BX2JFa3EwaUxtaUt5RXAyU3hSaTBWVUJkQ3VzRGduNHhzeEgzQTNJWlFqN3R6TDR6dGRaT0tKZi1GaHVVVFVObXF0bWV3MHVpXzR4OVNUNjZveHNqeWV5WXRVQjhPTUJnME9Nbk9yOWF6VEhZTmxWSlVpUDB0Mk1sdFhQY2dlQmtLakpycnlORTY4SU91VDc2RURlU3UxRFZKd3J2YW96Y2Vkd1pRTDg2WHpyMA?oc=5",
-      "medio": "Pulzo",
-      "fecha": "2026-11-13T10:48:46-05:00",
       "tipo": "anuncio",
       "region": "Nacional"
     }
