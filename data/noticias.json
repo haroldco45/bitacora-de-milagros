@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07T23:45:09-05:00",
+  "actualizado": "2026-12-08T11:05:24-05:00",
   "origen": "robot",
   "noticias": [
     {
@@ -33,6 +33,14 @@
       "fecha": "2026-12-07T06:15:45-05:00",
       "tipo": "anuncio",
       "region": "Chocó"
+    },
+    {
+      "titulo": "Demandan facultades del Gobierno para trasladar recursos al Fondo Milagro",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaUp0WUlxWDhwdGZKSERScTBGSW96ak1TVzctSHZCNHNOMzRrT2RrMElUTU1rdm56dDJyZW5UM2I1MFNRT1JhRktuN3R4WFZLSTVIOEJrYzA4bV9qN2w1YmgxV3k2SXB4alBoOExCdkFTeTFwc3JlX0hSWG9ULWgxeHRPelY2Vk9lTm1ON2tJQWhhUTJIdUxPbFpSTG5kZWlPZVl5eXRLVHJGdw?oc=5",
+      "medio": "elcronista.co",
+      "fecha": "2026-12-07T03:00:00-05:00",
+      "tipo": "anuncio",
+      "region": "Nacional"
     },
     {
       "titulo": "El Fondo Milagro 2.0",
@@ -3192,14 +3200,6 @@
       "medio": "Caracol Radio",
       "fecha": "2026-11-13T13:52:04-05:00",
       "tipo": "critica",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "Renunció Jaime Andrés Uribe, gerente del Fondo Milagro, en medio del escándalo por salarios millonarios",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRmg3TWRDQ2NHRXZObENzV3NTQV95VFo4bFZaRWFsdVlORUhiUnFMbDcwQWpqQV9rTWFDd3pENUhXdmNQVEtNcmRHODNqWjFiLW9DVDZDdnhKM0g3cFpESWJlQTFUdkdiVjYwMURNUVVFUUV5TFhIVlktMkx1anVJbzVGSHcycUpTWE9OdHJDeDJEOWZuMUFONg?oc=5",
-      "medio": "LA RAZÓN.CO",
-      "fecha": "2026-11-13T13:50:41-05:00",
-      "tipo": "anuncio",
       "region": "Nacional"
     }
   ]
