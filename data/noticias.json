@@ -1,7 +1,15 @@
 {
-  "actualizado": "2026-12-07T10:56:10-05:00",
+  "actualizado": "2026-12-07T23:45:09-05:00",
   "origen": "robot",
   "noticias": [
+    {
+      "titulo": "Ministerio de Agricultura destina $6.000 millones para proyectos productivos en el Campo Milagro de Sucre",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSXZoZnhOV3c0U1pGUjBsa0JWdEJrNllJc052U3Yza2RhSWpWTHdHQ0N4RFl5d1E2VVVPQnF2M3oxeFg1aGFrekR1bDZyeG8zN294cXUxd1lUX1lYVlU1SElvd3FkU3pGMWw4dU1TZTQ3LUZ1VDRqZW9EaE9tQjRqc29CUk5MckJBR29rSzVmcTVXaHZMT2hRR2VTRXRyYWQzU01jWTItRHIzZ0tmVGNWdl81VDVsQWpidGdnbWpzTHJ4dzlXQjRLODFNSWM2QQ?oc=5",
+      "medio": "BusinessCol.com",
+      "fecha": "2026-12-07T12:33:44-05:00",
+      "tipo": "anuncio",
+      "region": "Sucre"
+    },
     {
       "titulo": "Fondo Milagro ofreció hasta $25 millones por hogar para reparar viviendas en Pereira, pero en Chocó aún no define recursos",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOemlKZXY3M1MtWUtvb3F3cFNxaUZxX2xIbWlSOG9ucVhYVUViVXpieHRzb3djN09BeVhJQXJkU1VORWlOeEJsRHphdE1ZbVlid1phYmNydXY2ZFEzUGZ5ZC1ZTUs4cXlwUm5wa2NPOWc4SWRZdEV5MmNWcVJuT3JIMzlJbk03ZFNRLUh1NnZ2dlViVXdHcWNyOWZFOGVTSmtlLUd3dzVRNW1JT0hNVmZYQThSWGg?oc=5",
@@ -19,10 +27,26 @@
       "region": "Valle del Cauca"
     },
     {
+      "titulo": "Fondo Milagro no define recursos ni viviendas a reconstruir en Chocó",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUFBkSGVnV281QjlVY0NTMERvUThmdk45bjZ3LUNjMTAzb2Z3YzhQM1h0ZndySGRXUmNtdTRhMlNoYk5WT1lfWXVhbjB6QlF2cW4xMkJXRng3WW1Na0FtbURNcjcwR1R0UThPUGxkY1ViRkR5WWUyZnlNWkhEYjJfNUtlNXU0MEdyaUxoc1lVR2lZbnZCVGhVM3NEZDV0VUVqU2Nn?oc=5",
+      "medio": "Noticias De Buenaventura, Colombia Y El Mundo",
+      "fecha": "2026-12-07T06:15:45-05:00",
+      "tipo": "anuncio",
+      "region": "Chocó"
+    },
+    {
       "titulo": "El Fondo Milagro 2.0",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTnBaMWxUcS01bXhsUGR5VXpPeU5BT25FSFdjaFRQcU5iZm90WFZxZ3FyaUloMnpfUDdKaTJ1eDZ0Q2JDMy1GRlNlczhUTFFwbk5HRjJDa3EyZE9Pd1ozalFsMnpPcldualhJWHF3VDBHdUw0YjZkQ2d1eVlfLWQtMkFtUXFSVnpnMmFKZldtYw?oc=5",
       "medio": "La Patria",
       "fecha": "2026-12-07T00:00:00-05:00",
+      "tipo": "anuncio",
+      "region": "Nacional"
+    },
+    {
+      "titulo": "Jorge Barón aclaró que su crisis financiera no es por la ‘Patria Milagro’ de De la Espriella: “Salimos de la horrible noche”",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOUVJucHIwTDM4czNaa19JNXFCa3ZTZnVlMEZIdnZLemdSZi1tLVdDbXZYZ0VlaG9qUnNfLXRJUjdBZmRtQi11eV9IV2RlY19BZTIxeUpFVzJNVE9fLVI0cFJRRVNFTXQzYkpfNnh4U3NIX0pVY1ZMQ3hyOU9TWVROUFF4cEMtVWVRczQ3ckxzcEZNcElHNWd2SXN4MTFjVHY2QnhaN0s0cEhYRzJHOG50RzZFTEgwUURUbVhqWVNxOWNXU2x1M3BYd1g4cU1mcE9ZVWFjSF96RnFqRjVSanB0cjBuUVdqM1JXbG1COHVjMk1ydG92SzRmaE9tQlBRWl9fRDR3?oc=5",
+      "medio": "Publimetro Colombia",
+      "fecha": "2026-12-06T21:07:30-05:00",
       "tipo": "anuncio",
       "region": "Nacional"
     },
@@ -3175,30 +3199,6 @@
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRmg3TWRDQ2NHRXZObENzV3NTQV95VFo4bFZaRWFsdVlORUhiUnFMbDcwQWpqQV9rTWFDd3pENUhXdmNQVEtNcmRHODNqWjFiLW9DVDZDdnhKM0g3cFpESWJlQTFUdkdiVjYwMURNUVVFUUV5TFhIVlktMkx1anVJbzVGSHcycUpTWE9OdHJDeDJEOWZuMUFONg?oc=5",
       "medio": "LA RAZÓN.CO",
       "fecha": "2026-11-13T13:50:41-05:00",
-      "tipo": "anuncio",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "Nubia Carolina Córdoba, gobernadora del Chocó, dice en público su salario y habla del Fondo Milagro",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNT2hIZUQwWDJ2NkplNUQ5dElBVmwycnpkVnFOU25TbmdfUmdCWHRWczljdWp0WHFlSW5uVmJWY0NQa0pmSVlUUDNxcXlEVkFyRl82RDJIamdqLThDRmJ0OHNwYjNqYm52V3dlTG56blkzTWNSVHo3X0VueFB4TzczRmhSamhZVkZheEw0czJUSzFBTHB3ZGVMSE94bzlSX0ktRmdJYV93Rm9zOUZSMDRJdkRxYUp1ZGJTRkR1R3FGdDBQc2ZCVndmWWp2YVpTb2FZM25vYzVLa0ZnaEtf?oc=5",
-      "medio": "Revista Semana",
-      "fecha": "2026-11-13T13:46:53-05:00",
-      "tipo": "anuncio",
-      "region": "Córdoba"
-    },
-    {
-      "titulo": "Por salario exagerado, De la Espriella aceptó renuncia del director del Fondo Milagro",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOUXlpVjJFS1dibWtzWnFNc2Zaem9mdDM1V0RkWmlQWTFoZjdMV2FHZXpVODQtYmh6bEFNckM5MFU4SXlQSTJVSVlfT2YzUUxMSWFQb3ZsTnZvT2ozaUpCbkFzUGs4LWN0cDBDY3huVUYtYWRpNGFUTnJOTGhudkNrU0ZYRXNyRzNjX0R6Y2xROFVHMjN2OHFpYzFfbzI5LWxQZDZRQjZwdC04aXdMWS00Y2tNSkhOUzBQV1BWa1F4VzZIbVRMVzdKT0VtX1QyV2ZkV2xYbWtoSE5OeDBzUXJ1ZjZpcXdXLTVXeE5Dblc0c9IBgwJBVV95cUxPWWZsUEpFSGxkR0ZRS2tEczV0X0N1S0xPZHl1TlFRdWdHN3VhUDlUTWFTajZ2dzhzdDNtN0xKQzdzaFMwcnpXN05ERUxLM2pJNGF6bGlQVE1YQ1k1Um9sdGdzSTcwd0lhNUNnUi11eUNjcnZ2MGdnWEFxU0VySEZTT3VFd18yWFVxSm96T2V2T3lIalh2Qlk1aXVmeUxXY2I5RmRzbGZhU3FqTmhLRjlqYlZUb3ZtTTFVWGlZVTk2dmxNZjN6UUQxQ3Jya3JwVnI4WXp3alVUYXlxbElweHFRNm9GdlZMTjdabXRsbGdmOFFEeUFSTGNCalQ3ZjV6aFo0NUZZ?oc=5",
-      "medio": "Bloomberg Línea",
-      "fecha": "2026-11-13T13:42:17-05:00",
-      "tipo": "anuncio",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "De La Espriella revoca salarios anunciados para el Fondo Milagro y anuncia medidas correctivas",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05NXkyRzR5dHZyYTRHZVo0eUpIZ3p6WlktZ1E4RjFpNXpUVW5nVnY5anBxMlZtOWpYNDU4S0o5dWs0dmhxaFNiTkZqUjk0V1RyWVZfNHh2dU5XQUNMRGhNLTMya29MZV9VNUoxVjlJWXE?oc=5",
-      "medio": "Hora 13 Noticias",
-      "fecha": "2026-11-13T13:30:05-05:00",
       "tipo": "anuncio",
       "region": "Nacional"
     }
