@@ -1,7 +1,15 @@
 {
-  "actualizado": "2026-12-08T11:05:24-05:00",
+  "actualizado": "2026-12-08T20:58:21-05:00",
   "origen": "robot",
   "noticias": [
+    {
+      "titulo": "Reconstrucción de Cali inicia con el Fondo Milagro y auxilios",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRk55U3JUYmxhbG5kTTRxcExkU0ZHR2I4RHlSamFqdHBFNjBic2RzbFRvVFRidVUzQ2FkU0JqSG9KUXhRV2x2WGRwT0UwclVaRDJPX2VBbGgzTVhHeGEwVko5ZmFYUU4tN2x4UkxnTHpsS3VjTmNKSG5KeW5ya1k3aHNZM2t1V0dCd0ZNVnhUNnBDeVI0RFHSAaABQVVfeXFMUGJwd1NxWWdaWHk4SXM3SnFFckt3RXBNaUF1YmtQdGw3UFNyQVo0ckRXM09fOUhJQUwxc0wwVXE4eEhGWnA4OFZRWmpNUncyTFpTQm5rZF9DaHZaWkgyOGlWc2RIeFEzcF9VdlQ4TnJDVzZ2TldQTTJpX1d6YUwzMDVKZi1ndVZPUFRjTFVNVG1QdW9raEdsZDVCWDFFekQ2eA?oc=5",
+      "medio": "Diario Occidente",
+      "fecha": "2026-12-07T16:30:00-05:00",
+      "tipo": "anuncio",
+      "region": "Valle del Cauca"
+    },
     {
       "titulo": "Ministerio de Agricultura destina $6.000 millones para proyectos productivos en el Campo Milagro de Sucre",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSXZoZnhOV3c0U1pGUjBsa0JWdEJrNllJc052U3Yza2RhSWpWTHdHQ0N4RFl5d1E2VVVPQnF2M3oxeFg1aGFrekR1bDZyeG8zN294cXUxd1lUX1lYVlU1SElvd3FkU3pGMWw4dU1TZTQ3LUZ1VDRqZW9EaE9tQjRqc29CUk5MckJBR29rSzVmcTVXaHZMT2hRR2VTRXRyYWQzU01jWTItRHIzZ0tmVGNWdl81VDVsQWpidGdnbWpzTHJ4dzlXQjRLODFNSWM2QQ?oc=5",
@@ -3191,14 +3199,6 @@
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZUVFdVhmZ0Vka3h6RkdocEFTTkZSeFlKSTI5Yk5IVXROeVNVZjhkbEE0QkM3Q3hQektTNDROZ2J6eG9sRVhKdU9CZndQV1E3XzdqeGctbm1sb291bllDZmJkRkdMSHlfRU1OSmMxaktUZTluRF96a2dOa3R0czBzVUFOWGdBZjVPQ2RRdlFuYkxhVDVWaGtaTFZKWmxwMjF5XzkzamdBOWc4dU9mbEYtTFZOX09nOURYRUVzSldoQdIBvwFBVV95cUxQS3lFSU1TQW9teXNoMUZUbC1tRzZaZ3VoMW5QNlcxU1A4MkEyYWRwOUhVaTNJbGhqOW41V1ZzYUNiVlA2c3pqQm8waEJWQl9vVmg0VjI5UlRxNHVOb3Z6Wi1ocXg4R1hGVDdHd0hqSmVEV1U3REw5a1BkMktQUk5pdEQ1Z0JWckpTMDZkUlFyWDkyWG05di1kWnhDWnlkX2JZWERBVm1JbGp4VkxxZEdxTHpaN0hxWVNMbHAzOFNkaw?oc=5",
       "medio": "LaRepublica.co",
       "fecha": "2026-11-13T13:58:43-05:00",
-      "tipo": "critica",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "Gerente del Fondo Milagro, Jaime Uribe, renunció en medio de polémica por millonarios salarios",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNc2xxNVRhT1lwc3JUQzZXUE52YUw3RUNMLUNXT2tBMUpySEd2eTVKY2tnaFhZRGZ3Tm9GTzdIVmhKV0FNUmlsZHZWalk2VEhPalBkTV9QWHhmbjJKMWdHU3M0OTAtaW80bEdSMVFYMEx3RWhmem52VkpjWDdzWllYZ2l6cHB4TTZoS0IzajBnOEtfOUxFZVdRdWt6ems0VkRYTGx5V3JBMlFPREZ4Rk5LQWZEbE9kS3lSYm0tVU9uQzZiZUVtT3fSAdoBQVVfeXFMTVVlNlBROVdmMXNCdGpUR3BSWE5VOGhlcHd0SVdKUWtEN0UxdGlPM2FSbkNDeTZ6TGlnZmR4ZGNiUEVRS0E3TGE5eHR6S084THg0S0JtOGx2cjNPQlVLcVNoM1VuM0F6cWctSXZSY3JxcnBnTWVMZ1MyN3RJY1VReks1b1pVVWpPYjZnMEx1a1NVQ3NqRVZ1VUR4SEduU0JvWEhLdDNjbDFtTWx3eG9ULWhZSGl3S0VWdWg5TDFtMkxqMk1IVVk3WmFIc2pnMldrdVVJTmNEdlVsbEE?oc=5",
-      "medio": "Caracol Radio",
-      "fecha": "2026-11-13T13:52:04-05:00",
       "tipo": "critica",
       "region": "Nacional"
     }
