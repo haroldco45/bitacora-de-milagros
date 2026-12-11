@@ -1,7 +1,39 @@
 {
-  "actualizado": "2026-12-10T16:06:54-05:00",
+  "actualizado": "2026-12-11T05:58:36-05:00",
   "origen": "robot",
   "noticias": [
+    {
+      "titulo": "Presentan queja contra minDefensa por el tigre de ‘Patria Milagro’ en el avión presidencial",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeXlQMkdadU54TjhaUURTSkROTm92V1huYTBycmZ6cTY3bVJSN0d3Qk1qVVQzZl9VazVjbmt1bGtCc1p6aDNuQUlDNWJPUERQOU9rY0wyM01vUkVYV0R5QnhFVFNtX2QxNTR3dmZwNkttZVJObmFuNjBqU3hqRWdWa01MTDJnRElKZGtocVZIWjVCQQ?oc=5",
+      "medio": "Minuto60",
+      "fecha": "2026-12-10T21:53:44-05:00",
+      "tipo": "anuncio",
+      "region": "Nacional"
+    },
+    {
+      "titulo": "El Ministerio de Vivienda, Fondo Milagro y entidades territoriales mejorarán 50 mil viviendas afectadas por el terremoto: estos serán los hogares beneficiados",
+      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNMmtHTWdmcGpoTUVVZUg0TEw4Z2ZpMExqOERNRVBCYXo5dVFkQ1BvdGdicjZwNHNaNnlDczZOR3FBazVFZlFSdlpzS1c3aFcxU0I2U3FqeVVoRXp2Z19mdHJteXdWMXhMRWU4dGJkOUdqY1NZenRXREVRd3ZuMGpIRWRIZkg2WXFqbkt2Q2s2MmxKZU85bmF6TWF1ZmZfWFdjbXVEdHNwSXlpMDVBMXFwWVRHWU9wWkxPZjVzYVpGVWt4R3ZjV0FPd1p6MjItQ2dUTzVMdkN3VUp3N2xPYnFpZ2VQM1BTTkV0cm82WVpRdDdDaXliU2h6eXd4TWtuTk13eEVuVE1GeHFWQU52eUt4NkZWQ0IxRXpMRkhjM2N3VVh1cjJiQUhhMtIBwwJBVV95cUxOYlJ0bXFKbkFaVnVJY1NGLTNRUmdfUG1seHRqMkJEY0xXVlRZSVFScEtGSVdzaHVFaFdIeFo1UWVYSDNaS3ZpR2tJUElXaVlnbnI3dnRmZzhmNTYzWE1aclpWVWNBLUs0eUFhWVM0WjZMLXVLYkFUQkFmNE1wZ0NRSWJmOE9uOVVMZVpXSU9CNzFxblI3UHkwZFRPcWFWYmQ2Smk0MjlsY1IycnhIaXNEdnAtUlFiS0EtekI5WlY5dFpHZkhuRE56TzlQYVphNklVVGNFWm5aSDJ6R1RRNHQzSUFDbE8yUGM2bEx2UUo1V01vZ1hSNVBxVFBlaTVwWjJyQ1R3ZXBwVkR1VVBLbzJodVNUSnRxc1ZFXzhUcmFDMFExeFExNFVHWDBBX01JWkFYd1dUUGFIb3U5ejZ1N01DVWxpcw?oc=5",
+      "medio": "Infobae",
+      "fecha": "2026-12-10T20:29:00-05:00",
+      "tipo": "anuncio",
+      "region": "Nacional"
+    },
+    {
+      "titulo": "Fondo Milagro entregará 1.600 viviendas en diciembre y proyecta construir otras 10.000 en 2027",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOT1ZseUFaQXpjUU1nZE43NHR1eGJwUzRMSmUtZXFiNGFETWdNN2RBMUVqOV9fQ2ttQ0RJUXdIdk9LTVdTdVd6d0kzaDZJU2dZQXdZOVZVcktVekNpblU3RFZDZXJqX1ZmemI5M3dTRDhqOF9iN1N2Zk1DZFhYVTFfalJqZWpwNlhEbU5qeWM3RWY1WEFKaVpNeTFpNnluVHg1NG5UWWJmV0h4cjBj0gGsAUFVX3lxTE96XzA1b0JlMnFmdlI1SUFOWWRySDBuWXNCbm9hQWVybXRqU3FaWDBCLW9fTkJiSWhYQXF0SW5faW1yT2N2Q09Pa2VaSkw2Nk1NX29seWYtSjhvVDRWWFVEVzFXZGFCdVRYVTY2QlB5WUhFTmV6YVAtTFFpeEppem5MbGpTc3lCLW5xVVJOYV8wWktTWGdDdkpnYnM4VHFneDdVOVBlNEdUTW1xTEI?oc=5",
+      "medio": "La FM",
+      "fecha": "2026-12-10T20:21:48-05:00",
+      "tipo": "entrega",
+      "region": "Nacional"
+    },
+    {
+      "titulo": "Luis Felipe Henao dio resultados del Fondo Milagro y llamó la atención al recordar a Germán Vargas Lleras",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOXzRUVXlNTUl1V1JGOXpRV1Z1SzJMOHVCTjVYeXlGZlU1T3JjSmU0d3MxYWRQUmtVUWZEUC1xQlE4dXBiOFF5aWUxUDJ5NXdXaTV4QzhfekllSHhzbGF4Z3JiajgzdDFMWnJQS3dHWEZua2lWWk5qVmgzNEJSLXh1QllQM3BtS1B4TzJKcmdxUHU5dVhZMlB3Ui1yX3FzU0w3eV9xcjlRZXBWN3NGNTRSam5Ma21hOVh5YWpmTDljYWU0Uks4R0NRanRVZmRNYi1yREM5YjNlc2Y0RkRlcWVHTGFhSGFwRmhPTzNGeFFn?oc=5",
+      "medio": "Revista Semana",
+      "fecha": "2026-12-10T19:40:10-05:00",
+      "tipo": "anuncio",
+      "region": "Nacional"
+    },
     {
       "titulo": "Cuatro meses del terremoto en Colombia: ¿y el Fondo Milagro qué?",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU2RyUm9EZFNNVE5SejA3Z3ZudmpJa1g2dmRkZGJFQk4ya1RYVnRLVzZLcFI0TlBwbWlSUzNUdlpFUDlnT1lIWVEwOWRJbHJ5RkJTWVRja19uYUp0YW15WjBWeFV3SlBWRUxWdnlPNHFIUjI3UkRHNzVuYTV6enRQdmNxNmR1Z3dJZTQxVFJhN2d3LVc2aVhHVllMRQ?oc=5",
@@ -33,6 +65,14 @@
       "fecha": "2026-12-10T00:05:41-05:00",
       "tipo": "avance",
       "region": "Quindío"
+    },
+    {
+      "titulo": "Avión presidencial FAC 0001 estrena diseño con tigre y frase 'Patria Milagro': así lo mostró el presidente De La Espriella antes de su viaje a Pasto",
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPWGhQUHFReUhGOFVQQldGQlh6UW1YbVNqeFk4NEg2YVF0bk5FWG5JZXVzSXlISVNhbTV2Y2UtSS1iMEJwV2szdi1kdmZSNElwc1lBZlE5RFRHaE1PRGR0NUdFajNrRkFPdzg5R2ZLS2VmdTg5SnNJUlc0aFh4TXg1cUdWNE9JQkJfTnk3TERtTFJTTFBVZ0QwWkM5UU9WczcySVlSd1VLVzFTbXQ3VzRqVWVpV1I3SzNXcUJiU3pVQ2RLT1JYTGN2Vm5GVEh2SGFYX2V3bWZoSG1rNm1pN1pXV0EwYVZCUWgtSWRkQTFIOXpwNEtzMEVZMlRRRTN3NjBCVG84VV9vRkl6NkdpNVJFNm9CS2VURFNIVGJBOTRMc0lIQdIBpwJBVV95cUxPUlB3X3dpYndwVVN0ZGJ5bGE3YnJBVlhGVXVmUG5CTDlLSnl2ZG1PZ1NuWkIybXZIdkxVODZoMmtvQ1NPcnQ3bHJpcXFGeS1nekZSbXhZM0dRWExnek4tOThESUlYbGRGb25vaF9HdzZFeGRvSFEyNDhneEctVXZWb1o2RmI1am8zR2d2SUlVVVpuWUxLU19xNmdiNHI4NW5vV1ZweG5vbG1FUXdVVTJ1dmxQcV83cmVsWjN5dXMyNFJWTmhYZmNvSG9HSElUT0wyY1B0UUxHaXk5a2pHWUJpODB4ZkxXZE5xZDZiMEsyTjdVdzJIb1pOb0dxZUsyb1ZMTnJrbTFDQVpkMUZZN2Jlcnh4NXpsdzBieWFIdTF6cXlBLUdIc2pn?oc=5",
+      "medio": "El Tiempo",
+      "fecha": "2026-12-09T22:58:03-05:00",
+      "tipo": "anuncio",
+      "region": "Nariño"
     },
     {
       "titulo": "Presidente Abelardo de la Espriella anunció millonario paquete de inversiones para Nariño durante jornada «El Milagro de las Regiones",
@@ -3160,46 +3200,6 @@
       "medio": "Noticias Caracol",
       "fecha": "2026-11-13T14:26:32-05:00",
       "tipo": "anuncio",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "Renunció Jaime Uribe, gerente del Fondo Milagro, tras polémica por millonarios salarios de funcionarios",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQN2kwSHdscWFWeWpjcVdVVjJzLXpiSzFpLW82R0JyNmJHMGFVUmQ1MHF3ZG54WFNPRm5QSWNPQjJaRVJNdWpPelpFNXotYzNPMXB0RlJ3di1OeUl5b0tTeEJ0S1k5VkxoSGFScnJCQURSalBwZ2ZJdEVFSzA1cDZnNHczQnUxeF9LbFhmUzV4ZU5ZTWNsZzU4d2tPbmcxNldoMnBBS1lubTRURVJLZzlzWm50MGlvQWN4aDBCWkpHWmU2TGVLUzRaeVduVEM4QVJlaG5JZlQ4TGlYNUMyUEVmZnFQelF1aXPSAewBQVVfeXFMT3NiSFVJbk45UU5RWVlXbC05OGNGSG9Ha3o0Vkx3VV9QaGROcjd5NkxRQXduLXE4QW9NQzR3QVBNamxLQlc2dDJBZ3BLdmR0eEN6V3pHd1g1b0hwbjVnSjluUldtV1luS3hxaU9nN0hrNlRQclJ1WVBOb0d4LWMzVWJvOTlKYzFwNFB3ZG92dTNhdmJtei0zeHBvVWJVQTBNdzhVTmFWSjlMaVRHWDY2YTBmRlhfTHdVcW1kSGZkQ1VyNkdlekdXeFpjelFGZjFXdWVUTHR5cWFUbFZwZGlRNW1ZMFMzUmhQbFBaQjc?oc=5",
-      "medio": "Portafolio.co",
-      "fecha": "2026-11-13T14:25:21-05:00",
-      "tipo": "critica",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "Renunció el gerente del Fondo Milagro: el presidente Abelardo De La Espriella lo confirmó",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSG9ld1FaSVg5QW04djd2aEpxWURFSjA0aUFHTUF4djVWOWlVYXllNFNDX2lfanJhZlQyNnU4Z2lSUkZnUHlha1VjSDMxMjdEaDU1NWxwRnRzWjNCTFpYaFNtbl9Ka2dKbnY5bWJmekNReUpBdmVkOExGX29saDQ2QVJyVFgtbFFuOFU2bXJ3bVAyTUtlMG1GRVRiaw?oc=5",
-      "medio": "Minuto60",
-      "fecha": "2026-11-13T14:21:22-05:00",
-      "tipo": "anuncio",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "Renuncia el gerente del Fondo Milagro por la nómina",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5PYjNkZC13ak5sdW8zZ25zS2VpWlUtdUcyQlJSSm1CU0R2WGFtM245OWRrSlNtSFZCVF92Z1hraElRRExlbVVtYXhueXdvNUZwZWNsWkdDMWdXYnVvQnNiNHRUMF9zOGpocWN6MDlxVUlwaVk?oc=5",
-      "medio": "abceconomia.co",
-      "fecha": "2026-11-13T14:15:53-05:00",
-      "tipo": "anuncio",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "Abelardo de la Espriella sacrifica al gerente del Fondo Milagro tras las críticas por los altos salarios",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQck9WR212NmdwRW81WnQ3bTJjQ180UU53OU8zMHRQQk5oblJmOFlyNXZHbS1OY0VJNFp1a0UzbDNhNDN1LXY1dFd0NHdiWDAxT1A4eFpTMEh5dGRrLTlGUnFHelg1bnZmNTlaN3VKN2p3Yk91WUd5TkdibnhCdTRWSTloSXduTVp1azRyMXBfcExCMWVjZTl3ZHVCVWFHZ2F3TEJvbEg5UmtsZmtySTNaSHo3cHJqR2cxLUlveHdJTGhiRnhTaE9Oc0FINTZwWWlBZVZobEJiaHQxU0J5ZktZUGhJaTA0VVpGM0dwUERKWVjSAYQCQVVfeXFMTXhnNy1mX1JJdEdHZE41UHkzNGhnTExEME8wVEFWOXZVZzByWHNTOGVIRW1wVjNUQ2FBWFpXeHF5REIwVWFocXJOVURHbnQ1ZFBnY2RnYjVSVm1wWmZRNFlaSG5DaXZZODFrVUdkMHhJNWdyVnBNVHg0UTFrNXRVbGpfOU1Ob2VobmlaNWQ1OHdJRzVQNnIzTVd2cTR4cENHRjBhV1Y2MkxKYTJzc3kxWFN5NXI2LWJOdnR0OVBlTk1uT0d4elQ4RjAxWi0tZHFxODd0ZFJxVVBrT19Zc2w0NnA1VGFVOGFDWE4xdk4tallOSENhTU9JUWdvSWNEM3FvekduQ3o?oc=5",
-      "medio": "EL PAÍS",
-      "fecha": "2026-11-13T14:13:31-05:00",
-      "tipo": "critica",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "Jaime Uribe renuncia a la gerencia del Fondo Milagro tras las críticas por los altos salarios en la entidad",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNeGc3LWZfUkl0R0dkTjVQeTM0aGdMTEQwTzBUQVY5dlVnMHJYc1M4ZUhFbXBWM1RDYUFYWld4cXlEQjBVYWhxck5VREdudDVkUGdjZGdiNVJWbXBaZlE0WVpIbkNpdlk4MWtVR2QweEk1Z3JWcE1UeDRRMWs1dFVsal85TU5vZWhuaVo1ZDU4d0lHNVA2cjNNV3ZxNHhwQ0dGMGFXVjYyTEphMnNzeTFYU3k1cjYtYk52dHQ5UGVOTW5PR3h6VDhGMDFaLS1kcXE4N3RkUnFVUGtPX1lzbDQ2cDVUYVU4YUNYTjF2Ti1qWU5IQ2FNT0lRZ29JY0QzcW96R25DetIBhAJBVV95cUxNeGc3LWZfUkl0R0dkTjVQeTM0aGdMTEQwTzBUQVY5dlVnMHJYc1M4ZUhFbXBWM1RDYUFYWld4cXlEQjBVYWhxck5VREdudDVkUGdjZGdiNVJWbXBaZlE0WVpIbkNpdlk4MWtVR2QweEk1Z3JWcE1UeDRRMWs1dFVsal85TU5vZWhuaVo1ZDU4d0lHNVA2cjNNV3ZxNHhwQ0dGMGFXVjYyTEphMnNzeTFYU3k1cjYtYk52dHQ5UGVOTW5PR3h6VDhGMDFaLS1kcXE4N3RkUnFVUGtPX1lzbDQ2cDVUYVU4YUNYTjF2Ti1qWU5IQ2FNT0lRZ29JY0QzcW96R25Deg?oc=5",
-      "medio": "EL PAÍS",
-      "fecha": "2026-11-13T14:13:31-05:00",
-      "tipo": "critica",
       "region": "Nacional"
     }
   ]
