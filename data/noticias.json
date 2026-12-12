@@ -1,7 +1,23 @@
 {
-  "actualizado": "2026-12-11T22:57:52-05:00",
+  "actualizado": "2026-12-12T14:16:19-05:00",
   "origen": "robot",
   "noticias": [
+    {
+      "titulo": "La Ruta Milagro de la Reparación a las Víctimas regresó a Santa Marta con la entrega de $11.394 millones",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMGU0Nk1MR2plLTRvRjBrVHZhTGxTT0t1S1BZbFRMcWV3cWpPSjdYRGQyWGZvNkVUVWdkcWVkcEg2TzVYdmNOWEc0VVliUVpiOTd5VV9RdXVLb2o2dFhadm1uX0FFczBFcUUyREFWS2sxRGM0S1RnRjhhN21XODBaTGwtLWc1SmF4UWNpSEg2aDJhXzgwZFRSRzZhaXlaa0pT?oc=5",
+      "medio": "Datos para la paz",
+      "fecha": "2026-12-12T10:11:36-05:00",
+      "tipo": "entrega",
+      "region": "Magdalena"
+    },
+    {
+      "titulo": "El milagro de la amedrentación",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBMUkliRjR0ZzdCNXRSbXpQbjcwMGhhSWxuTlBzME1GbVdXTTB2NkRlMWFobGtPOEdVSFZJMkl4NXVXSGlWaWJXRk55aUZJcjViRks0WjItZ2k0UzJ0OHF6dTEtT05JalF1V0dpcFVIcjRhODIzdU5nTkNn?oc=5",
+      "medio": "El Quindiano",
+      "fecha": "2026-12-11T23:26:14-05:00",
+      "tipo": "anuncio",
+      "region": "Nacional"
+    },
     {
       "titulo": "Tras cuatro meses del sismo, el Fondo Milagro aún no suma más de 10 contratos y el 95% de la gestión es territorial",
       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOSWdTcXFGMTkwTVFvelNyYkNYaXcyZ01hc3NXV3hrcE1KN0tsZW92T2RIVHhBOUphcXJRZHVFYUx4ZEg3Y2tGVnBVc0g5eGtoQVdTNGJzQlh4eUR3WmRNaVp5NmpzSXhRelByZGFSdnQ4aTVLODJJc2dsVkhOemRwZVNKVXRUZjZWVFNYNVdTU1dlSmRKT1BFVHNqbndvbXgweE8zTUxlLVBTOUxiWnFrOTNWdlhvaEF0Y1RsV0VKemJXMTdpT3NsVkcyZjJQM0hHSFZkV2F4VzBvbl9EeHh4ai16emEyTHBCcEtrZ3FLOV9rcGZBOWhN0gH8AUFVX3lxTE9YbWVXa3RGa2xEMHFrTjdudlhxQlBfYkJGVkhnTDdCVXJFUlJPNzlpZjFIa2xJY2lxOUNGN3hKU2ctcHhYOWRXbjBkX3JPbjVxR1RaZkozaG1IMU5fU3I0Y1hKeWtxeDlzUVY2UHQ2NHFtUXc5eG5tR3JPSFM5M3dVQmhZWkRlSVZfeS1BVHVraUxtYS1zRWQ2aGhsNkVNbHhGTXY2NTk1dk4wLXh4eThWWkNta1JWS1BOai10NS1SQnlBaEtIbWxLX2ZNYnFsREtPaG5WT0gyaEk3WjFvdEphUXNyRTF4bTFHNXJvYk1LUkdEYjI1S0hWbDBBcQ?oc=5",
@@ -40,6 +56,14 @@
       "medio": "El Cronista",
       "fecha": "2026-12-11T10:27:22-05:00",
       "tipo": "anuncio",
+      "region": "Nacional"
+    },
+    {
+      "titulo": "Patria Milagro nos dejó huérfanos: víctimas de terremoto en Buenaventura denuncian ausencia estatal",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeXpzbGJRZEoyeWdWMzBydTliaE9RMmNEUndEY2ZnR2dpdFlobjBUeTU3bE0tZWxUSXl1a25IZmhDNnNGUXJGXzlRTHFjUEo3Rml4eTJQbDBhbFhidHcwQWQ3SDRzS3FBNjhEM3ZkMC1DaVpOZnN6WnhHVGNMLXJFMzdPaFpKYktYLUVROWc1X0VIeENscTI3VlpQSUt1cDRQdzgwQmNiWE5VMGptLVdMWnhucG4zSUVZSEJoOUdybTZGSVRwR2J6MEk4eU9kd9IB4gFBVV95cUxObFRERHhqY2hvNW9OVkJSckRfeGN5dXBtU2NwWDVKQk9EZ3BhXzJBOFdQT2ZnRU9pYkNtTnY2RlJHRDZZbnRmS0JBNEwzOFdVUWlBeWR2ZGo5Tlh1MUFnN1FaS2lGVkUxNjU2LTVzZW5rS1F5dzdydDlsc3lVTFBKWmx6b1ljSFVhcTZuOFJWVGF0b1N0ZXpyNDgybkNEb0FENWRCTmFmMm5mVjU5NDJJWmF3QURsYmMtM0hXRWVjdGp5bDRvYVJHNUk5c2o1SDVQbm1DREFwbVhVYUZTUmVnazhB?oc=5",
+      "medio": "Caracol Radio",
+      "fecha": "2026-12-11T06:54:21-05:00",
+      "tipo": "critica",
       "region": "Nacional"
     },
     {
@@ -3175,30 +3199,6 @@
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUF9QUThPdkxkM3IxOVduN3hlclQ3MnZRY3AwTkZVTzR5V0g5bXBlVmlvQzVCZ3FaUkJhb2xtMEF5SUVKNnY0OVRwbGJJcGRUbUc2ZHY0aVA2VXVtTGlBWXVGSXltb2hCV0Z3amhBRFd5WjE4WmxrVTM1cl9KVkZnNDloT3I?oc=5",
       "medio": "CW+ Noticias",
       "fecha": "2026-11-13T14:58:11-05:00",
-      "tipo": "critica",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "Renunció el gerente del Fondo Milagro tras polémica por sueldos",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUF9QUThPdkxkM3IxOVduN3hlclQ3MnZRY3AwTkZVTzR5V0g5bXBlVmlvQzVCZ3FaUkJhb2xtMEF5SUVKNnY0OVRwbGJJcGRUbUc2ZHY0aVA2VXVtTGlBWXVGSXltb2hCV0Z3amhBRFd5WjE4WmxrVTM1cl9KVkZnNDloT3I?oc=5",
-      "medio": "CW+ Noticias",
-      "fecha": "2026-11-13T14:58:11-05:00",
-      "tipo": "critica",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "Renuncia el gerente del Fondo Milagro tras críticas por los elevados costos de nómina",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPT1J2eFMxZWZEZVdJYXZJbV91QzBOeUNfSFJHN0FQMEJWbk13RW9sc3JGNUFvcVhXalEtN0tjWFZjNWJMR3VQaWpWM3NOekNJSFRkc0tRZEtxLVdLM3JENzJDU3ZRUHRSRTNxN3NUNTBoWnpWcDl6ZnJON1FPd1pjaEs0am9aNmZSY0EtakdyMm03b2VrRHdTaW9BNkRDQlR1dFpzNkExMVZPZk5wOV9J?oc=5",
-      "medio": "RTVC Noticias",
-      "fecha": "2026-11-13T14:53:02-05:00",
-      "tipo": "critica",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "Atención: Renunció gerente del Fondo Milagro, Jaime Uribe, tras polémica por altos salarios | El Colombiano",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM0N3bXlLTTVJaTNzTG9VMzg3a2l3aW5ZTUV2akdBc1YzSGNqcmVpUGJVbU5ZMmY3Uk5KNmpDdFNYWlg4clN6VVkwQkJTbEo1R0tqb002aFg4N1kzNHp2eWpWRmR0RlVqdmFWRm5QWEFhOVNRSnlwQjItNjlKTXZqeG5RUWc5TjR4T3dwdmVGSEoxaXE0WDJpaW1tWWxYRzYxMjVtQXVqc3l1cEIyZTdj0gG0AUFVX3lxTFAyS2xkbWVjQW90NW9ZUUlmWjIzYXVMQUZPM0NKR24tTzRSUTBWRXdvS3A4TFdHaU94czhGbVFXR2FlcmlKOU13Q0ZieDJRcDlIdFkyMWFFdDBxNlZOd3BxekVHcnhIVkl2OW40VFE0Y0dBLWVwUi1FV0F1Rlc0RW5melljc1RpeVIyVlNTMjNoLVFPQVlvQUZYNlo0NnhWX2QyNmxIVl9DLUhmQXdJUVhrbDhPZg?oc=5",
-      "medio": "El Colombiano",
-      "fecha": "2026-11-13T14:44:04-05:00",
       "tipo": "critica",
       "region": "Nacional"
     }
