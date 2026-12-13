@@ -1,7 +1,15 @@
 {
-  "actualizado": "2026-12-12T14:16:19-05:00",
+  "actualizado": "2026-12-13T03:02:01-05:00",
   "origen": "robot",
   "noticias": [
+    {
+      "titulo": "Fondo Milagro bajo cuestionamientos por contratación y falta de transparencia en la reconstrucción",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE90VXloQlFCUjV2MndyeDlPUVNkQ0ZtRzVNS2NjZjg0MFVldVJOLVl5V0Q2MDZnNTMtQ25scWJSeVRKQS1FZ2E4SGltcmVyZGgzWnZmTHFGZUduNkthMWRyU2pZWGRGUkU2V1g3V3dOc1lyYXNmei1MbXhIN1I?oc=5",
+      "medio": "Diario del Huila",
+      "fecha": "2026-12-12T10:23:51-05:00",
+      "tipo": "critica",
+      "region": "Nacional"
+    },
     {
       "titulo": "La Ruta Milagro de la Reparación a las Víctimas regresó a Santa Marta con la entrega de $11.394 millones",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMGU0Nk1MR2plLTRvRjBrVHZhTGxTT0t1S1BZbFRMcWV3cWpPSjdYRGQyWGZvNkVUVWdkcWVkcEg2TzVYdmNOWEc0VVliUVpiOTd5VV9RdXVLb2o2dFhadm1uX0FFczBFcUUyREFWS2sxRGM0S1RnRjhhN21XODBaTGwtLWc1SmF4UWNpSEg2aDJhXzgwZFRSRzZhaXlaa0pT?oc=5",
@@ -9,6 +17,14 @@
       "fecha": "2026-12-12T10:11:36-05:00",
       "tipo": "entrega",
       "region": "Magdalena"
+    },
+    {
+      "titulo": "MinVivienda y el Fondo Milagro destinan $700.000 millones a 30.000 mejoramientos de vivienda tras el terremoto",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUmd2YklJT1lTbXpkdDh4NmtqdVBSRUVKbF9PMlcxUDZqU0xLazR2OFVfYWppTXBGalB5M0lVRUltbG5QaWtFUkhrWjhvRmZVb21IVTdSVmpYRGtheWlELVcxR2s0emxXQjU4SWZxbEl6MVd0T0lMRV94OGxKWGFjMWlSM05fcHhyQnBuV3pnZ2ttNTlnMmxFaDhzeVpjemdWa1c5NW1wZ2ZZS1JpanZlVE45alpJZGc?oc=5",
+      "medio": "IFM Noticias",
+      "fecha": "2026-12-12T09:29:00-05:00",
+      "tipo": "anuncio",
+      "region": "Nacional"
     },
     {
       "titulo": "El milagro de la amedrentación",
@@ -97,6 +113,14 @@
       "fecha": "2026-12-10T19:40:10-05:00",
       "tipo": "anuncio",
       "region": "Nacional"
+    },
+    {
+      "titulo": "¿A unos les llegó el “milagro” y a otros los mordió el tigre? La priorización del Fondo Milagro abre preguntas en el Tolima",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaG42cnVQNEh1d2dvZXlLNlhCVndrR1VFVjctX1JHaFV5dUZJclVKT2tZX3ZiM0ZsRHBDeWRUajdybnFFUmdMOVR2VEE5YmlGaW9JSlhYQ0t4STNxU0ZReGJQZTAxM1M3ejNnM2RYX1MzTHJjczNxbFRnTmhmTG9pemVFeFg1VFJGclozQjFrVGpiVzUteUVEd3dBVnJISG5LZVUzWmRvbHF5cW5IalljZGxFQ3B1clhGRFcyVlUtM2VMbm5UMnhvcUduMVVBd0U1U1BGcWdPUUdveXd60gHiAUFVX3lxTE9OcWFCeXVlWUR6M1VkZU04c3V2RUFqbG83RnJVSTN1dmVMTTBhblJ1VHhaSWdRcmluRlJPMU1fUDJzSWt5bVJ0N0RzVVNoQXlZclN3Tk92dWwxdlZuTW8tSEd1LUdWV09zVTRaX3RxN2x0RFN2MVJGUFhRREV5dkZwTXBGa0dVWmxTdERtR0UzVDEyaE5nNkhxNTJmVmRNS1BrRXlKMFB6b0haOUM1Y3h4LW1yLWt0U2ZWM1R6aHZ1MDMyTjFMZnpuNGxWTHR6dEMxRUUtUllEMzdHNVBSUXpkbmc?oc=5",
+      "medio": "Enfoque TeVe",
+      "fecha": "2026-12-10T16:19:05-05:00",
+      "tipo": "anuncio",
+      "region": "Tolima"
     },
     {
       "titulo": "Cuatro meses del terremoto en Colombia: ¿y el Fondo Milagro qué?",
@@ -233,6 +257,14 @@
       "fecha": "2026-12-06T20:30:00-05:00",
       "tipo": "anuncio",
       "region": "Chocó"
+    },
+    {
+      "titulo": "Jorge Barón aclaró que sus dificultades financieras no tienen que ver con la Patria Milagro de Abelardo de la Espriella: “Salimos de la horrible noche”",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNRkdGbzlUVEUyYkZ2My13Zlc0ZnZNek9qWE5KWlVvTk5zYzk4cG9vWFNLUDhLUTRfZEsxZU45SDcyYjlZZHRvZ1lyU09Ya3pMd2JvaFV1WDVLYjYtWjlzUmZuOHNYWXh6X290dU5XUVFLVC1Ma0hKcE9BUW9hZmFlb0JGbkJXQ3B6V0d1Q091QlhsdG1wbE9DSUcwSjc1dnZDaDJaYW1DRTg4dXNaTmNNcXJNc054bGJVX1VLWDRDbUV3MnN1WGxYQllDVVR1U0pUaE1hcG0yLU1GWHEza1JYQVB0RVV0YXRvSkItRDdRdHVIaThyRXdQM3JfQS1jaVJrdlI0aEJTVVF5Y0RHazU0ZzhDcVo0VVFTV3pyLUlR0gG4AkFVX3lxTE03Z0REX2xWWVVWZnQ5VEdlQk9EVG5zOVVyNkxzdHp3ZFM2bE91eFQwY19oQjdjQkdiZWdfT2k0RXN2YzIzX29DWF9RaFFORWNza19xenVxTHJ1cE1haHFGQkpOSkhBc3FSUVI2d1BXb3NLcy1tY3I3Tk16OFQ2TEhDTTNSRTdiOXRlNEZNV19XMVdhdmhvcUVsZEh3UEw5bHY0ZUZuWVhzOFJndzI5aWM5bXJuV1UyOGhsWlFmaldSRGZocm1qQmZXWkhPQUhlN1UwWllBdTR1Z0h6VUtudTZrM3A4cUV4M0dqRUhRNzFnUzVHVHdoT2hkeWVJZFBFOUtzckhZc2JVRkYzTUNmQkVfNmNyOEdEU2pTcjhmanJzOVhVWlBYeEJGU0ktVVNwUW9XQ1NDNUQ2YQ?oc=5",
+      "medio": "Infobae",
+      "fecha": "2026-12-06T20:13:00-05:00",
+      "tipo": "anuncio",
+      "region": "Nacional"
     },
     {
       "titulo": "Así van las obras del Mirador del Sol, el próximo atractivo del Malecón del Mar",
@@ -3168,38 +3200,6 @@
       "medio": "La FM",
       "fecha": "2026-11-13T15:37:43-05:00",
       "tipo": "anuncio",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "Renuncia de Jaime Uribe al Fondo Milagro genera reacciones de apoyo y reclamos al Gobierno por la reconstrucción",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPNUtiUUNTNEZSbjJEUHNRVXpsTG53c0VwX2UwUW9LR3NKTW5SZ1pHZVFfTi01Q05HSTlWQ2Fnb3FtZkNUa1ZaSVY3cnltNWl2OTdfc0FSMndyTkg3WXhrUmttSXpLTkFaU2NJeVlONVRQUnpBQ0NIbWJMdWJDMUUxdlM3OEptcHFydi1rTENNSGNpU05HSklPYkxFTnZsNWZidm9ISjdjb1ZoSTlSYmhCUFI0d1ZNMWdlaXpKdGdTaWVkREZ2eXZtVjRJa1oyWTNWaU1tR0VZVkNYU3NoSjVlUjhuZDd0ZjB3SlN2dFB30gHzAUFVX3lxTE5mVHBvWlB2SlUtbmxWd3E4VTdyOVRfamNldVZnTjQzMEJVdFlfcmpxTVpTZ1ctR19Va2diS3llQzQ4LU1xbEtNd1BITFlMUU1kemlLbndHSXI3bTIxQnVKWk01RjhNQmVta21LSUpaeFpxLWpYdnJtSTlFUEQ4X0VKdHhSNlRIRWlGVGpBV3NsR1RhLVI5cUhLcVdnR1ZxX3dKOVI0UzRiLTRUZ2VhLWdGay1lbW1WT05STlZBZ29TaXVvY2NHMFVEWUk3LTg2QXVpeUhTeTVRck5oMmVqSVpWRDZKRUQzOVpaaUtQZHNtekM4bw?oc=5",
-      "medio": "El País",
-      "fecha": "2026-11-13T15:26:16-05:00",
-      "tipo": "critica",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "Renunció Jaime Uribe tras polémica por salarios del Fondo Milagro",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQXJJYm5vcEktaUJlWXo0SlZnejFaZm5pVENNNENnb0c5NVYwR09CR1pqbWE4aTVKSWI4QjJkdUQ3ZFdQN2RQbnVIUWZLMi1GODVOcmxnanVnUExDaXBaajc3RWliektNbXdaeEdhX3BsMl9VaUhSZ3JUS3FDcVVyN0p3MWkwZmxONzNGZFlOZlVUTE5TU210bG5naHZOU0E?oc=5",
-      "medio": "El Cronista",
-      "fecha": "2026-11-13T15:01:37-05:00",
-      "tipo": "critica",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "Renuncia el gerente Jaime Andrés Uribe del Fondo Milagro tras escándalo por millonarios contratos",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMGV1TDA4aXpCNDFLblJxS1NKOE5nOTBnQzV1eko2LW5KbDVZcnJZVTI2TXVXelVvd0g4ckZZaW1zRTdaSmhHM1c3ZTRHMW80Yk1mX0FRVWN0Wl9LaHk0M1YzRnlSZE5OeGgzeGhza0hFbVhHVjVLMVNaTzVZRk1jdm9CaUk1Q3ZzTTFfa2lzZjVUR3ZGdWxhZHpfRDV6cTJFVzAtZlBXWlhjVjgxdzkzMUNMSU9fQk13VTZNRTdHRE4?oc=5",
-      "medio": "El Expreso",
-      "fecha": "2026-11-13T15:00:00-05:00",
-      "tipo": "avance",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "Jaime Uribe renunció a la gerencia del Fondo Milagro tras polémica por salarios",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUF9QUThPdkxkM3IxOVduN3hlclQ3MnZRY3AwTkZVTzR5V0g5bXBlVmlvQzVCZ3FaUkJhb2xtMEF5SUVKNnY0OVRwbGJJcGRUbUc2ZHY0aVA2VXVtTGlBWXVGSXltb2hCV0Z3amhBRFd5WjE4WmxrVTM1cl9KVkZnNDloT3I?oc=5",
-      "medio": "CW+ Noticias",
-      "fecha": "2026-11-13T14:58:11-05:00",
-      "tipo": "critica",
       "region": "Nacional"
     }
   ]
