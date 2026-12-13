@@ -1,7 +1,23 @@
 {
-  "actualizado": "2026-12-13T03:02:01-05:00",
+  "actualizado": "2026-12-13T18:57:04-05:00",
   "origen": "robot",
   "noticias": [
+    {
+      "titulo": "Reconstrucción tras el terremoto: Fondo Milagro registra solo 10 contratos y 33 viviendas entregadas",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQXFFYnpCZDRBZkJuTzFudE5EVFZ0VVVQX1F0eDkxcktlWndKY29OTmFIMWFDUEMwMXh1NDlZLW5EU2xpc3hrT0wxR3pnN1NNMl9XWWpmUVB4bTBXQXhVbTRvWGMtVDljZ0tvWWZJclVmTVdVVHJyd3JCaU56a25nTE9DWTJkZDdaUnA5QVNvd2dkYkVmTmlocTR2S3JsVFhHZUJ1UkU4OGQzZ0xISEtubzNXX3J4MHM0emxjb3B2WlpPWEQxZnA2OWxkSjQ2WkxNMlkxal95dw?oc=5",
+      "medio": "Diario La Libertad",
+      "fecha": "2026-12-13T17:13:25-05:00",
+      "tipo": "entrega",
+      "region": "Nacional"
+    },
+    {
+      "titulo": "Avance limitado en la ejecución del Fondo Milagro tras el sismo",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONnEzb1RzSnEwdmdFdllTNktGNXE3NWNqb0Z3T19TQ1JwazBsanJmZlBzT182c2tBTTlEam52Ukp4VWFFbjRtcDZxa3VKdFQzbUU4MnVlakFScGVvSlhhbkFmeWNZcnRjd0U1S09RU1NOWUkyN2tUYU5XQnhRNm1WXzNfV1F2M1JvTlJxMkI4VjVicm02TDNqbmpOWG1zeWV4UUxQT3lSanBjT1d4UWg3Zkw1Q1A?oc=5",
+      "medio": "IFM Noticias",
+      "fecha": "2026-12-13T10:30:55-05:00",
+      "tipo": "avance",
+      "region": "Nacional"
+    },
     {
       "titulo": "Fondo Milagro bajo cuestionamientos por contratación y falta de transparencia en la reconstrucción",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE90VXloQlFCUjV2MndyeDlPUVNkQ0ZtRzVNS2NjZjg0MFVldVJOLVl5V0Q2MDZnNTMtQ25scWJSeVRKQS1FZ2E4SGltcmVyZGgzWnZmTHFGZUduNkthMWRyU2pZWGRGUkU2V1g3V3dOc1lyYXNmei1MbXhIN1I?oc=5",
@@ -57,6 +73,14 @@
       "fecha": "2026-12-11T13:42:20-05:00",
       "tipo": "entrega",
       "region": "Nacional"
+    },
+    {
+      "titulo": "El anuncio lo realizó Jaime Andrés Beltrán, ministro de Vivienda, junto con Luis Felipe Henao, gerente del Fondo Milagro, en Manizales, ciudad en la que citaron a los alcaldes y gobernadores de las zonas afectadas por el terremoto del pasado 10 de agosto para firmar un acuerdo. 🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQbmVIdFhhdUFvb2NMbHE0SFM1a29yNHhEX2U1am1fZ0UtdVNfNXU4emFBcFhoazMxdTBYV3BOaGx5M041ZVhRZ1ZJd3dzeXhiaVRRd0UzNHRST3VvRGJzbk50YWpSTzdzeENnUExubV80N2Voal9aY3dBTDl6QkxmR3o2UmxFandZTXMyR3dZWjYyWXdWMnktLUlWMmdWS1VUT1FFUXREdExUOUJPT0VNdGQ2aTFsdEhkQ25Za3hVN3JRZ2ZoQlI2aDVlcFE2RmV3eVRMeks1RjVVcHdDRVRNUnFkM3ZBZ2lIa0JNakZDd0hsSDNQbWc?oc=5",
+      "medio": "Facebook",
+      "fecha": "2026-12-11T12:16:04-05:00",
+      "tipo": "anuncio",
+      "region": "Caldas"
     },
     {
       "titulo": "Fondo Milagro: prometió entregar 2.700 viviendas en 2026, pero solo reporta 33",
@@ -3175,30 +3199,6 @@
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUWZXcERGV0htRmRBai1xR3FVdEU3RTJSV0dreG1FakZxN3JxT3hUX0xvMWJnaTZucmYxaVNKYUE1VlcxVjRncHBXalJRT2pLUlE4NFVZelMydTVubkdwNmhNbU1iMkhOQ1o5NWtYaVFCN2V5NTkzMGxwVFMtVXVZSWVaNE9wZw?oc=5",
       "medio": "Opinion Caribe",
       "fecha": "2026-11-13T15:52:23-05:00",
-      "tipo": "anuncio",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "De La Espriella reveló las razones para aceptar la renuncia del gerente del Fondo Milagro, Jaime Uribe: este es el mensaje",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQT3N3QlVPVTNvZ0xmMDRWX2JUVXdMUXI4andNa291eWZXQXNKVUlIRzFFMmxJWFQyZ0ZISFN2bWZTY0d5ZkljbVNPM2s1Qkk3VUlCczdZRmpGWXFQeHpWc0dtTWstQWthRDJCNml5a0wwb3Q5VkZqRlJiaXZNZE5NT3lyUk1jSHRhdUhEcWpCdnVHNWZEb1BZZlViQXQ0dWt2aGYxYVRrN0pfNjNtRjRNWnU4bm5sUXNEUjlQWEhSUkdEWnIzWUNzSjhTVXJ5TndvejhaM3VENkZDd2tWb096MzkxR29WZnR0RnNsRmN5S3RISkFmd1pPVl9Zc1RXZ9IBgwJBVV95cUxOc1FOTWlrZkxSVWtQbGU0amRNaEFZWENDcENBYkI1eU1sZ1paVHdvZ1M3dVd4aFNodHRkaXpsVzZhSHlLT1pOdkVZcE9oaVlQMkxuRzQ1NHBLSDFkek5EU3lYckt5bW1tSjNzSU1PUGk2VU5PZTlWeS13TW55WGJva1NSaTJmQVFWMWFPOTE5c2xVb3gweFFFR0IxVWNuNzFmN1dUam1KNFRlb0gwZFFZamp5ME0taE9CTlZOVmpzTzVfZnNmWE1sMEtTZ0w5cjAyS1NqM05oNXhWY0RGWmo5ZFNMeTk0Q256aktfZ3VNWlZYTVpnN3lGZ2ZQVjdyTzRwZ0Zv?oc=5",
-      "medio": "Revista Semana",
-      "fecha": "2026-11-13T15:48:15-05:00",
-      "tipo": "anuncio",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "De la Espriella confirma la salida del director del Fondo Milagro tras polémica",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA3VjBDMWZkaUhKMEFoVVZCZG03SmpSd3pfMHJqa1M4Ykd2aWtjLU93NXlSNDdSeGhQSDdHVHZnT0FaeENEQ2NyNjNOZWoxVkl6VmxhRlNtbk1nN1VPOXJucnhpT2pxS3NGU1d0UGRLOUNiSmhkalB4SW13?oc=5",
-      "medio": "MiOriente",
-      "fecha": "2026-11-13T15:46:33-05:00",
-      "tipo": "critica",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "Congreso reacciona a la salida del gerente del Fondo Milagro, Jaime Uribe",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaGRzNk15cW5DeEhaUkNUV05IVUN0RDl0b1o0cUZJUm1UMlZweDlqVTFGSlhsdjFxZ3JmeU5vZE1ZbTNSZF9TMGNwVmwzX0ZZNkcyOWFlVjdlZlAzWU02SUlxbVlUa1p6LVdPcThNZkVKWUZhSkYtdzNxYUdBTVN5SEt3VWRzVzBraGxtb1lTS0FWZUpVZzFyUENUcmdhUXZhS1N6anVQQm4yZ9IBqgFBVV95cUxOVzh1dFF3MlJ0YlduWllqNThlakliVktuZnU4TmJuUTBFSDhMZlRVMHFXdWZBanlDX2liaFFtdHk3VmtSLUVrV2YzS0puTDh3YnF1bU94MkdBdnZ2THYzbmt4SmJzRUJvQWhvR0dNdWxWY3hPMU1JTkdXXzl1NldKM0RtMHExVF9aX2VkdF9Ic3JQQVlCRGtkYW9WYUtockIyV0l1M0JsY0JJdw?oc=5",
-      "medio": "La FM",
-      "fecha": "2026-11-13T15:37:43-05:00",
       "tipo": "anuncio",
       "region": "Nacional"
     }
