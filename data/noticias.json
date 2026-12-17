@@ -1,7 +1,15 @@
 {
-  "actualizado": "2026-12-16T21:55:46-05:00",
+  "actualizado": "2026-12-17T04:04:19-05:00",
   "origen": "robot",
   "noticias": [
+    {
+      "titulo": "Colombia: renuncia la gerente del Fondo Milagro en Risaralda sin haber formalizado su contrato",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSzNJSGhqLUQ3dVBwMTFMVUxKOGtYb2hUZklsSXQ2bmdOT0lSWVF3OHRiRHBLN05BQlo0OFY2Tkt4NHpMSDJSV0haeEFoSlhldFhmcFVDWHBiTXU3Mld1dk1QM3NjSmwySHJiSURyZFI3aWtfSjhrSmFJRURzV25NU2I0bEZTeVZ5X1ZJYTF0YzR2QUE4UkZKMTJsY2JEX190cmFieVBUU2NIeTFydjdrOEkzQVhQcmxKdmlIcVRQZTZHdjR2cy1FUDYxTl8?oc=5",
+      "medio": "Prensa Mercosur",
+      "fecha": "2026-12-16T22:13:59-05:00",
+      "tipo": "avance",
+      "region": "Risaralda"
+    },
     {
       "titulo": "“Un ahorro de 57 mil millones al año en burocracia”: Briceño sobre el Fondo Milagro",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRnplUkRQVUl4Wkl5blk2UW5nZG1MN3BqRVVRRzloa0pNcjZEczRSZmo4Y3hpemhfaXRVNjNIcHNBTDJjTWVDOUFiTXlvenZETTk3QjVLSW9ZZ1lNMGNDQjFSaUQxWEt2ZnRWS2tMRHZGV0ZKN2FKWDBtQmJvZzR0MjBhU1hKVmhRLVBYaEpQS0oxMUZMV0lCVzJiVk8xWVJLUGNvSWVaMkh3cmJ6?oc=5",
@@ -217,6 +225,14 @@
       "fecha": "2026-12-15T17:00:05-05:00",
       "tipo": "anuncio",
       "region": "Nacional"
+    },
+    {
+      "titulo": "Desde Pereira el gobierno Nacional presenta balance del Fondo Milagro y hoja de ruta para la reconstrucción",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNM2xkOTZwak4tWTJXUjBYa1NHSVdLWEwyZXo0Y3lTU0dmMHJvTUdkX2t4ZTZiTVJuc3BNYWNjMXBYd1NzOUo3N3k1YTFzajZ6cUllbHItcVo4TW1nZlJJclBpRzVacjZSRU9jdkZqUnYxOTRDOEJBWEQ2V2pCeG0wQ28zTGNmQjRmQkxDcFhLQi1Gcjk2WV9vaVJSYzh5OUxPVVNLLTBveVltZTdlZF9zYmVqM1d6US1BNWJZTm9JeDZmU0pjU3N4dVBROUtRZkdNX1pid2FiYzZsVmEzbVVHVA?oc=5",
+      "medio": "El Quindiano",
+      "fecha": "2026-12-15T12:12:29-05:00",
+      "tipo": "anuncio",
+      "region": "Risaralda"
     },
     {
       "titulo": "Fondo Milagro pasará de 260 a 64 funcionarios y así lo festejó Daniel Briceño: “El sueldo se les baja a la mitad”",
@@ -3183,22 +3199,6 @@
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcjlYRUtUd3hjamlfbkFoUllUZXdhU0ZJc3lJTzBiTnVEbFZIVUlPVUhqaXJBcUZhbHo0d3F6a3dPcTg2MzJCZjRqVFZ0VEhPLW9yWDkxYzNNOFFZZUdCNExxa2QtRVNvLXdLbU03WW1waEdPak5fSUJRUXBidFZvLVJTTlVFZ1lDT21ucVlVQQ?oc=5",
       "medio": "Eje21",
       "fecha": "2026-11-14T07:31:26-05:00",
-      "tipo": "anuncio",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "Fondo Milagro: Henao anuncia equipo pequeño y salarios modestos",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTV9VLUV0UXhMLVlKZ3NwcjRibUtTbXZHZndZYW1SMi1GbEowRTNmYVZCY3Y1R2F0UDV1VFZieUdUb3BjajRHbDFiQ1RWNWNUbFJjVWV5Ylc2dHh6MzFnRmdXc0Fja3FhU3Zaci1wTnlmb0lsbmFUVDROQVZBNzdkcEZpVzFnTTdYZTRIQi05S2N1ckRvRGlYc0k5TW9jWGV0ckRV?oc=5",
-      "medio": "El Nuevo Siglo",
-      "fecha": "2026-11-14T03:00:00-05:00",
-      "tipo": "anuncio",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "El exministro Luis Felipe Henao asumirá la gerencia del Fondo Milagro",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBaNEJvdHBtc1hlai01b1FXaGVKTVlUQk9aMnoySFhlMDVVM0l2Zm1NNGlLR1dlajVRLTRnanNCU3gwY2FKYnVyQWotWTVEckR6QXVjYWJ2d29kWWU2?oc=5",
-      "medio": "Boyaca Radio",
-      "fecha": "2026-11-14T03:00:00-05:00",
       "tipo": "anuncio",
       "region": "Nacional"
     }
