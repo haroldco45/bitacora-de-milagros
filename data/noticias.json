@@ -1,7 +1,23 @@
 {
-  "actualizado": "2026-12-17T15:11:01-05:00",
+  "actualizado": "2026-12-17T18:43:28-05:00",
   "origen": "robot",
   "noticias": [
+    {
+      "titulo": "Renunció Ana María Cuartas a la gerencia del Fondo Milagro en Risaralda",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaWN0UUE4RU9SRlpVREg1N2I3TDJmanY2cmpJeGV4SkpwMHNOV1lsU2Q4OGlicnc0eXNyNmM2SmdpbnpEVDJhOUhsdXE3ZHpEZlVEUGhoeDB0blBFXzc4MlctSmVpeVg0bDJhTmVJQ3Q3cENzYWZQcl8xS21YYm1zNWxXLU9URzBpcmlhT0tRREdvTnRHZUlTdjlSY1p3anF4blRBM2xxT1V5Qzd6WEIwblB30gG3AUFVX3lxTFBNN3FHOGtYRWZmQXJWRzhzN0hVQ0VvOG14M3FnT2tUNExCanh3NW9haE91TDF1eF9YcXFSQTJ2RHJzYk9CNW9jRkRCRWRTODhUYW5WQ09IVFFNdVNCSHpKU1FRZmtLLTU2WUdoZW8zZWVPZE1Ucmt6VjAxclJzN215V2lfZGl4VFVMWkoyVkg3eDNmaEQ4OHB0NEZERzltZUppQlExMlN0NW4yRGU4YTRGMGJETVZsZw?oc=5",
+      "medio": "Canal 1 En vivo",
+      "fecha": "2026-12-17T16:32:41-05:00",
+      "tipo": "anuncio",
+      "region": "Risaralda"
+    },
+    {
+      "titulo": "Renuncia la gerente regional del Fondo Milagro en medio del caos de la reconstrucción",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTmhyRjZmMF81dW9CU2VJNHpfck5rUEdtYmFJNWNqRU9FcmF2cHgzVDgwR18wMG5VYW9fMm05VmYwQ1dTVzNKV3RTMGdyeWhzWmJMX3phQ01OcjR0bWpFRzlSNDdVZ2MxX0xzc2VyVTE1cXY5MGIxcXdCSnF5aXlFOWhlUFdfeXdhRnNub05RYkpfWU9YZDNWWHptekdwMFRYOU01aDZVOVNzX05lWi03TjhEMnl2SlVjdlZqNThSb0tENEU?oc=5",
+      "medio": "El Quindiano",
+      "fecha": "2026-12-17T15:19:39-05:00",
+      "tipo": "anuncio",
+      "region": "Nacional"
+    },
     {
       "titulo": "Fondo Milagro, en vilo en Risaralda: su gerente regional presentó la renuncia y Luis Felipe Henao se niega a aceptarla",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYXBUZUtUb3dKdjZmMXkyUFZyMlhmTlVPelY1eWx5b2NXS2lOOU0xdFVTY0Nzd2FvVnYtcVFSZjF3dnBVc1RLMDJkY0xTMmh1Tmg5RDNuZ3F5Ty0yeDNzSENxSmhpQkl4WkV0RHlueDNKWFMwcml0Nm45YTZmajJtT2l6bGwxSTJ3bVBSMmh6a1ZMXzNqWkVNV19TWkRERFpMRmZrTUJfN01DMDZpU1BLdjR3ZDQ?oc=5",
@@ -49,6 +65,14 @@
       "fecha": "2026-12-17T06:35:41-05:00",
       "tipo": "anuncio",
       "region": "Risaralda"
+    },
+    {
+      "titulo": "“Al Quindío no ha llegado ni un solo peso de las donaciones del Fondo Milagro”: Miguel Grisales",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTDNaRFJleTB2cDBjTVFRUnNibTZoN1hVVjhYRDhhREE2SUhxang0SjhlY0syUTcydUQya2NIY292czl0WTE0Sl9fbUczNGhrMW1Ec001MUpSYlJNLU9tVVQ2b2hoMEpGMjJ2M05hUGlhM1dsdXhHVUtGdFU0bVZHU1RMRTFRTmhWaFVlRnpvUmdSNVNId1BUdTNLWkZhUTdoZ2FEaFVXbDNIWHdoZXljUk5VR0d2aERKRnV1ZTJsVEdFVVJPMmkxOWtPMDk?oc=5",
+      "medio": "El Quindiano",
+      "fecha": "2026-12-16T23:02:22-05:00",
+      "tipo": "anuncio",
+      "region": "Quindío"
     },
     {
       "titulo": "Colombia: renuncia la gerente del Fondo Milagro en Risaralda sin haber formalizado su contrato",
@@ -3175,30 +3199,6 @@
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRFB0b2daY2ZkRHYxSW10ZG02SG5SMWN4bk15V3I1aFRRYlVHY2ctSWlnMjYzMnZYcm5uZ0JDOWJ2YjVqRUxjc29sVVVLZjhhMUFSZmNKVTFFRTQ1SHZsWE1rM0ctcE53NFp4ZFpmZGg5VDFzdkhXbDRVZGVJemFFbzV4SG82aUtkSWFrRXJ6UEo1aDBmUGh3NVFYcU9MaDNIRkR5VkV5TExSZ1FjVkctZVlfdGFJaHhVTnl1a2hsWTM5QXFzV19HRTYtRndzNDY5WExrWUtXenJFUQ?oc=5",
       "medio": "ELHERALDO.CO",
       "fecha": "2026-11-14T10:31:42-05:00",
-      "tipo": "anuncio",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "Luis Felipe Henao asumirá la gerencia del Fondo Milagro",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVFUtLTdOS09wLU1KX1dFcG1QaFFWQXNPODFYOXpuSHJTZTJhZ2xwNGZXYUVRZmxnNVlnQnRialFXcXRLMWVfRU1TYXEzUkNJeGkwSUdPN1d2WjdET2RnZ1h0X3FNZUpSR0Rnc3prLWEyMTJhNE5zUVVMa1JOb284blZkanBEdENBWDJMdlpybnJHUQ?oc=5",
-      "medio": "El Cronista",
-      "fecha": "2026-11-14T10:28:11-05:00",
-      "tipo": "anuncio",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "“Modestos y austeros”: Luis Felipe Henao sobre salarios del Fondo Milagro tras su nombramiento",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNTFDSDlBeFM3NFhKaDE2WE1rblViQThTaXBzSVVuMjFDZHBCT1JoQ0c4NVI5bUQ0Z2JabnpHTXBxSzM1elY3MHdTbVpWbFlJdkEtb0tRckY4Qkl6RE5pWWhsNGZQSXRhSno1eEFpR2p0c2pUN1NCa3hvaXlQa1F4NW9ra0Y1LTdKUWM2Y2xMenNPamhkeXRSbHdzOGRSWkhBTmhjM0hjSEh1V1owUTBmMEVWYW45RlljLVRTTTJ1aTdDSHdtVUZCTFlUVUdrMWd5Sm5N0gHgAUFVX3lxTFBndkI1RTVFTDRRbnBOdkdHNVpDdjVZbF8xRUx6RHc1Um96QjROcW5fVmVlUjdXZWZwQzlSeWlXYm5iYVBObjVqdXpSTGVxTlo4NF9mUE1nZGctTTdGVGY5cVFRRmRQaHZ6YkJzMTNXczJGMWcyYi1pcHpMUHZfQmlDdTdxVE9XckFpS2EzQWw5UXd4MWpTSk16NGVyeE8xakpfRWVVMUVNT1JXR0o3NXdMTU9rUlFOVUFTZkhpaU5vOTZZNWpDbXJtQlZPbzlqQVhCTnJ3ekZqUDZHeTJlUjJm?oc=5",
-      "medio": "Noticias Caracol",
-      "fecha": "2026-11-14T10:27:09-05:00",
-      "tipo": "anuncio",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "Fondo Milagro: Luis Felipe Henao dice que trabajará gratis tras escándalo por millonarios salarios | El Colombiano",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRUhXRnVyYWR5SXJhbDhlLW9BRGlMeE9McGVmdmlHY3gxcThzOFVBdERla2dESDQ0TERvbm5YOUUyZTJNSmgwX1Z3VU9QVzBrMi1DMHJudWVZMTliZ2pXbjA0TWpqdDZjZndUOFQ2U0o1cW1zaUpMdlE0QlZZNDZWbTdXWVppV25DaXhrQk5Wd2RIanN3bkwyNnp5dDBpZ1l4SlVKM9IBqgFBVV95cUxPaUExOTh3R2xsVy1ZenVFc3JOYWJfZ3hZaG9oblIzZ0ZvMG56WlhqNjBxWDVTTDNEUVlJZHByaHRpc1ZOMHdsLXY1RGlsQTdLMUJLS3ptblNfM3hpX05IUzlDMTBvWUFFdWs5ZHpWYkxxWVdpQk9JSmU2aFMzM2N6aUdEQWswdUxGTExZMEtLX05Cd3FPV2NiX3o0eGtTQjZ3OWtyM1V4YVZNUQ?oc=5",
-      "medio": "El Colombiano",
-      "fecha": "2026-11-14T10:26:48-05:00",
       "tipo": "anuncio",
       "region": "Nacional"
     }
