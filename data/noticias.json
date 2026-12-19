@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T04:29:19-05:00",
+  "actualizado": "2026-12-19T10:06:40-05:00",
   "origen": "robot",
   "noticias": [
     {
@@ -15,6 +15,14 @@
       "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPNzVTbmRsM1VWRkJfQkhNWk1XYTBFMGg4X25lSWhSbi0zYUNtZnJaZXdmWTQyVnFDMVhTSnN1SXBhd0t0UHRSVHlhQWpoVHpIS0oyLTdkd29vSXlmVm9BR0MxMTRuZmxXTkl3Q0ZaMTF6M3UweTlfUzNhYTYwSGFwMTMzS1JtUm1wMUhqZXo2cE0wZWIyR1lMMmdOdWwzYUhxZjBCRWN0UzVxS1ktS1BiOVlsRUdPODItd3ZIeDY0cFQ5VFRxUThvLWYzeUVpbzA0S3RqUEliYWFYX3pVelZ3NU05bklCU21GRWc1Mlo3dEFYMU94Sm9jN0NWUU1HSkprRzlQZWt3?oc=5",
       "medio": "Datos para la paz",
       "fecha": "2026-12-18T12:01:49-05:00",
+      "tipo": "anuncio",
+      "region": "Nacional"
+    },
+    {
+      "titulo": "Diciembre en la Patria Milagro: ni prima, ni sueldo, ni vergüenza",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPc3l3WmxaVk5RODVDN2VGajNFSVUzcmNTblo2YVpmVldhSUl0OGM4ZUpVbFhOQnIwckFjWU5Fcm9FUHhFY1R6WXl2N3puTEE3LU82VkxGMlBmYkRhYU1DN3JPV19yZGVyaGkwU2xGcnRQMHRYUVg4T1VGYy13Si1VTzUtaXhrWlNrY1luN0JQeWjSAZYBQVVfeXFMTmVnRjRZZ3NZNFdlMjFBbm14SFRJeWN2U0pXSUMwSldlNUpBMXJoVl9SWm4xX3RhRk5YYUM2dFZLcVhzenQtNkVVeVl2dXNUdXVqREl0aGtxbUlyQ25ZTk9lZlp2Y2ViRjZxU3dtYkFCWlNBUlBBOE00UjJ2Y2JfcWtTY1l3YVdfa09sY0RsVTZ5bXh5VzVn?oc=5",
+      "medio": "Enfoque TeVe",
+      "fecha": "2026-12-18T12:00:14-05:00",
       "tipo": "anuncio",
       "region": "Nacional"
     },
@@ -3192,14 +3200,6 @@
       "medio": "Focus Noticias",
       "fecha": "2026-11-14T12:28:05-05:00",
       "tipo": "critica",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "Luis Felipe Henao se pronunció tras asumir la gerencia del Fondo Milagro: prometió una nómina “modesta y austera”",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxONWFUY09wMUlKUklFU1NVMnZWbXVpOGhaZVpxWnh1eDEzeFBMajJTRmdVcXJCT1FqTGV5UkNTWmFNdzNjT0E2ZHlyYVNCMU45UXRYSERoUFZoYVhQVW1LRndFbktDVVRrbkdjbDhNa3R5c0xyN0dxcUZxTG9xZ2JVRnJ5OEk2eEZkbEY0TXpmV2FwbmdPT3NudkhZWUpHMnhTWldkUnJVSmMwT2VGNC1waHZISXl6OC1NSW9KVzhITWNKLTBWODlWVXUwM2NPVXBZQzBWMmhhZkJ2Sl9mclAzMVpVT0VhMFpCOEVn0gGGAkFVX3lxTE5lS0J2V3ZUVU9BNVR5VUpIcWRkeU84V0ZTSjZJTDE0VkxTTDU0YmpabGZERGZfZVNMbUdPVVM4YzBOcUVNay1zRVhDUExDcVNwU3I2SEFualgwU1ZaU1NLTEJtVlI1eW5fVnRZVUl4dkhLY053MFBZaXRhRmZlWXRPYWh6U1hFWmZTaWQ4eHRfVlk1QUltVmN4dEtGRlhEWWRGWTJkYXo4dkpRYk96SjliMzB3c3NmY2FjQVV2aVkxcTZ1ZWdNWl9JRjdBRzdoLU55MHp4VkhqU3lfYXZkQVB5VG5ZSG1CMXVVZE05amhHQnV1aXZjbTNvY3VlcGt3bVRDRzV1VXc?oc=5",
-      "medio": "Infobae",
-      "fecha": "2026-11-14T12:27:00-05:00",
-      "tipo": "anuncio",
       "region": "Nacional"
     }
   ]
