@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T18:46:52-05:00",
+  "actualizado": "2026-12-18T22:03:09-05:00",
   "origen": "robot",
   "noticias": [
     {
@@ -143,6 +143,14 @@
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNRHhiNkVLOE5tRm1VU2ZXOEY2SEZOUnhxcUtYVExUM1laMXAxZDh4RnZ5Y3hhVFBDTUpQZFpxODk3UkJGcTBqZlhtQVZNRE02ZEFsbGR4UFNHQWtPUC1VeWVOMC1PMS1UX1ZuQmJ2LU9XN2Z3TUI5UktLSUhlb1FNOHVwWVlwZ3BPRTdJdk43NEJLTVVod29sRndIcjFTWUN0TDZ3SE5OdTNDcV9QdkQ3UE5iRjVpNDljRlhhZzVnYTJmRjhfdWF0ZVhaSkZJMlZURnFCczlwYjl5cHVYTUh3SV9wYnJOam1uVWc?oc=5",
       "medio": "Facebook",
       "fecha": "2026-12-16T15:02:36-05:00",
+      "tipo": "anuncio",
+      "region": "Risaralda"
+    },
+    {
+      "titulo": "Primicia | Henao no acepta renuncia de gerente del Fondo Milagro en Risaralda: “Ella es fundamental” | El Colombiano",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbGNnOXdjYmZsUnAtcGVISmhWWmFBUmwyUlRaYm1neFJLcWl6R2ZXNnl4LS1YXzBzU1p2cWkzQWwtajh3eGRKalNIR0wyQWZvZXBqY1Z4TVRULXdsTm5MVHRtVVJNSUZFZzFCYzlvOS1DajdkMnI4NjlNRWZhUUp6Mi1vckEtdG54TUNuQ3NISUJRSElLUkxreHBmUm9vSlZZNnUwZlVlbUYtUW5qQkVrNG5JWW1RYnRIVVlfdEtZRFRKNkY1aGx6Rllpd29DYzM00gHWAUFVX3lxTE9OMmlUcXhVVTQ4MzlWdDFYUGkyRV9RR09UTDJuWlVoTGdsdzNEc21ERFJLYXlsNkw2MWpoM1pSaTRBZ0JuMm1FeHp2alZDUi1WM1BYVDlKLTRfQlJidkhtZXlVNVg2WU1rc2lleE5TT1ZRSGI3RzBiSjZHRWJDX0ItZW1FVEZPQWJRdm42eUkyUXZIWFU5RzEzQlpReEZRcElIOVdIanFjRjZrVGlfcFNQcnVhRmNmSUxzaUdUYzdfdnZzNmtNc2xyakQxVzNfU3hGcmZRWXc?oc=5",
+      "medio": "El Colombiano",
+      "fecha": "2026-12-16T14:14:49-05:00",
       "tipo": "anuncio",
       "region": "Risaralda"
     },
@@ -3192,14 +3200,6 @@
       "medio": "El Espectador",
       "fecha": "2026-11-14T12:10:08-05:00",
       "tipo": "anuncio",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "Nuevo gerente del Fondo Milagro asumirá el cargo sin sueldo tras polémica por salarios de la entidad",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1idDA3dUpXd0ZXOEc1YkNjaUVZc1dKMEY3MVVMNmp4WndFQkthOERnMFl1eEFWZjRFcHRv?oc=5",
-      "medio": "Howl.Link",
-      "fecha": "2026-11-14T11:04:00-05:00",
-      "tipo": "critica",
       "region": "Nacional"
     }
   ]
