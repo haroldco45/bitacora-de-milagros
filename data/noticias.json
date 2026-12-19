@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T22:03:09-05:00",
+  "actualizado": "2026-12-19T04:29:19-05:00",
   "origen": "robot",
   "noticias": [
     {
@@ -367,6 +367,14 @@
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdGQ0QlhfZXJDZElNWUVFRkVNRWt3a3NxR2VLdzduakFxcmwyay1tcVBQR3dJZnJXODFpNDcwSllPUWdPM1kzY2R5Uy13Z29FbHVSNER1WmRYVlNIUktLVC1jV1ZUUlZ2anliaWZ2SU1xa0dYUzlfQjdzajhEWXdWZmhXWkhQbWEteUE5SFN3SF90aUNYX1VTdDVabS12Sm03ZWxvM2YzWmNnRkRmbElDMEFMRkbSAboBQVVfeXFMTURoR3pnZFd3SUtrM0ltV1ZPOHp0VGtvUTVDZjBzd3RuSWRpR0lCN2llZk9CRFVsclJ2bDJqWlJiaF9mVFdoQ1BaUTFPQlNNMDVIYzBHVUw3emFibHVERUdXeDZFaXpUSE91akNoYjk4a182VGtPYW5Da2JQSEsydFZQdlU4b2lidkdsOWJMbmszMnROTm1NM1hlZTZiSlpWTGNLYnA3U01UcE9mdXZZcTZ5S2FCd1hWRUxR?oc=5",
       "medio": "El Colombiano",
       "fecha": "2026-12-15T07:58:02-05:00",
+      "tipo": "anuncio",
+      "region": "Nacional"
+    },
+    {
+      "titulo": "Jaime Uribe asume gerencia del Fondo Milagro para reconstrucción",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYkp1ZGhpejU1TTJNQ2hyc1B3Z01lb19kdDIwUXI4cFJEVW1WUmxLYWFhalVFQ1l5Q2JkRHJvREtVR3ByWEx4NXRUV3gyT2JuNEl3SG1pa1hqNFYySWgweUtsUnZMMFZ1a29HZW13YzNRa19vN09vazU5bmxGal9HanlaZVhsdDIxRVV2UTZXTFNrNXg2RTZHejdkUnBSZGNMUDVZb0NKZ0xFZFdMaFV0ZWczQ2h6dHRkOHBJZ3YzV3RmY2RMVUJ6dktNbGs?oc=5",
+      "medio": "www.boyacadigital.com",
+      "fecha": "2026-12-14T22:02:36-05:00",
       "tipo": "anuncio",
       "region": "Nacional"
     },
@@ -3191,14 +3199,6 @@
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxONWFUY09wMUlKUklFU1NVMnZWbXVpOGhaZVpxWnh1eDEzeFBMajJTRmdVcXJCT1FqTGV5UkNTWmFNdzNjT0E2ZHlyYVNCMU45UXRYSERoUFZoYVhQVW1LRndFbktDVVRrbkdjbDhNa3R5c0xyN0dxcUZxTG9xZ2JVRnJ5OEk2eEZkbEY0TXpmV2FwbmdPT3NudkhZWUpHMnhTWldkUnJVSmMwT2VGNC1waHZISXl6OC1NSW9KVzhITWNKLTBWODlWVXUwM2NPVXBZQzBWMmhhZkJ2Sl9mclAzMVpVT0VhMFpCOEVn0gGGAkFVX3lxTE5lS0J2V3ZUVU9BNVR5VUpIcWRkeU84V0ZTSjZJTDE0VkxTTDU0YmpabGZERGZfZVNMbUdPVVM4YzBOcUVNay1zRVhDUExDcVNwU3I2SEFualgwU1ZaU1NLTEJtVlI1eW5fVnRZVUl4dkhLY053MFBZaXRhRmZlWXRPYWh6U1hFWmZTaWQ4eHRfVlk1QUltVmN4dEtGRlhEWWRGWTJkYXo4dkpRYk96SjliMzB3c3NmY2FjQVV2aVkxcTZ1ZWdNWl9JRjdBRzdoLU55MHp4VkhqU3lfYXZkQVB5VG5ZSG1CMXVVZE05amhHQnV1aXZjbTNvY3VlcGt3bVRDRzV1VXc?oc=5",
       "medio": "Infobae",
       "fecha": "2026-11-14T12:27:00-05:00",
-      "tipo": "anuncio",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "Se llama Fondo Milagro porque sería un milagro que funcione",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOblpkX0UtSVMxUDVhdDBTdUFTWWlEOFk4bUJOU3NXOWxfbXR5Zk9XMDlndFpEY1NxVzZUQ1pQZXFYTnhvSG9TOFNIZ3VoOExjRWNjU0VweTVIMTAyVVFuQmFWVFdaSHBGNjg4ME1ETU1xaG5ZbTFrNVBqVXNudzktY1cyV2lQLXdFU1ZTMjA4dmJVdFlpQ3IyYXBUZkFkTTFzUFNLaGlha3FrWmhmakNRUTh0WXFnNHFaOXfSAc4BQVVfeXFMUFpiak1XQ2ZaMTZxazRJeW9CSmNDbEhISURIY2FoNkJHU095bE9OMy1yTklkR0JNNXJ5MWNDNTgxQ0VvMFJyQkRJNlZQV1JvV1h4blJnWU9CWWZZc2o2WUhGazN2bTFHTGYtYjlCbkRKaGVvaVRrVFJsRURPa2JXcjBWMWhXRlVkSFV2dUd5bjJGd0k2V0NkYjhkWWNOYmQ0bGdBNmRiQ3lKa3IxS0ZjcnpMLWM4d0ZvWDVnLTlkVlhhRnRBOTJnY0RYdHBhSnc?oc=5",
-      "medio": "El Espectador",
-      "fecha": "2026-11-14T12:10:08-05:00",
       "tipo": "anuncio",
       "region": "Nacional"
     }
