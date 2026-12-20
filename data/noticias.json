@@ -1,12 +1,28 @@
 {
-  "actualizado": "2026-12-20T07:57:20-05:00",
+  "actualizado": "2026-12-20T12:35:45-05:00",
   "origen": "robot",
   "noticias": [
+    {
+      "titulo": "Sumemos el arroz, a la Patria Milagro",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPN04yNS02aWQxVmFfYUJiTUstRWVkcFRTRTE4cm43MmJnRW1TdTlaNlFrTnhadHBIVldkUGpVMVBHY3U1THktM3l4T3ZLZU5fLWhJbENVMmxuV0RwVjFPODhGUHBSbDNjNDNrY2FxZE81ckt3c3djWHFqRE1Zc2hYRTVuUzhOSE9DR3dvVTJndw?oc=5",
+      "medio": "Ecos del Combeima",
+      "fecha": "2026-12-20T08:36:59-05:00",
+      "tipo": "anuncio",
+      "region": "Nacional"
+    },
     {
       "titulo": "MILAGROS DE LA PATRIA MILAGRO",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRVRZeHR0SjJYbU1hTWgyY2R2ejM4azNmUS1lQThWaTJfbllrVG95VmZrNVBTUWpiNzlnb2VTeGRWZzhvT3lfYjZmdGxVY1pmajBFbnpRMnFNTEg5Y3U0N0dwZlBvUmI4enVjUjh2cWp3SXpHZ1ZxaVhISzgyd3ptbWpjQ2FqMmhZcW5yYTktWQ?oc=5",
       "medio": "CAMBIO Colombia",
       "fecha": "2026-12-20T03:04:00-05:00",
+      "tipo": "anuncio",
+      "region": "Nacional"
+    },
+    {
+      "titulo": "La ‘patria milagro’: entre el eslogan y la realidad",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOE5EZjU5ZC1jT2xWNUcwOUZybTE2dmtEM1RBdFJ2WnloeVMyclk0d1lBRHMzUlFpUUNscWoxMnZQdS1TZWZHUkQybXBFQXFrelgtMUtnYmhjOHJWbkNpR0I4ODNrTWFuaHl4U1JuNnd1WjF5blI3d2UyUnRVejViTTV3R3VESVR2Nl82Qk4tajB2NFp0SkNrQVVmaXZvNWI1ZE9BMGFWNEI1TGc?oc=5",
+      "medio": "Vanguardia",
+      "fecha": "2026-12-20T01:00:00-05:00",
       "tipo": "anuncio",
       "region": "Nacional"
     },
@@ -3184,22 +3200,6 @@
       "medio": "ELHERALDO.CO",
       "fecha": "2026-11-14T22:00:00-05:00",
       "tipo": "anuncio",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "¿Para cuándo está prevista la inauguración de la Rueda del Sol del Gran Malecón del Mar?",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQ2ROQ09PYW9TR1kxSk9rUHJLT2RPaFU4YXdHNTVuUkNRQ3NpLWxMTWViSUk1RktwYUZYUW94cFFkQU5CSk5Wd0xpNUdvYW1RUFlZUjdEb2hVVE0ycG1Fd0pCVzMyTUdReGJXSHRQX2ljajdKb1RXSGdsZnVON09GbUQ3a1NhajZncldvb0QtY3FFN1pKbXpaZlFxcVRLNzNmQlQ2TERYb0JPR2xZVVpDSzY3WHNXTGprc2ZSVWN5RWpOQkpKZzZMQVJzYllqVHRJZFBFZlFn?oc=5",
-      "medio": "Eluniversal.com.co",
-      "fecha": "2026-11-14T19:20:00-05:00",
-      "tipo": "entrega",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "Nuevo gerente del Fondo Milagro no cobrará sueldo tras polémica salarial de la entidad",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX1BCTmpMR01yVW1IdlpsYWRNSGROVGg3MGF3MTJPS1JNZlFGOFp3ZDJuRGZhSFpoR1Y5TDh3VTJaVzZ5aUF0Tk53S0NaTElYc1RmMTVVU2I5cGxKcVhUSTZEMURwdm9FZzhJaTk5czBXdVZYTExYdUJ3UWUyekduLXhTZ1JIdmd4dHpMRnhwZTRMQU16NnNhNVo1VmhaaWJHdG1ZZA?oc=5",
-      "medio": "Minuto60",
-      "fecha": "2026-11-14T18:52:22-05:00",
-      "tipo": "critica",
       "region": "Nacional"
     }
   ]
