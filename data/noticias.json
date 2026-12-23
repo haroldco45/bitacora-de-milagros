@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T21:59:31-05:00",
+  "actualizado": "2026-12-23T04:39:13-05:00",
   "origen": "robot",
   "noticias": [
     {
@@ -543,6 +543,14 @@
       "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOb015TzY5MU9VWW5Od0VoTFVjWGd5RHdra0RfWUtleFhiNlhRejBoTG02M2RFRVhBZjRVNlN2bWhLUWV5LVpkZVBYdk5FYVdZR18yZkVLOUwzTHdlWndHQ2ZGLUhCa213UWIwMVFETVM3cmdYMDlRYzVQN2NGYUFRUERBRGtNUTVTYjRONFhaUWx3R3ppdW9sc0tRMlprMUR0RGszczRHN0dmQ3MzcHR3cWZWMzN5T3l1M1hWbEFUbV9sV1JFZnktZEY2Nk05emxNa00zVWlIYjhuQUNvOVNic1VXdHlmVDY4SzFnY2tfdF9kMDM1bGtTZ0RrbjlsZUpKdDliTDh1MU9pQQ?oc=5",
       "medio": "Datos para la paz",
       "fecha": "2026-12-15T18:17:55-05:00",
+      "tipo": "entrega",
+      "region": "Boyacá"
+    },
+    {
+      "titulo": "Ruta Milagro entrega indemnizaciones a 56 víctimas en Boyacá",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOb015TzY5MU9VWW5Od0VoTFVjWGd5RHdra0RfWUtleFhiNlhRejBoTG02M2RFRVhBZjRVNlN2bWhLUWV5LVpkZVBYdk5FYVdZR18yZkVLOUwzTHdlWndHQ2ZGLUhCa213UWIwMVFETVM3cmdYMDlRYzVQN2NGYUFRUERBRGtNUTVTYjRONFhaUWx3R3ppdW9sc0tRMlprMUR0RGszczRHN0dmQ3MzcHR3cWZWMzN5T3l1M1hWbEFUbV9sV1JFZnktZEY2Nk05emxNa00zVWlIYjhuQUNvOVNic1VXdHlmVDY4SzFnY2tfdF9kMDM1bGtTZ0RrbjlsZUpKdDliTDh1MU9pQQ?oc=5",
+      "medio": "Datos para la paz",
+      "fecha": "2026-12-15T17:52:55-05:00",
       "tipo": "entrega",
       "region": "Boyacá"
     },
@@ -3193,14 +3201,6 @@
       "fecha": "2026-11-16T22:19:39-05:00",
       "tipo": "anuncio",
       "region": "Nariño"
-    },
-    {
-      "titulo": "El DNP entrega oficialmente al Congreso y al Consejo Nacional de Planeación las bases del Plan de Desarrollo \"Colombia, la Patria Milagro\"",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcGhuQVFtSU92TldoMm1IYkxGcjZaSUk4cUtwWFVWQnllWkxfeTMtNlNUeG9PY0FqaklwODRrMzB1alVYT0JsWV9zU0hkWEx6RW4tQ3ZxM2tsS2hYRVdjbVRVMGZjbkQ0UzZQcGhDZFRUenB5bV9XcEI3SzFsOGxsSVNVLWFIMW91eDA0Mm1MSnBsOWJEcVlxMkJIZ3d6U1gyZi04TWVQSWtCVXBpMmxYOThlMW8?oc=5",
-      "medio": "IFM Noticias",
-      "fecha": "2026-11-16T21:05:16-05:00",
-      "tipo": "entrega",
-      "region": "Nacional"
     }
   ]
 }
