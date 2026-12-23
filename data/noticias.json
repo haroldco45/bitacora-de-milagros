@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T17:37:46-05:00",
+  "actualizado": "2026-12-22T21:59:31-05:00",
   "origen": "robot",
   "noticias": [
     {
@@ -24,6 +24,14 @@
       "medio": "OkDiario",
       "fecha": "2026-12-22T11:41:39-05:00",
       "tipo": "anuncio",
+      "region": "Nacional"
+    },
+    {
+      "titulo": "¡Cifra récord para las víctimas! La Ruta Milagro entrega más de 28.208 indemnizaciones por $321.912 millones",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQmtFN01aTTZGZnBsSW12ZEttWXNtSHRMU3kwZDdGbFgwWFE1VDZSRzE5OTlJc0h6RVAxZzBob2FQUHBNcnhjZUtJd1RfdXVzQXdaNG5YUDV3SXZFZFVEb2sxY29zMno4T0lpUGtrOTNGN3dUc21BWW10TU51dG1yOXBWckY?oc=5",
+      "medio": "Ayudas 10",
+      "fecha": "2026-12-22T09:44:53-05:00",
+      "tipo": "entrega",
       "region": "Nacional"
     },
     {
@@ -832,6 +840,14 @@
       "medio": "Publimetro Colombia",
       "fecha": "2026-12-10T06:45:32-05:00",
       "tipo": "anuncio",
+      "region": "Nacional"
+    },
+    {
+      "titulo": "¡Convirtió el avión de todos los colombianos en su vitrina política! Abelardo le puso tigre, rasguños y “patria milagro” a la aeronave presidencial y ahora enfrenta cuestionamientos por la Ley “chao marcas”",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQSjg1VGMzdTExVnJrRDZQSEVCZ21KcVFHU1dBZ1Yya21mZXRmaEFIQjVsVHlLd1J5bUkyYW9TcVBEbGJBQ2thZnNKcFJPY3U2OGJ1ODZ2TjZKTVFmNGtRekFXbGRDU0pNbVlBWk4wTkFZZVBuaUFEMzdIaDJlUjBZVW5kSWtSZm85eEFuQWozaXYyNkJWZHc4LXRIRVVQcXRIbGFiYzlQZkQ4YkpzQUdNTUtwbWJfVF9rRjN4eno4d0MwQTdKdUtyWkJrRzYwU2xfYzhDREZMNDA2akFxb1A1dGxTaVl3LXMzZ0Y5ZkhjQnZ0akJVY1hFTHNjdTBhcWhjc1N1SHR3MGd2N0NKZ2tBeXBYXzNWQmZqdVlQVjRJcWo3ZzJD?oc=5",
+      "medio": "Al Punto",
+      "fecha": "2026-12-10T03:00:00-05:00",
+      "tipo": "critica",
       "region": "Nacional"
     },
     {
@@ -3184,22 +3200,6 @@
       "medio": "IFM Noticias",
       "fecha": "2026-11-16T21:05:16-05:00",
       "tipo": "entrega",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "Luis Felipe Henao reemplazará a Jaime Uribe en el Fondo Milagro y anunció que no cobrará sueldo",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaGU5QWstUU12N2IyWnBTUTRGMXhmc3c4M1BnTlhDZUhnd0swZldFOTJKa3FPMVdzUVBNZmYwTGJyd0tmMVVFdnhodlFMLUFKRWg3WlFybUpSUkxJSjhQWlJSSmdwcnNudS0zYTNPNm04WkkwT2g1TUg2dTktWXFhX2VBczNEUFo1cGNzODlNMEg0eG80MGhtM2hlQ0U4SnN0Tl9WYXBMNGxiVVBaRWtYOS0zVTJmMnczWXNUM1pn?oc=5",
-      "medio": "Risaraldahoy.com",
-      "fecha": "2026-11-16T19:01:41-05:00",
-      "tipo": "anuncio",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "Colombia. Plata del Fondo Milagro se ha gastado en sueldos de treinta millones para sus funcionarios",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQS2huREQ4Rzh6di0xYUpwdkxOVWQwYlpoM0dxamVzNXBxWVpoNkRSaVprdW9VTnI4ekhOZ29VWndDX1gxaVFZeTNtQUdSTF9MaXNKdDdOUmJFMGVBYmNweE1iSlZwUVBrUWNrbDc4T3duaEpVTi1vcGxmRjI3SERzU2V1OFUwN0R2YV9YVmFmQXA2UW9nMWVUTXdaT3RrRV9NaDFBdWd1ZEl5OExaOTJDM3BsZHRYZ1MwWlJaMG5JMGpNd0EzdGJlQWZxREw3UDdlM09LWGxqZlgwYU5uZE5UbmNXZm4?oc=5",
-      "medio": "Resumen Latinoamericano -",
-      "fecha": "2026-11-16T17:40:31-05:00",
-      "tipo": "anuncio",
       "region": "Nacional"
     }
   ]
