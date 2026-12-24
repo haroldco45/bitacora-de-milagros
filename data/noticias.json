@@ -1,7 +1,23 @@
 {
-  "actualizado": "2026-12-23T21:02:57-05:00",
+  "actualizado": "2026-12-24T04:03:27-05:00",
   "origen": "robot",
   "noticias": [
+    {
+      "titulo": "Gerenciar presenta al Fondo Milagro una oferta de cerca de 12.000 viviendas para la reconstrucción",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaVlFZFM4ekF6V3JsSVdfTnlnVFZDUUFwb2Exd0F4TkNfcDJDM0xBTjdKOE1TSUJ5bHNmNG5YSEhOYU5Cc0tMVnpROFpuM1lDaTNjM19Hb0pCVVdHWnlXZHI3X1YwREN4Qk5FZWw3V3ZiR1BwS1FJQUdVUm0zLVJ5Y1VPcWlJYlN6bzFUUDhqcTlFWE9BVDBZeXQ1RUZGSEpEeFU4c0hwMFNQUWJkZ1NQb3g4M2kyaG1NdUVkcGV3UTVyQ2EtOUYzYjZDSWxGbEJwcUE?oc=5",
+      "medio": "El Diario - Noticias Pereira, Colombia y el Mundo",
+      "fecha": "2026-12-24T00:00:51-05:00",
+      "tipo": "anuncio",
+      "region": "Nacional"
+    },
+    {
+      "titulo": "Cuestionan contratos del Fondo Milagro a firma que asesora demoliciones tras terremoto pese a falta de experiencia acreditada",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOT2NudzhWMFhSU1FMZWwwYnF4NjFsOEZxMGhFUzBRdlVmMkxuNHE2MzVmbDlHd3dTSXBfS0JCMFhvYl83NTlHa2RyLWhqRmFpdXpDd2F3N3ZkcjRnOFU0ZXR4MnhLWHprc3NMSHdjbmVmU3kxWERUMHExcTVfc0dtallDQnNIMG1YSnYzeVMzdGo1VjhQdjlTRmxDekxOWENvNWp1dGQxTTQzVzUtdXFIblRucjAyUXJ2TllPblYzZ19lOEN2a3poYnRxMm41ZFIwR2h1VWRVb2drU1hkblBTck1YMVFqMTB3S1VhMnI0YjlnVXh1VTRIUmZn?oc=5",
+      "medio": "Diario La Libertad",
+      "fecha": "2026-12-23T21:47:06-05:00",
+      "tipo": "critica",
+      "region": "Nacional"
+    },
     {
       "titulo": "¡Adiós a las gerencias regionales! Así coordinará el Fondo Milagro la reconstrucción en Pereira",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSzdhOEQ4ZU51NUpBczBhcVA2aGpMcmRSbUJ6NTUwN1VIbnVRUkxQcjhoSHJWNWNLTzhhdE5IbDYtRFFXeDJXdEhlQm02ZmRiVG81Wm5kR0hZdWR1OWc4dXVoNnB3U0hXZV90Ykp4WjhMR1M3QXJIeFA2emxmQk5jdHJXeWV1Vnpld2szQmJNYmFBZExDckppcWZMUUpjN21ZdGM0dENR0gGmAUFVX3lxTE16REF5X3FrSmQyUEF4TUFLc2pBRVZ2M291SDFwZHRvMjdYandfNm9xLU9WRWUyampNUDg4MWxybDRXVzZvVGM2RFFsbUF5YVdDSFlOTmtZQ1NjSHRIWWVPc3JRNUxNZ0hDb3J5MmlLTG5pQVNjajZ1UWw0T3JHQ241bWpqYUI2RkF6TWNwUHMtTGxlQU5LMEhEcTFyNWRiYjNVX2d4Y1E?oc=5",
@@ -91,6 +107,14 @@
       "region": "Bolívar"
     },
     {
+      "titulo": "La Ruta Milagro llegó a La Guajira con 159 cartas de indemnización para víctimas del conflicto armado",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPci1qX3Y2M3JMYjFsdFBqQ0hIZld6RTlQbEFCRU1Lb3JqaERrVnRuclluQnVvb1JuSkFpaC04eVZ0X2hkZVlLcVZQNzY3dGtaVWs5VG10VVROQXBUbE9iVzVIeEdHQU9jQnZrS1diTzFCZmFnTHJfX0ZSTlp1ZUlvLWg1ZVF0Mjl1UUE?oc=5",
+      "medio": "Radio Nacional de Colombia",
+      "fecha": "2026-12-23T11:20:02-05:00",
+      "tipo": "anuncio",
+      "region": "La Guajira"
+    },
+    {
       "titulo": "“No puede haber ni una mancha”: gerente del Fondo Milagro responde a denuncia sobre firma asesora",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQa1FBaGoydjdmQXRjcFQxelMtcDAtQk1mbnBXaURhRlMwend2TWZKVDFHaDlYZHIya0JPMEJWQ1FZV1hIZV9pcEJFRTE0UDZFY3BGX0M5anJJY2RsSGgtSURTZWVncHZnNUhhQlBKeVNtczk5dUR0SE1nZWRtM1BHa21UNFdSRk9ORkh5REg3MzQ4eWdJQzNiYms0VVNIcnlOTDlKYmNkNmVySlZONWhLdkJmek9OX0pvSUEwVUVod0ZvTElNNEdvUtIB3AFBVV95cUxPSHNwOExWVWRrYzdLM3JoUU4wOG5SYUw2X2pDOGtiRGlGVWJRekpEaDFEYmZReWZsS3pjVTU3aDExdDZjeWxRQkdsMHdKUjhwMWhra0NPT0NwOHJQNzBXaVZFSHN1UUlaWUh4Y0REbmluOFlaSFExcWZxQnNkbXUxc2RDZWFNZTV0YVdlTXB6QzFDRGZLMVBQdzV2dkxQQy02SkhMNFphMXBsS2JTVjJZckZoOW9rSEtCRHc3Zk56N1hBYVNIbFBSRTJ4elhYZW8tM0puWlFMUnc1WVd4?oc=5",
       "medio": "Caracol Radio",
@@ -169,6 +193,14 @@
       "fecha": "2026-12-21T18:12:05-05:00",
       "tipo": "avance",
       "region": "Valle del Cauca"
+    },
+    {
+      "titulo": "Escándalo por millonaria nómina del Fondo Milagro",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSy01dFVwZlpXd0E2aC1QLXg5NlBtRjl0NzdGZjg0SEUtTzlUYi1yNlFFYlppcnNpTzJ6dFg5SFFQdkhrZVRRZTN2bWlESjJ0U0ZOUFJuRGxxME1pR3BjUXBaRXo3eHh4VFBwOW5IVDFicFBKNzJ5LXlKRV9NcW9jcw?oc=5",
+      "medio": "Tolima Online",
+      "fecha": "2026-12-21T15:22:46-05:00",
+      "tipo": "anuncio",
+      "region": "Nacional"
     },
     {
       "titulo": "Fondo Milagro admitió déficit financiero para reconstrucción: solo cuenta con uno de cada cuatro pesos necesarios",
@@ -3167,38 +3199,6 @@
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOHlpdW1MbTdXYWpGS0luWTg1MTdHekpxVUJGTk5EN0ZWVXY2NjlSc3g3NEtJblBBTG1KLWRfd2lLZWI4dFNrdDlLT0RqWmxJRzE0ZG5xZ2NHdFVmTl9BNkg4c1MxRVNYOEd4NkhSZ0M1YnpuSlYyd1h0TG1fZXVUeVBlejZOT0IwV1FWT2dwQWlnelFvQjluTzlRLWZRV3hnVFY4MTl0ZEl0T09oaFdWdENOcDUtRUdjOWE0dG9DVkRNTEJtQjk5VnhIOFTSAeABQVVfeXFMTV9DTFBldUQxWlJTRXgta2FvR2prOERFWEtaWFdOUC0wdTBpbWR5dGt1NUdTaHhfVUJzQXYwSWRUbDNzTlNCeS1SR1V6djZGcmt1UTV2SVB6ZDBTbFFUS19IUkhHdFktOGhydGw5YXBENHQyeFZWUW1XRDhfX05FcGoyalBqdEl2YXNiMFBERkdYVklTRGR1dkZsR3lwNDd5Q2xSemQ3dVlSeU9qZTljeTZSelhScEVrQi1iLVdsdmplbEUyakZodzBRZjI2bXFENXhRaVdBeHZTR0NIcm1uWkM?oc=5",
       "medio": "Caracol Radio",
       "fecha": "2026-11-17T11:09:56-05:00",
-      "tipo": "anuncio",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "“Fondo Milagro tendrá una nómina muy bajita”: esto prometió el nuevo gerente, Luis Felipe Henao | El Colombiano",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNDhKb21mNkE0WnhHbXFsU1p3NUpXaUtSQ1drSFc1eG9nUlRkWEdaMWlwVGgta3IwY0VvNS1haFdMRUNMckRWZGpzWGRCRDZaRkE2aTRMT3JEY1B1bU9PZkxZUkFGNGRhaFBtbEtVeWJQSUV6VTZ6STU1bEkycklBY0xIMExsaVQtR0M5Q2d6YWdRZWtXdG9zS09B0gGfAUFVX3lxTFBvbTgtNVNqeDVqR1Jtc1J0NExBR2NwTzVucWpCRDVmbnM0UXlzV3JmME5kb3FjQ2NOZHRqX3dNMFg4Nkt0NVQwQ1ZPcFBNWURucE9Nc3M3VnZHVWo0cTNheHJ0QnlRZjFKV0owTUc2TnM4MVNHdHRMaFhoWG90RlpPRExfSWNwcEp1ZV93bXlBdnRhV1BZc0laaGtwNXZ1dw?oc=5",
-      "medio": "El Colombiano",
-      "fecha": "2026-11-17T10:49:40-05:00",
-      "tipo": "anuncio",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "Nuevo gerente del Fondo Milagro, Luis Felipe Henao, dice qué pasará con millonarios sueldos tras polémica que causó salida de Jaime Uribe: 'Austero'",
-      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPLW10eUtjM2JnODdtcVFQR20wRkswWEZILTRXbkpyTDEwRURleC1leXF5dFBLNFlOM1pmMlo0UDdIb1dXTGZhSE5naVNpbU5lUXE3TFN0elpJZXZobW5zUlEzTU42WEZ4N2Zwck93VHdhODZFTXZIOWhxUEYtbzg2c21CeU9yblI3eW1KOGlVaDR4Mm1mUXB5MWkyQU12Q1l5dE1vZjh0UnhrQUlnYXNVNHNUUDQwWlJFSlp1ckdPeGVSejdYbjlhbloxQjF1XzVOSHhSNHlBeXVFYXBFLUJHNjZscHVlaWZ3azduc2FfR2hvZ0hMZ3ljdllFMk4ydFpXMDlTcjJESlNXMGVGNTgwMUZvdThiRDhQN0U2M01FMVHSAaYCQVVfeXFMUEEwakg0XzZkV3k1Q3Qwd2U4UUQ1ZWI4cU1RUTZEQXlGd1RuZHZ0S2o4ai14Sy11SnUyTG5rbUE0OVJaMkszNE1NWktKMTIzYTU2WDlUNzRwbHZib29GLVdGeFlDUERwQ2E0b0w2NkR1M3UwVGxSLXRJVTNlaUMyQzAzT0Rpb0Q0UjRFemhBd01pSTZJQkd2cVZNVVVTaTZWNkYwM05yMW8zRjlrcE91WTJQc2lrU09PZ2VjYkQ1UFNscDRLems1dnZSNlBZMjVnOUZXcS1kb0E0N29tRk10SVZlVVAweURqLWM0QThoSGEtRlZIX0pMS0JqaHl2ODBQejBRcVR5NW9oemhqcnctSUhad0d3cVJKMkVtRHFLUGthMkg2ekNR?oc=5",
-      "medio": "El Tiempo",
-      "fecha": "2026-11-17T10:45:31-05:00",
-      "tipo": "critica",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "Gerente del Fondo Milagro, Luis Felipe Henao, explica qué pasará con sueldos tras polémica que causó salida de Jaime Uribe: 'Disminuir incertidumbre'",
-      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQQTBqSDRfNmRXeTVDdDB3ZThRRDVlYjhxTVFRNkRBeUZ3VG5kdnRLajhqLXhLLXVKdTJMbmttQTQ5UloySzM0TU1aS0oxMjNhNTZYOVQ3NHBsdmJvb0YtV0Z4WUNQRHBDYTRvTDY2RHUzdTBUbFItdElVM2VpQzJDMDNPRGlvRDRSNEV6aEF3TWlJNklCR3ZxVk1VVVNpNlY2RjAzTnIxbzNGOWtwT3VZMlBzaWtTT09nZWNiRDVQU2xwNEt6azV2dlI2UFkyNWc5RldxLWRvQTQ3b21GTXRJVmVVUDB5RGotYzRBOGhIYS1GVkhfSkxLQmpoeXY4MFB6MFFxVHk1b2h6aGpydy1JSFp3R3dxUkoyRW1EcUtQa2EySDZ6Q1HSAaYCQVVfeXFMUEEwakg0XzZkV3k1Q3Qwd2U4UUQ1ZWI4cU1RUTZEQXlGd1RuZHZ0S2o4ai14Sy11SnUyTG5rbUE0OVJaMkszNE1NWktKMTIzYTU2WDlUNzRwbHZib29GLVdGeFlDUERwQ2E0b0w2NkR1M3UwVGxSLXRJVTNlaUMyQzAzT0Rpb0Q0UjRFemhBd01pSTZJQkd2cVZNVVVTaTZWNkYwM05yMW8zRjlrcE91WTJQc2lrU09PZ2VjYkQ1UFNscDRLems1dnZSNlBZMjVnOUZXcS1kb0E0N29tRk10SVZlVVAweURqLWM0QThoSGEtRlZIX0pMS0JqaHl2ODBQejBRcVR5NW9oemhqcnctSUhad0d3cVJKMkVtRHFLUGthMkg2ekNR?oc=5",
-      "medio": "El Tiempo",
-      "fecha": "2026-11-17T10:45:31-05:00",
-      "tipo": "critica",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "Nuevo gerente del Fondo Milagro anunció cambios y cinco años sin predial",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUTJXRHRqRktUeVJxNkYxQkpGTUF1SzhrSzczUW1HdmM0V2Q0N3pMeUpjbFRfVGRTeEc3Z05hd0NqZGtZMGNaYnVWWVdCM3dra210dEw5aFRXWGhBYUVBeDlZVmVCV19kbjgzaWRHT0lRekVEMldITnFoeUt4eUMxbmN0QTVxRXcxbWFRVDVIVEtZM2lpOFU1N3YxdXZxemZ2a1BmYW1KeG4?oc=5",
-      "medio": "El Irreverente",
-      "fecha": "2026-11-17T10:30:22-05:00",
       "tipo": "anuncio",
       "region": "Nacional"
     }
