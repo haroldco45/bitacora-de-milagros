@@ -1,7 +1,23 @@
 {
-  "actualizado": "2026-12-25T11:05:17-05:00",
+  "actualizado": "2026-12-25T16:24:32-05:00",
   "origen": "robot",
   "noticias": [
+    {
+      "titulo": "Procuraduría solicita al Fondo Milagro frenar contratos a firma de demoliciones",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUGFreF9laVhnZk9rd2VrcEdXQUhiaV9iUGR3MFdTMnY1cExuZ3pCQnZuN2lNbmQzWmI1cTRSMVNTODc1dExKdmg4cmFycWg2WDRnVG84WmJkZEpvSlBCWUlqRzZmVEVDQWNGd1I2eXVrUzNremRtQUJsYkZjelpmY3VZNThTUkZLOEtSdl9sekFKSjA1bFVtckJnTGpiVWtoNlE4dDF0LTJHakQwMTZSNGpTMXlTN2NhanVUX3JFLUZqakHSAd4BQVVfeXFMTm5ocEUyNjJpajdrUm84R3ZYNjlFdkFVNU9wc2pESWVWaDN3TzljOGJ5LW5zemxhMWNla1Z6cDlUMm9YNnNfb3dkUmhoZTJGakVIcUs1UGZPUXdET0lkc09PSEpGMDV1d09xSkdWT2l0T2pNNC14UDZjVFZacmczM0RwTmJxQ2ZFcGVwSHpQNWJxcHZuVlhDQWh0U1pVMEliaTU5M1VxaWhoTjZyd3dteTFoUFpTQlNhT3NqY05YdDY5eXhpVGVHeGU3Z2NXQXloOUg4M0QzNVo5anhwbE13?oc=5",
+      "medio": "ELHERALDO.CO",
+      "fecha": "2026-12-25T15:00:18-05:00",
+      "tipo": "critica",
+      "region": "Nacional"
+    },
+    {
+      "titulo": "Procuraduría pide frenar nuevos contratos del Fondo Milagro",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPa2J2Q2F5WnpuaXFyZ0hpZDFvdDVCWTFMb2RwM3R1OFgyMEF2cHBqemVTMUVKdFRFbER0STAtTzFYNVIzZllycDdVY0ZFWS1DNjN5VnRUMWI3LWJrbXNSRnFZbEZaZjdXelNmcWF2bmVMdXhrM09sZ2phVFh6ck1rTE90eTExc3AwWkRnd0pCMl9ZYnV3anUtcE55RWRFNkxvWE1oQkhFMVMxX1lyd0dn?oc=5",
+      "medio": "Crónica del Quindio",
+      "fecha": "2026-12-25T11:21:27-05:00",
+      "tipo": "critica",
+      "region": "Nacional"
+    },
     {
       "titulo": "Bajo la lupa, contrato del Fondo Milagro con firma sin experiencia en demoliciones",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUWlBcV9DMlo4cXFCU1V5bjJzM3NjSnNuM1pzbDlkR3B2cHVsUERxZFk5ZlVuU2NmdEhKUDRyTDZsWWxCOU1kSEV6bnpXS3dqNml4MGtnVlAxczdXNjlvUE1PS2tCdkpQV1lab2xjQWRPYjA4WkU4WV9tTTN2ZFphOXlIampRakVKZkNBVGM4NUhSVV9SZVVxSGFOV3FWUkp3bEQyczlsV3pVeW51bmRGQm5QWUw?oc=5",
@@ -3183,22 +3199,6 @@
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1abHJ0d2lKMldkb1Q3RWtTRUpUNGJZMG92VEx4Q01fY1lzdnJrRHNlSDlRY3J4aVdyTnNtUEtGOHlyeDJPbVZUc0tnN1BqY1dGd2RyTVlkekp4dHZfazluaFNrV0p1SEpTakE?oc=5",
       "medio": "Radio Guatapurí",
       "fecha": "2026-11-20T08:32:28-05:00",
-      "tipo": "anuncio",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "Vocero del presidente De La Espriella rechaza desinformación sobre Fiducoldex, el Fondo Milagro y un salario de 65 millones",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQbjJiQndmN2NuTXFUS2wxR0xRcno5b0dtZFROUmFyRUVmZHJaVDRaVHNyWVJBWnd0VVBRXzJrUENvWkF2UDlVY2ZxbXlReEk2MVFwWFZPUVdhbnB3WGZtWWVGZGw4YUlXYmRIcmZJUjdrMkJxTVdVNTJDR2dwS29lcjJBSmh4dHBtS0xLencyNUhQZWR1LVhJbHlWWm83VjUxZkNUUWJZM2pPZE0xbTI2QnZXSzhUUjFhYWlld0YtdTByOFBMMk9JSVJmYnBHZmphbGhTNWQySm9mMjV5QUh1UHdXbjdQdG1jU0dPeERkZE1qYjIxMDhLMm1za05JZVZNZ0tBTFFNOXXSAY4CQVVfeXFMUFhtODFqYnluVFcwSlQ3M2U1VWZqWFVETXNFT3JXUXp2V1Q3ajlpUUFwZ3NPeEY1NDBtbUhZNkptXzU0YXRfUXNfRkpkNmFwaHgyMmtERTBxM2d1U0pJQWRCWkthdGFmam01cTFsT0lzNE11R3Y5YnVfM3BYbmVheE45MnVGckUtQ0JzT2tvOXZid2ItRWpSbTFwVk5oMjVIUThrUTEwdnA3Vk05SnV3WEVUZFVUTkpaanFrcEl0cnRpYkgwdHJpOEsycFVMLW9uOW90TTg3WUhteU9WVTVxUnpydWdSYk9RYlVfV0FhRTJaZjM0bGpQNTQyRWtURDFucUo4ZWE5S1pMMzY3Q3FB?oc=5",
-      "medio": "Revista Semana",
-      "fecha": "2026-11-20T08:26:59-05:00",
-      "tipo": "anuncio",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "'Nos lo cobrarán en las urnas': dura carta del presidente De La Espriella a sus ministros pidiéndoles alinearse con la 'Patria Milagro'",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxObWM5RzhJbTJZZ0JPYXJZLXF0cng0Y2hNT0h2eXdXMWFPNmtQOEpxR3kzUEdablg1N1VIekVjRXNCM1dZejk5MVJqR1F6RnY0d3V5YjVHWk1lZEtHMWhIVnNiTWs5WEtLNHE5bE5sQkFxZzBub3V4cWU4d3Z5VDVSbjFCLTNWQXdVZzIyRGtRRjVuSHFFX2Vvd3FEekxNYXp4ckFwYzNsZ0pJOU1hdzg0REhwR1ZYVV9aMzQ5anZNMnVNaV96ckFqOTlyX2tUZ3BWV2JYQkFoUlVBWjU3bDBueGZJRUJ0NDVrS2JqUHBCMElVcjZEMHVMdktZUDJ6eVpyRlRZNXJPTDlDN1dD?oc=5",
-      "medio": "RED+ Noticias",
-      "fecha": "2026-11-20T08:19:46-05:00",
       "tipo": "anuncio",
       "region": "Nacional"
     }
