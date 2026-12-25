@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T03:37:08-05:00",
+  "actualizado": "2026-12-25T11:05:17-05:00",
   "origen": "robot",
   "noticias": [
     {
@@ -624,6 +624,14 @@
       "medio": "Datos para la paz",
       "fecha": "2026-12-18T15:30:25-05:00",
       "tipo": "anuncio",
+      "region": "Nacional"
+    },
+    {
+      "titulo": "Ruta Milagro entrega indemnizaciones a víctimas en Salamina",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQ25fUmROclMzNlBrYkYwUmRuZ3VWMC12UUp5dGttS2xzdkRpY2wzU3dWbDVZUGJ1MEdZdUItMi1jeFYteDVpMnBRV0Vwd21ock1kRkgxM0cyNGFYUWc2N3hwRWo0dXZXT21Pd0tiWEJoUHp0Uk1zdEdCU05TMmVDTG9fb3hKdm1Mam9tb3o5M3JvZTJKZUE?oc=5",
+      "medio": "Datos para la paz",
+      "fecha": "2026-12-18T15:10:27-05:00",
+      "tipo": "entrega",
       "region": "Nacional"
     },
     {
@@ -3191,14 +3199,6 @@
       "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxObWM5RzhJbTJZZ0JPYXJZLXF0cng0Y2hNT0h2eXdXMWFPNmtQOEpxR3kzUEdablg1N1VIekVjRXNCM1dZejk5MVJqR1F6RnY0d3V5YjVHWk1lZEtHMWhIVnNiTWs5WEtLNHE5bE5sQkFxZzBub3V4cWU4d3Z5VDVSbjFCLTNWQXdVZzIyRGtRRjVuSHFFX2Vvd3FEekxNYXp4ckFwYzNsZ0pJOU1hdzg0REhwR1ZYVV9aMzQ5anZNMnVNaV96ckFqOTlyX2tUZ3BWV2JYQkFoUlVBWjU3bDBueGZJRUJ0NDVrS2JqUHBCMElVcjZEMHVMdktZUDJ6eVpyRlRZNXJPTDlDN1dD?oc=5",
       "medio": "RED+ Noticias",
       "fecha": "2026-11-20T08:19:46-05:00",
-      "tipo": "anuncio",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "Fondo Milagro: la respuesta al terremoto que llegó rápido, pero se mueve lento",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQLXUtS3YxektNX0E5Rmh0ZkxqWHQtZ0lqWUw3MXpNRjZyTEJla0xEY0swdmx4bU15dERHa2ZCRGhvT1Z1cG94ZTdaMHBPanRER1lTNHJPSS1QQ3pTSVlJSFFjR1lYUGZza18wVERPSXRZeTFiWVo1NkRQZUlXcGNzMzhHYnJxd3FRTkJ4TnVfeHlxTEo0YWltWElwRmN4RGticDM3RnU3el9aSDVaWlF6TGQ4Rm1faDVfNFpZRXlUMFpqTHM1TXdQTNIB3AFBVV95cUxQTk1IanZLWExKdEx1blBCY2lBR0JQQkpHMGVUWXVhaFBFNWhBTC1lVTc5RVBvWGhRUU5FM3lqdEtuYWpmdTFwa3ZZVUFkRWJ1WXYzQU9HaWJWVEJZckxhZU85OTBLMnViVncyZGxNODBpMEpMMjRkZFF3M1Y3OFN2bTlWOE1HU0Q3YjVhZDlDOVpvUkxfUUhBNk5pNE90T1VPUndwQjU2VXZKTjRIVTlkNHpfUDdpNXBsZmxMNW5EdDVualQwN1hNTVZUcUxtbmxrWmVlMVBQSzhOa29H?oc=5",
-      "medio": "El Espectador",
-      "fecha": "2026-11-20T07:57:07-05:00",
       "tipo": "anuncio",
       "region": "Nacional"
     }
