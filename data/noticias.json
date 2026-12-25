@@ -1,7 +1,15 @@
 {
-  "actualizado": "2026-12-24T16:43:58-05:00",
+  "actualizado": "2026-12-24T20:58:42-05:00",
   "origen": "robot",
   "noticias": [
+    {
+      "titulo": "Procuraduría pone la lupa sobre el contrato del Fondo Milagro con la firma que asesora las demoliciones tras el terremoto",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWTY4dUZEbDV5VHhEU3ZrYXVDS1Btc08xWEh2akZZTzE1eWZaeWVPTXVLbW5QaGRZMHk5MHVrYi11T0kwaklyemVXMnh4QzRFWFpVMTdkdkpVcmZSU2YyTDU0OXBxY2hKLUlyeC1ybHN2aFVCdURocmZ4bHdtUnpXRHBacThCU3ROOTNhbEtUYWFVd19xQnVUdlVmTlNnaF9JRnhCLWNscGFpR1FRQnBJbFJrQzI?oc=5",
+      "medio": "IFM Noticias",
+      "fecha": "2026-12-24T20:25:47-05:00",
+      "tipo": "critica",
+      "region": "Nacional"
+    },
     {
       "titulo": "Fondo Milagro revisará contrato de demoliciones tras cuestionamientos a la experiencia de la empresa contratista",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNW1FcFlMOWhrMkt0LWxDTEVzaTFPZWpiQTVoWkREQ2IzNk5HRXRkWFJ3VDd2V0FnQWl4YUVYTXZUSXVaLUJNR1owUU1Bc0ZON1JRb1NQa2Qta2JRNVVKQk1SS0RSVDJRWmlfNHFlbVFDZzZLU083Y2pXb1p5b2VZV1R1MmFKcl8xQVRhOElCUXMzMTI2NXNF0gGXAUFVX3lxTE5VWXd0T0lYZWZqMXJ6T2VpRHhVM04tRFFlUkF4S2ZkcjdNLXMyajk5bXd4WjVfYVVaWWl3NktWZGVxcW1FcUtZQUFXdkF4U0JTdTVoS0NHaFlCbG1pbkNfSzZLNzVXbHFKWEF4bDFnTDZDb1UxbXBDZmV5R1NteWNrWjF3RmdUUmF6c3J5MHBuU1RmdGhqWW8?oc=5",
@@ -16,6 +24,14 @@
       "medio": "Kienyke",
       "fecha": "2026-12-24T16:00:00-05:00",
       "tipo": "avance",
+      "region": "Nacional"
+    },
+    {
+      "titulo": "Procuraduría le pide al Fondo Milagro frenar contratos a firma de demoliciones; gerente ya tomó las primeras decisiones | El Colombiano",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONTg3aUs3TUNpZWtlOWtZcEg4N20zanZjckVoQzEtcUx1S3hIdmdVUnB3WTdkZkJuOUEtOENXMXVqa2VPLTFVTlRKZjAtb2dEcHdpNWtaUUhFTVZVTDlaMTA5R2xQcWJycDZXV3VkRmlkM3Z1YmhVUlY4M0N2LU9pS1VHNExEQTM1UHR2SkZUOEFLSjk0TkNlSUhQZlNfbGNUSU5uZWpaaXcyaXVfeFpjZ3NUTVltLUl4UHJkR3p30gHDAUFVX3lxTE54bnVjemtIOTg0UmZfTU1FbUk3Y09UOG1OSlBQVDJSWUVlVlFHcGtDWFpmZkQ0bWxsMEN2R1FnOWs2ckxRaDdMMmdSdTk4WmxXNnB1X091cXJ1RENyLTNTTlVxRTJKOUpheG5FVmxkQ0czYlIzWEpCRGhtVXFxMEtkQ1l6cFFTeTQwRlZTN3lSdHJWeHYxODc3R2xHVWg0andqcjEyejdLWVRfakJac1VOR0Nlbm9wX25BRkxNQlY4WkJjUQ?oc=5",
+      "medio": "El Colombiano",
+      "fecha": "2026-12-24T15:40:38-05:00",
+      "tipo": "critica",
       "region": "Nacional"
     },
     {
@@ -56,6 +72,14 @@
       "medio": "Vanguardia",
       "fecha": "2026-12-24T14:48:00-05:00",
       "tipo": "avance",
+      "region": "Nacional"
+    },
+    {
+      "titulo": "Fondo Milagro revisa contrato tras alerta de Procuraduría",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQzdZVlc3X1V3YVIwMzUyRW5URVI1aG5fMVdiYThXdlhWdWFGUW9nZlM3RkcydGZfZy1BOG5EeGJHT2w0R1dzSEVRLXg4NXZaYjd1cEgyLUtWMzN4MjVyNzlmUGFmbzA1Sm5WMmFLUHlWUEE2SFRVRHp5Y29rOFlRNXVn?oc=5",
+      "medio": "Estrella Digital Colombia",
+      "fecha": "2026-12-24T14:46:04-05:00",
+      "tipo": "critica",
       "region": "Nacional"
     },
     {
@@ -3177,30 +3201,6 @@
       "fecha": "2026-11-19T19:22:52-05:00",
       "tipo": "anuncio",
       "region": "Santander"
-    },
-    {
-      "titulo": "Milagro Week: Patria Investments anuncia inversión de US$2.600 millones para salud, infraestructura y energía",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQNlp1cDlNa1ZJWGtVUld1UVl5eC1pMHAtVDFQamVOREI1M2R0azh4cWNjbFR3ZmFZQ3VUVFlSUG9TYkZULXRqbkJjY1U0YkZhZjVmNDd4SFdQNHA5LTRqc3NBN05fWC1GVVlfTlJQMF9rTWdKZWhrQTd0SmtXSFJSdllkaHF3bTJUOHk1NVFDeGRuVTBtNFVrYk5RX2pBck5rbFp0ZURMVklpVlJLSklMSXZQRG5IcEZXbE9zUmxab3hRdUEzcjBNY0M1NVlSMTZxRnUyUWNzX01sN3NxeW95UXZGUi14bFA1aEFLc1dWb3DSAfYBQVVfeXFMT1dVeVdZODUtVVZFSGoyb2hHS3lXYlZiNDBKMG5zRkdQRy03TjRjZVdla0FDOEZkZG5fN25oZ2NId3dWWnZNWkh5Sjc1QTJiSGEtUFZycTFLNlphLTJoTEFEZmQ2UFpIcmdveDBFOURUdDAzUWplUzVxZURPdjRac21RVGl2elY5eU5NM3BBaHQwZ3JsSUNDRGhmdDZGUy00WXlKcmRpZzhjYUc3YXhaUkhRWjhyeHdqWENnUTdMU1haWmxVRWZFcTJpOWhsYzhHWFIyOXg0S0ZUc19DMUJ1eW5GbkVyaEhLN3pnRlpHNnZuZDgyZ2Jn?oc=5",
-      "medio": "Portafolio.co",
-      "fecha": "2026-11-19T17:07:55-05:00",
-      "tipo": "anuncio",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "Fondo Milagro busca alianzas con RedPRO y Fundación Santo Domingo para la reconstrucción tras el terremoto",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNTF9PTzZzQjFNcHdra3FCRF9RRUxoV0E5RWs4enQtYjdfZG85X2xGSXRIVm53TmFCaVNuUDdwcDM0U3hTMkxLZEdQVkU2V3dpVHBBVlp1U3JtdVNCRTR3SWdFbTJUR3ZlVzhyVjctRGZ0YXNZYVdjYUthYUMzcENlN0VxdmFCdUVJMFd1LTd1Q2tQLUpNYld2MzlTeU1GaFdYRGpOdnh6NFJsUTNFa1FqZEVGdUJFQ05wcjhvUVh1eXBsSUtHSGdNUUpKZllURkZiNUJqaEFpaWJod2t5X01pd3FMclYycnU1Sk9GMzJn0gHzAUFVX3lxTE1iV05uYkdiZVNaWEE0czBkZjBXT0JjWUh2UkE4WEl2M0YwcnVINXpwdWl5VmNUVjVybmVDTDJiYl9NM3ZXMkhLTHZDZnJmSWhyZmtsanRkbUIzSmR0QUJ1akNPcWlKR2dkUElzT0p5bGdrTmtBYVdDdDRHUllRbWlyU2N0eVhuTktzQXZaLTBlZS1Db3V2R0NldE9VV3NQYlJOaTNvelVWb3NzWkFDdTU3eEh5NnlIa3Z5VThhYXNyNXE4SEl2dWl2dG9XUU9Rc3lETTFvMjl0dWI1c2h2a0l2WmVTWWVUN0pNYThLd1NuQTVsOA?oc=5",
-      "medio": "Portafolio.co",
-      "fecha": "2026-11-19T15:11:32-05:00",
-      "tipo": "anuncio",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "La Patria Milagro perdió al principal ideólogo de la batalla cultural: ¿quién ganó con la salida de Noguera Pardo?",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPS3J3aWpQNmR1bGRBWlJqTVB4WXZNdTZnbnJpa1ZvNGMxSjVCcXIxaW5WckdLZzVsb3RWc0tHWFhpR2gzU0RuWWxoaldZZTFmZU5XNEZGNUU5bmZXRDdHanVvUFFXcnJCSXBnZXZ3eXhYSjFLaDBGM1BqYlgtcFI3eXlXUnoyeVVhbHE4US1OQkZQOXFXU21PU1FackxvVmVMOHYxdl9xWUJMUFowUFJVQ0UwdHJrdmRpRkZoUDR6U3NoWkpBSS1DTmpnWEYzZ0hacnA3ZVMxQmZHUQ?oc=5",
-      "medio": "El Expediente",
-      "fecha": "2026-11-19T12:57:05-05:00",
-      "tipo": "anuncio",
-      "region": "Nacional"
     }
   ]
 }
