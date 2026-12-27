@@ -1,7 +1,15 @@
 {
-  "actualizado": "2026-12-26T17:54:20-05:00",
+  "actualizado": "2026-12-26T21:07:02-05:00",
   "origen": "robot",
   "noticias": [
+    {
+      "titulo": "Procuraduría pone bajo la lupa al Fondo Milagro",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZjczYnBXcllndUNxQnc0aGR4d19fLTVVOENGVTRhZWFuSnhLTTI1dENYa0Z3M3FoQjFLaHhVVXlIV3pRVXR5c002ejEyam5lRlJES1NiaHlfNXhqMkxaVGFDSk5WUU1OSWkwemRMZkl5ZS1tcjluaFdtVGJkNDFGdg?oc=5",
+      "medio": "Diario del Huila",
+      "fecha": "2026-12-26T17:49:50-05:00",
+      "tipo": "critica",
+      "region": "Nacional"
+    },
     {
       "titulo": "Procuraduría cuestiona contratos de demoliciones del Fondo Milagro",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZjczYnBXcllndUNxQnc0aGR4d19fLTVVOENGVTRhZWFuSnhLTTI1dENYa0Z3M3FoQjFLaHhVVXlIV3pRVXR5c002ejEyam5lRlJES1NiaHlfNXhqMkxaVGFDSk5WUU1OSWkwemRMZkl5ZS1tcjluaFdtVGJkNDFGdg?oc=5",
@@ -3193,14 +3201,6 @@
       "fecha": "2026-11-20T19:03:30-05:00",
       "tipo": "anuncio",
       "region": "Caldas"
-    },
-    {
-      "titulo": "Luis Felipe Henao donará su sueldo como gerente del Fondo Milagro para reconstrucción de Risaralda",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbUxuVHRsekE4NDkwTDdPUnBHVVdsWTRLZmxuRHo4SWJMVWNvTXZLWGhCbll4MkFnbi1JNEtzWElaTVo1ZHhHY0E2N2F4LXZ2emdWbzU5NDltclFMbUhQN3ZQQzdPOUNiajZrMl94RHdITEdXd0dJVGpzZGZhdDd1eG14RElsWkdiQVNTaFpLNEdQbmxHSkpYaUpaMFJfOTdxM1FEclEtY05kdVlJbnY2ZHFVNUZ2MFgzSEd0cHlVYUlIbXVmM1ZWOTI3d2EwUWc30gHeAUFVX3lxTE1aYjZwbzZwbHBGY2VueUNKeFZTWTNaOWV0UFNCaFhwTHZCU3RocERDdDA1R3QtZkxjVHVmeWgtZVFjRlVaTnBxQjNwSm1GZUJtcFJ5RzdTTm8zM3RUamMwSHo2U01HckpQM3NtNlozdFpBaWp1bXItLUtSMWhBTVZmRHFha3RKZ1BYMWZfRWlsV2FlMEdDcUhlNzc5TXAxTHZhSFU5SUlTOUQ5NmdtUUU0VnJhek1STEpad0xobE1vZWlaa0tCYnY2RTNPNUZZbGpjNkZGM1VYb2lqVUN5QQ?oc=5",
-      "medio": "Blu Radio",
-      "fecha": "2026-11-20T18:02:57-05:00",
-      "tipo": "anuncio",
-      "region": "Risaralda"
     }
   ]
 }
