@@ -1,7 +1,15 @@
 {
-  "actualizado": "2026-12-26T21:07:02-05:00",
+  "actualizado": "2026-12-27T11:25:32-05:00",
   "origen": "robot",
   "noticias": [
+    {
+      "titulo": "Entrega de viviendas en Risaralda marca la agenda del Gobierno Nacional y del Fondo Milagro",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWHAxbDlVbnhZWE1UQ2hhaUFCTjJmakNJR0xNOEpLaUNGNzRWSjFtUE9mSnFyYVlNcTZXV2Y5Z2NVSkRnZ1lodTBCeEs3amFsQ2NQbTVaWjI3NEZFaFl0RmkwVTZWTXdoM3Zvd3Q2SHpFRFdTZF9QT1NkeHVSYmVHWnFEZmV0U1pva1A2SWtjejUxaGdMU21kNFJmU2VtZUgtRDlzbkxLRkZ2a21VWk5ZUzRQYVA?oc=5",
+      "medio": "IFM Noticias",
+      "fecha": "2026-12-27T09:03:31-05:00",
+      "tipo": "entrega",
+      "region": "Risaralda"
+    },
     {
       "titulo": "Procuraduría pone bajo la lupa al Fondo Milagro",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZjczYnBXcllndUNxQnc0aGR4d19fLTVVOENGVTRhZWFuSnhLTTI1dENYa0Z3M3FoQjFLaHhVVXlIV3pRVXR5c002ejEyam5lRlJES1NiaHlfNXhqMkxaVGFDSk5WUU1OSWkwemRMZkl5ZS1tcjluaFdtVGJkNDFGdg?oc=5",
@@ -40,6 +48,22 @@
       "medio": "El Norte",
       "fecha": "2026-12-26T10:45:58-05:00",
       "tipo": "critica",
+      "region": "Nacional"
+    },
+    {
+      "titulo": "Pedro Luis Ortíz, la víctima del accidente frente al Malecón del Mar: era mototaxista",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPX3RIbDYwUUFyMlhIUEZvQWtHMk1CblN4UE5FWGtzTG45WjM0elBzTmR0QVd5SmFzX3AzRFpHQnl3bjY0bkF6MlJJcFZwWmJTU0tCc0ZxdlgyMUk4c1JnZFlBYzhma2h5QU1ZQ1RZTkRiUjVoNnp3YTBEN0xPdnhydV9MUlgxVHd3OWhwZEw4ckJaNTYzTWtFMV9rdkJHYnJaRzI1czFYd1ZrX05TcWhHck9uXzZvdExWQTNoaFkwVUZiblBkTE94ckF1NC1zZWs?oc=5",
+      "medio": "Eluniversal.com.co",
+      "fecha": "2026-12-26T03:00:00-05:00",
+      "tipo": "anuncio",
+      "region": "Nacional"
+    },
+    {
+      "titulo": "Andrés Felipe Arias choca con la familia de Juan Manuel Santos: “Tarde o temprano llegará su ‘bienvenido a la patria milagro’”",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQREEzOElNT0tVMDNOUEg2aTVJa29iNDZfOWk5ZWxHdkVqbVYyVjRCa0o2Ujk5SzAxUVk1QjVzdHdFeEtKSEZSMGc5SGM3NUgteVEtRGMwSmZTY3p0aElXbmZMMTRFZXotOTdTYTd4Nm96RE13XzlZMlAyeWl3UU1tOXlQZjRwTHl1bFJQdllyVUhSTFI5alRlSTZMMmZKM1h4RURPNzljdEVPWWpHajFGRFRCRHZySERrdDhiaDVneUJxb084OEFaWWZQSERsb3lQWHpoMzlNMVFpeUhmZDJYMElxbHMyR2VfdGY2dUZOSzVhd3pJSHoyTktfSE5hcWFBWWlsaHBmTdIBjAJBVV95cUxPVXZTM3JVYUFHWEtRaUpjT0dpMmtydkZHejVVTmNRY3dUVWYzOGdQUjZzeUdpUnhtNTBXX0czRDlPalBNa0xWT3JaR2NIcDQyeU1kcUNpY2cyTDlkdXM2NlN5eV9KaWJXUk12NGljbVlZUWFqR25Ed29ZLTV6RGZkYUZBYXY4V1JDcDVGdTVPNzlLdzFQQmZIZGMzVDBWODZNMDFfXzdWQnhMTW10RWkxdm1UQVJfbVZEVFRQUE1LZjZPLW1rZmRlOURaeUVVc3E5SWRfS3NWZXdMU1NKa1laZm02bTFrTEhJLXdBejRHcDRoUW1FWWIxMUJiMTAxOWtwZExibHRNNkJ4MUxG?oc=5",
+      "medio": "Revista Semana",
+      "fecha": "2026-12-25T20:28:11-05:00",
+      "tipo": "anuncio",
       "region": "Nacional"
     },
     {
@@ -3177,30 +3201,6 @@
       "fecha": "2026-11-20T20:32:12-05:00",
       "tipo": "anuncio",
       "region": "Bolívar"
-    },
-    {
-      "titulo": "Fondo Milagro anunció $158 mil millones para demoliciones y reconstrucción en Manizales",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNU1lY3Q3YVY3U2RJQjZDNl9uMDk3N25pNHJDblpYRTQtRl9jMmFyVFBneElzNVNuS2Nxc2dVODI1VC0xSnl1VXVGSlZETGJQS2ozZ1oxWUFIRDQ1bk91bzZZd1JFUjBwTFFPbnJhNnVmR1A0ZVI3UWFsTUR4ZmdXdWk4eXlKakpWclRiUUx6VG9uekp3VWhpUk9rQWQ4ZHNjcFBDeUFYUkpZdFRnMTVoR0hoeXF3YmFRb0RfQUFn?oc=5",
-      "medio": "La Patria",
-      "fecha": "2026-11-20T20:19:00-05:00",
-      "tipo": "anuncio",
-      "region": "Caldas"
-    },
-    {
-      "titulo": "Nuevo gerente del Fondo Milagro, Luis Felipe Henao, tomó decisión final sobre su salario: “Voy a hacer un anuncio”",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPYWhyOThQVThkZVlwb1VnYmdxcDZldFlaTWIxZGh1bVYtTWZUYVJVYUZqTHZBdHVacUxPQzZwX0NSQU1hemQ3bklSVzAtSWQ2M213ZEtfV0ZlcmkwVkJnUHdBVGVnX1NVSGFPMklOUGtuYjJqRmlJcGp5cFh3UGs1WHYyT29xVlc1ZzE4akRlZU1Qc29TZUxQY1JwUlR1TlB4T2dLX3hhZDZubXkwNkxWTllrT0Q5VEZxYlRwTkNlTC1iS0hSVWhxMUFPNkFEQS1Bck1CWllUUnJpLU1USVFoeXIyQ2xRb1FvcU5UU9IB8gFBVV95cUxPd1ZJRWRJZm1vbHAxN1FsR3VFa2U4VEhEX0JDbXpzNXVoVG5QM2RvRmhKMExaWlNrbUtORXhnZVQ5dVhHRmZPVWVyYUpDcFhxNHhTc2Y4VXZ2TWthM01yYkp4ckMtS3dnUUhTWGxRYjMyRGVWZTVnOVFWWXdfWjlmOVlSZ3pxUE00dzZfUlNDMnR1UHpPUnZIUnBjMFNuM3FENjBkV0hmeWI3d2ktNmJ2YTNMYnY3em13QklSSUdOY09XcTFFOGczd0RzT1NzajVLZ3BzaWp1TExaRG40OFBfYU4xNDc1OUxOLWRiRTY1LW1jUQ?oc=5",
-      "medio": "Revista Semana",
-      "fecha": "2026-11-20T19:11:15-05:00",
-      "tipo": "anuncio",
-      "region": "Nacional"
-    },
-    {
-      "titulo": "Fondo Milagro anuncia recursos para demoliciones y reconstrucción en Manizales",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZnRwVGN3bFhyUnNscEJTY1hIYldvdUZwTlhOMW1uSXJINUdiUnQyNFVuRjZJTUdwLVNxeWY5eEJja3EyV3k2VlVJU3pGbFhfbzFFZ1E5bk55RGN0Q0l4aFNPRE9Qcmw0RDlyMFI2ekoyTjRnSHpuTWY2SmhjVVQySWVqWGZBU2txZTBVLWd6ZEhTM1hGNWpvTm5NWU1vM2tXVmUxNTFjWTRBYnpLYUhhMjBlV2JhaEJORlM5UEotN2hMZw?oc=5",
-      "medio": "Centro de Información – Alcaldía de Manizales",
-      "fecha": "2026-11-20T19:03:30-05:00",
-      "tipo": "anuncio",
-      "region": "Caldas"
     }
   ]
 }
