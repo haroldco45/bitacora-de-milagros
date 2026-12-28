@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T15:51:01-05:00",
+  "actualizado": "2026-12-28T12:59:15-05:00",
   "origen": "robot",
   "noticias": [
     {
@@ -328,6 +328,14 @@
       "medio": "Hora 13 Noticias",
       "fecha": "2026-12-24T10:36:33-05:00",
       "tipo": "critica",
+      "region": "Nacional"
+    },
+    {
+      "titulo": "Gestión del alcalde Roberto Jiménez ante el Fondo Milagro amplía las alternativas de vivienda para familias damnificadas en Dosquebradas",
+      "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNQjd1NGlDSWpKSWF6dXpzWHhHTHEtVzN4akxCM2wxUWlpVWRzVUlMR1N6WXFJR3JmZGotdFg0Zkl1SjY0R3ZkWkJBY3FQb0F0TkdadUs3M1A2RDdmalY1WW9fMW51eWRYZEp5QUFnYktfQk5YdmZ3VTZEZ2JVTlpFVlYzNHRXNVRvOUVTM3dEZkNzSjdKeUhRT01IeE1hN3g0N25TejZUNElhaDJzRHc0a2RZY1lrTk5rblZVRFRNc1R5d3Zhem45VmVXZ2ZzMTRsY25EY09lLVNWQ2JEZnl3cElZS0VnSjl2R3hfelR6SmRYbmp6QWFWYW1pYk9XVkd0bzg4WG5vYks3eVFVYWVPRjVmM2d2N0lqQ0ZmSmJLXzJ4TlNxWTVleXF1TWRCclpBUEMyWHBhSFllOUdTX2hnTV9MYVVhMXJvd0Zza1JSWDdsTUtOS0xzeHdvelQ?oc=5",
+      "medio": "Dosquebradas",
+      "fecha": "2026-12-24T09:50:46-05:00",
+      "tipo": "anuncio",
       "region": "Nacional"
     },
     {
@@ -3192,14 +3200,6 @@
       "medio": "Minuto60",
       "fecha": "2026-11-20T21:37:05-05:00",
       "tipo": "entrega",
-      "region": "Risaralda"
-    },
-    {
-      "titulo": "Gerente del Fondo Milagro donará su salario a la reconstrucción de Pereira y Risaralda",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd1hzZGtJZkN4SjJmaTNOdWNoNVRnYW9CQnpXb3MzdHhGanNRR0ZGd0FDUWVUa3hYdDNJbEZlYnNjVm42aDhzMHQ2Y25udVB5Rl9uTDh5NXNXRTVlaWZoMUxPR2t0dzVEWDMxbTdPZ0hZZWNLbVZKOGNmSHFXcjhYWnRySkVWajlFWF80dGl2YVZMYmlBUjRGMVlkWEgzRVQyQUstcFp4eFZucV9kaTgyUnZNd0x4N3AzV2o4UEYxQQ?oc=5",
-      "medio": "La Patria",
-      "fecha": "2026-11-20T20:57:00-05:00",
-      "tipo": "anuncio",
       "region": "Risaralda"
     }
   ]
