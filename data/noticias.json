@@ -1,7 +1,23 @@
 {
-  "actualizado": "2026-12-31T07:34:19-05:00",
+  "actualizado": "2026-12-31T15:19:00-05:00",
   "origen": "robot",
   "noticias": [
+    {
+      "titulo": "De La Espriella despide 2026: “nació la Patria Milagro” y pide seguridad para 2027",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZTVVcWh5dDlIcUJibks1Q0NmYnJNTzE0OG5sQ1ZxMGtZNmNwMFZURUp3VEF6TVVETFpoOUpvcjNvMG1lZHNOcWd2MDNxRExOdkdyNWthX0RMeGJCOEJMaUJMdHJtYVhyc05VdDJheGdqYWx3XzFHNGxET2gyNjZva1FWT1Z4ZW1CSURMaU93?oc=5",
+      "medio": "CW+",
+      "fecha": "2026-12-31T13:00:00-05:00",
+      "tipo": "anuncio",
+      "region": "Nacional"
+    },
+    {
+      "titulo": "Abelardo De La Espriella despide 2026 y anuncia que 2027 será el año de consolidar la ‘Patria Milagro’",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPTldiXzdRSE0zODZoQTdQbDNvNk0tZ1djV1pkdXBUUWJUckVzOVZhQ3p5RW51NGwzZXN6c0RWWEhUVDNNLWFRVm9zM2hkV3EtNzZLTXY3cVM5UWFqX3JRSWFQeTJSeXpybGg5XzFDYXJwQkZyWXlHWXUtUFlMVmhJck82dmJ1YWZIM0NQYVNIMVVOSmpQWEt6OHpiSUl4WXNLZ3lUdldrZ3d2cjFGNnUxSnAzLUtabmhNLXc5OHRaWk5CSy1sR1NXVFhQa1paMDZyS3l2LW9HX0lCcklxa2RFTW9YY3VZd2drb01UZ2ZrRFNJcU9DRHhqN2dReVVldw?oc=5",
+      "medio": "EL INFORMADOR - Santa Marta, Colombia",
+      "fecha": "2026-12-31T10:55:42-05:00",
+      "tipo": "anuncio",
+      "region": "Nacional"
+    },
     {
       "titulo": "Fondo Milagro cerrará 2026 con ejecución del 92 % y proyecta recursos para hasta 15.000 viviendas — NoticiasBQ",
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1mVUZNUEdSc1lHRllBLTNfcFVMVWkxcWFMd1duQjRuR1hlb0ZtWmhSbkNiUVNmVU1seEZV?oc=5",
@@ -3185,22 +3201,6 @@
       "fecha": "2026-11-21T16:45:00-05:00",
       "tipo": "anuncio",
       "region": "Risaralda"
-    },
-    {
-      "titulo": "Gran Malecón del Mar de Cartagena, única parada de Sudamérica en The Great World Race",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZmw1Y1dzZW1rRVlQbEQzS05iQko5dTR0bkd2T2dBV1FlX1VHeEZaVGV5elNSVENtVXdaX19abjZmc240T2dyc2l4YWlnMG5SeGJsX3QyOUgwc0lsaUh1WENoSkpRM3c4QjFjS0R0S0tvWXBZeEg3OUVXeDk1aTZMWkJDR2h5Wm5mWlZWSzBIUWx6SzRtQlFJalZDRzNOWUxnUWdRRHBWRl9QOTRMYk1HSGVVV3Z0Q0czd25J0gHPAUFVX3lxTE1yaUZZLWJDNE5YZEI2Wi1GbG00djlkN2NxMS10NXJWcnFOa0xTelFIWXdYSlp6TGVCYzVCajZzS3RPQXFWeHNUNkhpWmdueEt5akNsVWRjY2hCQnhjd0NiWnVaMzc4dVpkQllmbUNYLTM0NnBpOFNFWUFaQ2taZWR1ZGNLYk5QTmlsLXlHdDN4R3dwY0FKU2U4WF9DWWV5NUJRVVg0WlB2MVhycmt3MG5lR3VDU0VMZUtrc0RJeVBzbmo1UkE1bkVvaUp6bVBnNA?oc=5",
-      "medio": "Caracol Radio",
-      "fecha": "2026-11-21T16:12:26-05:00",
-      "tipo": "anuncio",
-      "region": "Bolívar"
-    },
-    {
-      "titulo": "Fondo Milagro publicará sus contratos en Secop 2 desde el 3 de diciembre para facilitar la vigilancia ciudadana. 🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNdmU2ZzZFRVM4NTdlNFUybHduRUk3QkJRdWk0TGRGclZxS1VsNVFtMDl4dTQzSmgxUUtTV1hHWkVadm85UEhBSlJyYnZmU0JWTlBUZDBuUEswd1Fiay0tVnd3TDBZeGY5NVM5b0ZfcnNqVGpXM3NrdFlrWDVNQTd3MFE4OFEzVWZ1VThxQlUyWGsyTUNYcnJYaTJvQ2NyVUw0cFg5cFJ3bjF0ZFdWejZtMHVVNmoxVWgxVWJBR3RaWWJhdWxnTGdLM2ZsNHhBOWJwZDRsZVdRS29yQ2FoUm9iT3cyTWhaQno1?oc=5",
-      "medio": "Facebook",
-      "fecha": "2026-11-21T15:31:39-05:00",
-      "tipo": "avance",
-      "region": "Nacional"
     }
   ]
 }
