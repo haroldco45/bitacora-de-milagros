@@ -1,7 +1,15 @@
 {
-  "actualizado": "2026-12-31T15:19:00-05:00",
+  "actualizado": "2026-12-31T20:28:57-05:00",
   "origen": "robot",
   "noticias": [
+    {
+      "titulo": "El Campo Milagro no para y el ICA tampoco",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE03Q1dfRXFtU2ZZX1NNeU1YRWJMUkYwU1kwZGszQk5FTjBLVUg4Qjc3Q3hfaUhKVXBuc1pmMXJkSmxNS09uMUVDdFI5R3NvYzZ6X0lSYl9xVTJpQXBQZGoxNnJ3ZU5VLUZzd1g3U0ZadVNsa2Qt?oc=5",
+      "medio": "Instituto Colombiano Agropecuario - ICA",
+      "fecha": "2026-12-31T15:20:02-05:00",
+      "tipo": "anuncio",
+      "region": "Nacional"
+    },
     {
       "titulo": "De La Espriella despide 2026: “nació la Patria Milagro” y pide seguridad para 2027",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZTVVcWh5dDlIcUJibks1Q0NmYnJNTzE0OG5sQ1ZxMGtZNmNwMFZURUp3VEF6TVVETFpoOUpvcjNvMG1lZHNOcWd2MDNxRExOdkdyNWthX0RMeGJCOEJMaUJMdHJtYVhyc05VdDJheGdqYWx3XzFHNGxET2gyNjZva1FWT1Z4ZW1CSURMaU93?oc=5",
@@ -3193,14 +3201,6 @@
       "fecha": "2026-11-21T20:49:00-05:00",
       "tipo": "anuncio",
       "region": "Nacional"
-    },
-    {
-      "titulo": "Risaralda oferta 680 viviendas para familias afectadas por el terremoto: Fondo Milagro anuncia subsidios de hasta $110 millones",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPMG1YbWxqSFRnYzV2R2tXbFluLTc4cjNuU296Y2ZGbXN3NjZJNFZOaUQ5dExsdFFTdk9kNGd4UDFwM1dYQS1rSnczUUE2ZmVVSUhjRVFrcEVSWm5qc3hySFRwaFBsV3ptQ1d1dHBXWlJiUE4yZ3ZreW9HLUk4bEFKR3pjU3VzNmhwWDZzc1QwaFVzZml0YmxucWZRUEU1Zk8ySmo3LXY4RlhyVWYyTWxSaTBJQXY4Y1RMUlhfcWplTEpvTFpGMl9wS0RNbHZHNlo1UEEtRWRfRnM0dWdOMEhERTQ3cHhNWi1hbTYteFNvNTJzNFBzLUljUEsxR28yZ3B3TW9USjJZZw?oc=5",
-      "medio": "Gobernación de Risaralda",
-      "fecha": "2026-11-21T16:45:00-05:00",
-      "tipo": "anuncio",
-      "region": "Risaralda"
     }
   ]
 }
